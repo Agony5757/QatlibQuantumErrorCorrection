@@ -1,0 +1,11 @@
+{
+  "schema_version": 4,
+  "libraries": [
+    {
+      "repository": "Agony5757/QatlibQuantumErrorCorrection",
+      "namespace": "QatlibQuantumErrorCorrection",
+      "commit": "206ba86a7e5df83962f772e535f4912f384e7a2f",
+      "lean_toolchain": "leanprover/lean4:v4.35.0"
+    }
+  ]
+}
