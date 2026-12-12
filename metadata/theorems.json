@@ -1,0 +1,11 @@
+{
+  "QatlibQuantumErrorCorrection.Concepts.CssAlgebra.dual_preserves_parameters": {
+    "file": "QatlibQuantumErrorCorrection/Concepts/CssAlgebra/Duality.lean",
+    "module": "QatlibQuantumErrorCorrection.Concepts.CssAlgebra.Duality",
+    "note": "Exchanging the X and Z checks preserves both the logical dimension and the distance.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem dual_preserves_parameters : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ),\n  (Qatlib.Concepts.ErrorCorrection.CssBuild.dual c).encodedQubits = c.encodedQubits ∧\n    Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssDistance (Qatlib.Concepts.ErrorCorrection.CssBuild.dual c) =\n      Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssDistance c",
+    "statement_sha256": "1b1b7a339360db7d9d0b0bc8c5c7b729469ce59550a2b76053511f65832df155"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "CssAlgebra": {
+    "domains": [
+      "error-correction"
+    ],
+    "file": "metadata/units/Concepts/CssAlgebra.json",
+    "level": "Concepts",
+    "title": "CssAlgebra"
+  }
+}
