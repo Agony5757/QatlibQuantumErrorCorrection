@@ -1,0 +1,15 @@
+{
+  "id": "CssAlgebra",
+  "level": "Concepts",
+  "title": "CssAlgebra",
+  "summary": "Starter interface for stabilizer and CSS codes, recovery, and fault tolerance.",
+  "domains": [
+    "error-correction"
+  ],
+  "modules": [
+    {
+      "module": "QatlibQuantumErrorCorrection.Concepts.CssAlgebra.Duality",
+      "file": "QatlibQuantumErrorCorrection/Concepts/CssAlgebra/Duality.lean"
+    }
+  ]
+}

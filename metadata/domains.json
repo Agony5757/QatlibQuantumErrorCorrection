@@ -1,0 +1,10 @@
+{
+  "domains": [
+    {
+      "id": "error-correction",
+      "summary": "稳定子/CSS 构造、相干恢复、码参数证书、综合征提取与译码。",
+      "title": "Quantum error correction"
+    }
+  ],
+  "schema_version": 1
+}
