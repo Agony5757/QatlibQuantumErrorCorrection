@@ -15,6 +15,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2107.05174",
+      "aliases": [
+        "doi:10.1109/tit.2022.3201239"
+      ],
+      "source_version": "2107.05174v2",
+      "source_sha256": "3461e4ff593c1b80335a3efe30c289655fd11949bf36f889980aa8ee2b101dc7",
+      "implementations": [
+        {
+          "library": "QatlibQuantumErrorCorrection",
+          "paper_path": "metadata/papers/ConcatCss21.json",
+          "lean_commit": "6a1c7cbf245d5c9738bb90865b264f16435fbb14",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

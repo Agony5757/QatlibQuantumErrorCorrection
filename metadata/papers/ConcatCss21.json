@@ -1,0 +1,380 @@
+{
+  "id": "ConcatCss21",
+  "cite_key": "ConcatCss21",
+  "title": "Partially Concatenated Calderbank-Shor-Steane Codes Achieving the Quantum Gilbert-Varshamov Bound Asymptotically",
+  "authors": [
+    "Jihao Fan",
+    "Jun Li",
+    "Ya Wang",
+    "Yonghui Li",
+    "Min-Hsiu Hsieh",
+    "Jiangfeng Du"
+  ],
+  "year": "2022",
+  "doi": "10.1109/tit.2022.3201239",
+  "venue": "IEEE Transactions on Information Theory",
+  "arxiv_id": "2107.05174",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2107.05174v2",
+    "version": "v2",
+    "sha256": "3461e4ff593c1b80335a3efe30c289655fd11949bf36f889980aa8ee2b101dc7"
+  },
+  "summary": "The paper concatenates an outer parity check with an inner generator, using the other inner parity check unchanged. It studies degeneracy, Gilbert–Varshamov rate bounds, and families with efficient syndrome processing and encoding.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§II, Lemmas 1–3, Eqs. (1)–(4)",
+      "statement": "For alternant subfield subcodes of a generalized Reed–Solomon ensemble, the paper gives dimension, distance and fixed-nonzero-vector incidence bounds. Its entropy estimate concerns relative Hamming radius in [0, 1 − 1/q].",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§II, Lemmas 4 and 6, Eqs. (7)–(9)",
+      "statement": "For dual-containing q-ary linear pairs, the CSS construction gives encoded dimension kX + kZ − n. The smaller minimum nontrivial sector weight is the CSS distance. The paper orders asymmetric distances by the larger and smaller such weights.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§II, Lemma 5 and §V, Theorem 3, Eq. (35)",
+      "statement": "An enlargement using C⊥ contained in C contained in D and dim D > dim C + 1 leads to the enlarged family. The claimed rate uses entropy at δ and qδ/(q+1) in the large-block limit.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§III, Eqs. (10)–(11)",
+      "statement": "Given an inner linear code with full row generator G₁ and parity check H₁ and an outer parity check H₂ on k₁ coordinates, Hₓ = H₂G₁ and Hᶻ = H₁ commute in the CSS sense. Each transposed check range is contained in the opposite check kernel.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§III, between Eqs. (10) and (12)",
+      "statement": "With n₁ inner coordinates and outer dimension k₂, the X-check kernel has dimension n₁ − k₁ + k₂. The CSS dimension obtained by subtracting both ranks is k₂.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§III, Theorem 1 proof, Eqs. (13)–(15)",
+      "statement": "The Z-kernel sector outside the X-check row space has minimum weight at least d₁. A word in the X-kernel contributes to the opposite logical sector exactly when its inner syndrome G₁v is nonzero and accepted by H₂.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "§III, after Eq. (15), Eqs. (16)–(18)",
+      "statement": "For the proposed alternant ensemble use kf = k₁ − (k₁ − f)/m. Under the required parameter conditions the paper obtains k₂ ≥ f and an incidence bound (q^m − 1)^kf per nonzero inner syndrome.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "§III, Theorem 1 proof, Eq. (19)",
+      "statement": "For the stated alternant family, if the incidence bound times the q-ary count of nonzero physical words of weight below λ is strictly smaller than the number of choices, a choice exists with no such nondegenerate word in the X-kernel sector.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c009",
+      "locator": "§III, Theorem 1 and Corollary 1, Eqs. (12), (20)–(23)",
+      "statement": "The authors claim an asymptotic rate approaching the quantum Gilbert–Varshamov expression for PC-CSS codes, with separate entropy terms for the asymmetric relative distances.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c010",
+      "locator": "§III, Eqs. (24)–(25) and Fig. 1",
+      "statement": "The paper discusses asymmetric Pauli channels and compares achievable rates using LDPC and alternant components as the error bias increases.",
+      "aspects": [
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c011",
+      "locator": "§IV, Theorem 2",
+      "statement": "For n₀ dividing N, the repetition-based family claims Ω(N/n₀) encoded qubits, dZ ≥ Ω(N/n₀) and dX ≥ n₀, linear syndrome-decoding time and parallel decoding in O(log(N/n₀) + n₀) time with the stated processor budget.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c012",
+      "locator": "§IV, Theorem 2 and Corollaries 2–3",
+      "statement": "The claimed encoder has size O((N/n₀)² + N) and depth O(N/n₀ + n₀). The special families in Corollaries 2 and 3 have different size, depth, distance and random-error guarantees.",
+      "aspects": [
+        "circuit",
+        "resource",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.checks_commute",
+      "claims": [
+        "c004"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.dual_containment",
+      "claims": [
+        "c004"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.partial_rank",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.x_dimension",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.logical_dimension",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.binary_encoded",
+      "claims": [
+        "c005"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.inner_degeneracy",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.first_sector_bound",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.second_sector",
+      "claims": [
+        "c006"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.binary_min_eq_logical",
+      "claims": [
+        "c002"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.low_weight_bound",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.exists_avoiding",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.asymmetric_bounds",
+      "claims": [
+        "c008"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.Inner.orthogonal",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.Inner.onto",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.Inner.dimension",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.split_error",
+      "claims": [],
+      "supplemental": "s002"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The inner code input record exposes generator orthogonality, surjectivity and the parity rank balance as projection declarations.",
+      "aspects": [
+        "math"
+      ],
+      "scope": "Input fields only. These projections are excluded from the count of independent proved claims."
+    },
+    {
+      "id": "s002",
+      "statement": "An error can be decomposed into a degenerate vector plus a fixed linear lift of the inner syndrome.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§III, Eq. (15)",
+        "note": "The proof uses the previously formalized kernel projection over a field."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "target": "ProductCss22",
+      "kind": "related",
+      "note": "Both use compatible binary CSS checks. The local split_error proof uses the kernel_projection theorem from the ProductCss22 implementation. This describes a formal reuse relationship."
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c007",
+        "c008",
+        "c009"
+      ],
+      "classification": "boundary",
+      "summary": "The printed divisibility following (15) uses n₁ − f, while the dimension parameter in the same sentence divides k₁ − f by m. The former condition alone does not ensure an integral dimension.",
+      "source": {
+        "locator": "§III, p. 5, after Eq. (15) and before Eq. (16)",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/2107.05174v2#page=5"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Take n₁ = 5, k₁ = 4, f = 1 and m = 2. Then 2 divides 4 but does not divide 3, and the proposed kf is 5/2. This concerns parameter sufficiency only. The finite union bound is stated independently of the choice of alternant dimension."
+      }
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Derive PC-CSS compatibility, dimension, logical-sector restrictions and the finite existence argument in the original field model.",
+      "boundary": "The finite algebra and conditional exclusion argument are proved. Identification with logical Pauli weight uses binary CSS. The alternant incidence estimate, general q-ary stabilizer existence, enlargement and asymptotic existence remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.asymmetric_bounds",
+          "coverage": "restricted",
+          "note": "A single selected outer matrix gives both ordered lower bounds under the same finite assumptions."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.binary_encoded",
+          "coverage": "restricted",
+          "note": "For q = 2 the Qatlib CssData encoded-qubit field is the same count."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.binary_min_eq_logical",
+          "coverage": "restricted",
+          "note": "Lemmas 4 and 6. The smaller ordered weight agrees with the binary Pauli infimum for the PC-CSS matrices via Qatlib. Empty sectors have infinite weight."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.checks_commute",
+          "coverage": "full",
+          "note": "Equations (10) and (11) reduce to G₁H₁ᵀ = 0."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.dual_containment",
+          "coverage": "full",
+          "note": "Both transposed check ranges are mapped to zero by the opposite check over an arbitrary field."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.exists_avoiding",
+          "coverage": "restricted",
+          "note": "The finite inequality (19) yields a good outer matrix when the incidence bound is given over a finite index set. No alternant code enumeration is inferred."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.first_sector_bound",
+          "coverage": "full",
+          "note": "Eq. (13) removes vectors from the inner code without decreasing the minimum."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.inner_degeneracy",
+          "coverage": "full",
+          "note": "Eq. (15) gives the exact degenerate subspace via rank and orthogonality."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.logical_dimension",
+          "coverage": "full",
+          "note": "§III after (11). The rank count equals the outer nullity over every field and permits redundant outer checks."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.low_weight_bound",
+          "coverage": "partial_support",
+          "note": "The support decomposition bounds the number of nonzero words with weight below λ."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.partial_rank",
+          "coverage": "full",
+          "note": "Precomposition with the surjective inner generator preserves the outer rank."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.second_sector",
+          "coverage": "full",
+          "note": "Eqs. (13)–(15) characterize precisely the surviving words by the nonzero accepted inner syndrome."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.x_dimension",
+          "coverage": "full",
+          "note": "The X nullity uses rank-nullity and the inner dimension law."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Establish quantum Gilbert–Varshamov rate claims, including the asymmetric and enlarged families.",
+      "boundary": "No entropy estimate, limit, asymptotic code family or decoding guarantee is proved."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Certify the §IV encoder construction and its size and depth.",
+      "boundary": "The statements concern classical matrices and their binary CSS interpretation. There is no encoder implementation."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Track encoded qubits and the decoding, processor, encoder size and depth budgets.",
+      "boundary": "The exact logical dimension is proved. Parallel decoding and circuit costs are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ConcatCss21.logical_dimension",
+          "coverage": "full",
+          "note": "§III after (11). The rank count equals the outer nullity over every field and permits redundant outer checks."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "6a1c7cbf245d5c9738bb90865b264f16435fbb14"
+  }
+}

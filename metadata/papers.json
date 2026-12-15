@@ -1,4 +1,28 @@
 {
+  "ConcatCss21": {
+    "arxiv_id": "2107.05174",
+    "authors": [
+      "Jihao Fan",
+      "Jun Li",
+      "Ya Wang",
+      "Yonghui Li",
+      "Min-Hsiu Hsieh",
+      "Jiangfeng Du"
+    ],
+    "cited_by": [],
+    "claims": 12,
+    "doi": "10.1109/tit.2022.3201239",
+    "file": "metadata/papers/ConcatCss21.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.ConcatCss21.Counting",
+      "QatlibQuantumErrorCorrection.Papers.ConcatCss21.Distance",
+      "QatlibQuantumErrorCorrection.Papers.ConcatCss21.Partial"
+    ],
+    "supplemental_results": 2,
+    "theorems": 17,
+    "title": "Partially Concatenated Calderbank-Shor-Steane Codes Achieving the Quantum Gilbert-Varshamov Bound Asymptotically",
+    "year": "2022"
+  },
   "ProductCss22": {
     "arxiv_id": "2209.13474",
     "authors": [
