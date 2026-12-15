@@ -1,0 +1,163 @@
+{
+  "paper_id": "ProductCss22",
+  "source_sha256": "c8707f2c08743ddddbf2f0545019eed37ec984bb5d6a042ecb0d48d5638ac9de",
+  "library_commit": "9cdfc55862636fc1aee02ac276ef31ca4dba0bba",
+  "dimensions": {
+    "math": {
+      "target": "Prove the product-code constructions, parameter and distance claims, and syndrome constraints for the original binary models.",
+      "boundary": "The asymmetric construction, its logical dimension, and generic readout identities are proved. The symmetric D-fold family, distance and decoding comparisons remain open. No simulation data are generated.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ProductCss22.encoded_rank_balance": {
+              "coverage": "restricted",
+              "note": "§2.4 rank balance is specialized to the product code. It uses the encodedQubits definition and the CSS rank bound."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ProductCss22.product_syndrome": {
+              "coverage": "restricted",
+              "note": "§2.4 uses the Pauli components in the opposite display order. The Qatlib pair is (X,Z) and the formula evaluates both product syndrome blocks."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ProductCss22.checks_commute": {
+              "coverage": "full",
+              "note": "Both stacked X blocks in (11) annihilate the transpose of (12) using the two input compatibility equations (10)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ProductCss22.x_nullity": {
+              "coverage": "full",
+              "note": "§3.1 X nullity follows by tensoring the two kernel projections."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ProductCss22.encoded_product": {
+              "coverage": "full",
+              "note": "The §3.1 table follows for arbitrary finite binary CSS pairs, with redundant rows admitted. The theorem states the exact encoded count in the Qatlib CssData convention."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ProductCss22.complete_meta_checks": {
+              "coverage": "equivalent",
+              "note": "§5.1 uses elimination. Quotient coordinates supply exactly m − rank H rows with the same kernel, including the full-rank edge case."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ProductCss22.noisy_meta_syndrome": {
+              "coverage": "generalization",
+              "note": "Any binary relation M H = 0 removes the data error for every e and every f. This includes the complete choice in (37)."
+            }
+          }
+        },
+        "c010": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ProductCss22.extended_readout": {
+              "coverage": "full",
+              "note": "The block matrix of (38) produces the readout and its meta-syndrome with no decoder assumptions."
+            }
+          }
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Track SPC distance growth in the product degree D.",
+      "boundary": "No proof of the SPC(D,s) distance or its growth in D.",
+      "claims": {
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Check the row and column measurement schedule with a CSS-specific permutation on a two-dimensional array.",
+      "boundary": "The matrix statements do not model a measurement circuit, scheduling conflicts or physical routing.",
+      "claims": {
+        "c012": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Account for physical and logical qubits, parity checks, redundant rows and weights.",
+      "boundary": "Only the asymmetric logical count and the generic count of independent meta-check coordinates are covered. No full check-weight table or SPC resource estimates.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ProductCss22.encoded_product": {
+              "coverage": "full",
+              "note": "The §3.1 table follows for arbitrary finite binary CSS pairs, with redundant rows admitted. The theorem states the exact encoded count in the Qatlib CssData convention."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ProductCss22.complete_meta_checks": {
+              "coverage": "equivalent",
+              "note": "§5.1 uses elimination. Quotient coordinates supply exactly m − rank H rows with the same kernel, including the full-rank edge case."
+            }
+          }
+        }
+      }
+    }
+  }
+}

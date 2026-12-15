@@ -1,3 +1,20 @@
 {
-  "works": []
+  "works": [
+    {
+      "id": "arxiv:2209.13474",
+      "aliases": [
+        "doi:10.22331/q-2024-07-22-1420"
+      ],
+      "source_version": "2209.13474v2",
+      "source_sha256": "c8707f2c08743ddddbf2f0545019eed37ec984bb5d6a042ecb0d48d5638ac9de",
+      "implementations": [
+        {
+          "library": "QatlibQuantumErrorCorrection",
+          "paper_path": "metadata/papers/ProductCss22.json",
+          "lean_commit": "9cdfc55862636fc1aee02ac276ef31ca4dba0bba",
+          "rating_source": "paper_record"
+        }
+      ]
+    }
+  ]
 }

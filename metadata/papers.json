@@ -1,1 +1,26 @@
-{}
+{
+  "ProductCss22": {
+    "arxiv_id": "2209.13474",
+    "authors": [
+      "Dimiter Ostrev",
+      "Davide Orsucci",
+      "Francisco Lázaro",
+      "Balazs Matuz"
+    ],
+    "cited_by": [],
+    "claims": 12,
+    "doi": "10.22331/q-2024-07-22-1420",
+    "file": "metadata/papers/ProductCss22.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.ProductCss22.Asymmetric",
+      "QatlibQuantumErrorCorrection.Papers.ProductCss22.Dimension",
+      "QatlibQuantumErrorCorrection.Papers.ProductCss22.MetaCheck",
+      "QatlibQuantumErrorCorrection.Papers.ProductCss22.ProductRank",
+      "QatlibQuantumErrorCorrection.Papers.ProductCss22.Readout"
+    ],
+    "supplemental_results": 3,
+    "theorems": 15,
+    "title": "Classical product code constructions for quantum Calderbank-Shor-Steane codes",
+    "year": "2024"
+  }
+}
