@@ -1,6 +1,6 @@
 module
 
-public import Qatlib.Concepts.ErrorCorrection.CssBuild.Constructions
+public import Qatlib.Concepts.Coding.Codes.ErrorCorrection.CssBuild.Constructions
 
 /-!
 # CssAlgebra
