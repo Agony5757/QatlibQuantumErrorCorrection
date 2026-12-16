@@ -1,20 +1,30 @@
-# Quantum error correction and fault tolerance
+<div align="center">
 
-[简体中文](README.zh.md) · [Plan #1](https://github.com/quantum-atlas-ai/QatlibQuantumErrorCorrection/issues/1) · [Ledger #3](https://github.com/quantum-atlas-ai/QatlibQuantumErrorCorrection/issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+# Qatlib · Quantum error correction and fault tolerance
 
-This library starts with the algebra of CSS codes and covers quantum error correction and fault tolerance. The [paper index](metadata/papers.json) contains 2 records. Check each record for proved scope and remaining obligations.
+[简体中文](README.zh.md) · [Papers](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumErrorCorrection) · [Findings](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumErrorCorrection&tab=errata) · [Dependencies & builds](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?tab=build) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
-We formalize original research papers. Reviews, surveys, tutorials, lecture notes and textbooks help locate primary sources. They remain available for citation and do not count as new formalization targets.
+</div>
 
-Batch 92 audits the [original 722 candidates](workflow/intake.json). Batches 93–105 review the [103 A25 candidates](workflow/a25-candidates.csv) from [Circuits batches 66–78](https://github.com/quantum-atlas-ai/QatlibQuantumCircuits/blob/68d854f3fae21d7787e173199df95b3e99670854/workflow/intake.json). Use `python3 -B scripts/fetch_papers.py --list --batch 93` to inspect the first group. Only a frozen batch can be downloaded. Batch 106 audits all 825 candidates.
+The library studies how classical codes give rise to quantum error-correcting codes. Its CSS constructions relate duality to the number of encoded qubits and the code distance.
 
-Build this domain library independently. Qatlib provides common definitions, algorithm interfaces and Zoo papers. Domain-specific results and their evidence live here. Consult Metadata for references without installing other domain repositories. [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates) are available separately.
+The [paper index](metadata/papers.json) links each record to its source edition, Lean declarations and proof coverage. Check the hypotheses and remaining gaps before reusing a result.
 
-The [version lock](workflow/baseline.json) pairs Qatlib v2026.12.10 with Metadata v2026.12.10 (schema v4).
+## Using this library
 
-## Using a result
+Install [elan](https://github.com/leanprover/elan) and run the commands from the repository root. The [toolchain](lean-toolchain) selects Lean 4.35.0. [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) is the only direct [Lake dependency](lakefile.toml). You can build this library without cloning other domain repositories.
 
-Install [elan](https://github.com/leanprover/elan) and work in the repository root. Use the pinned [Lean toolchain](lean-toolchain) and [Lake manifest](lake-manifest.json). The only direct package dependency is [Qatlib](https://github.com/quantum-atlas-ai/qatlib).
+Taking the dual preserves the number of encoded qubits and the code distance. The example checks a CSS construction on three coordinates.
+
+```lean
+import QatlibQuantumErrorCorrection.Concepts.CssAlgebra.Duality
+
+#check QatlibQuantumErrorCorrection.Concepts.CssAlgebra.dual_preserves_parameters
+```
+
+[Theorem source](QatlibQuantumErrorCorrection/Concepts/CssAlgebra/Duality.lean) · [Worked example](verification/DomainConsumer.lean)
+
+To build just this module, inspect its dependencies, fetch the required cache entries and then run Lake.
 
 ```sh
 python3 -B scripts/check.py plan --target QatlibQuantumErrorCorrection.Concepts.CssAlgebra.Duality
@@ -22,28 +32,29 @@ python3 -B scripts/check.py cache --target QatlibQuantumErrorCorrection.Concepts
 lake build +QatlibQuantumErrorCorrection.Concepts.CssAlgebra.Duality
 ```
 
-```lean
-import QatlibQuantumErrorCorrection.Concepts.CssAlgebra.Duality
-```
+## Papers and findings
 
-[Consumer example](verification/DomainConsumer.lean) · The dual of the three-coordinate CSS example preserves its encoded qubit count and distance.
+We formalize results from original research papers. Reviews, surveys, tutorials, lecture notes and textbooks serve as background and help locate primary sources.
 
-## Pinned papers
+Each [paper record](metadata/papers) stores findings in `errata`. The record distinguishes confirmed defects, documented observations and cases where review found no defect. [Open an issue](https://github.com/quantum-atlas-ai/QatlibQuantumErrorCorrection/issues/new) with the source edition, page or equation, and supporting evidence.
 
-The [source roster](workflow/batch-roster.json) records the selected editions. From the repository root, use Python 3.11 or later to list and download the same selection. The downloader verifies SHA-256 digests.
+### Source editions
+
+With Python 3.11 or later, list the default selection from the [source list](workflow/batch-roster.json) before downloading. The downloader verifies each file against its recorded SHA-256 digest.
 
 ```sh
 python3 -m venv ../QatlibQuantumErrorCorrection-paper-tools
 . ../QatlibQuantumErrorCorrection-paper-tools/bin/activate
 python -m pip install 'qatlas-cli==0.34.0'
-python -B scripts/fetch_papers.py --check
-python -B scripts/fetch_papers.py --list --batch 1
-python -B scripts/fetch_papers.py --download ../QatlibQuantumErrorCorrection-papers --batch 1
+python -B scripts/fetch_papers.py --list
+python -B scripts/fetch_papers.py --download ../QatlibQuantumErrorCorrection-papers
 ```
 
-## Full verification
+## Verification
 
-The first build also prepares locked upstream dependencies. For library-wide verification, use the commands below. The full set of checks is in [GitHub Actions](.github/workflows/verify.yml).
+The [version record](workflow/baseline.json) pairs [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) with [Metadata v2026.12.10](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.10). The [Lake manifest](lake-manifest.json) fixes transitive dependencies. The [verification workflow](.github/workflows/verify.yml) lists all checks.
+
+For a full build, check the library and its axioms, then run the example above.
 
 ```sh
 python3 -B scripts/check.py lint
@@ -53,4 +64,4 @@ python3 -B scripts/check.py audit
 lake --no-build lean verification/DomainConsumer.lean
 ```
 
-[Upstream pins](workflow/baseline.json) · [Metadata v4](metadata/manifest.json) · [Qatlib](https://github.com/quantum-atlas-ai/qatlib)
+[Qatlib](https://github.com/quantum-atlas-ai/qatlib) · [Metadata v4](metadata/manifest.json) · [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates)
