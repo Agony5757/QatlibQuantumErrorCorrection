@@ -4,6 +4,8 @@
 
 本仓以 CSS 码的代数结构为起点，研究量子纠错与容错编码。 [论文索引](metadata/papers.json)有 2 条登记，具体证明范围与缺口见各篇记录。
 
+第 92 批验收[原 722 篇](workflow/intake.json)。第 93–105 批核对[电路仓原第 66–78 批](https://github.com/quantum-atlas-ai/QatlibQuantumCircuits/blob/68d854f3fae21d7787e173199df95b3e99670854/workflow/intake.json)的 [A25 组 103 篇候选](workflow/a25-candidates.csv)。用 `python3 -B scripts/fetch_papers.py --list --batch 93` 查看首批，固定原件后方可下载。第 106 批验收全部 825 篇。
+
 各领域仓独立构建。Qatlib 提供通用定义、算法接口与 Zoo 论文。这里保留领域论文的原文主张和证明。跨论文引用可在 Metadata 查询，其他领域仓无需安装。[可选计算证书](https://github.com/quantum-atlas-ai/qatlib-certificates)按需领取。
 
 ## 实际调用

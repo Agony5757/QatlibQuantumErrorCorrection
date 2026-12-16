@@ -1,6 +1,7 @@
 """List a numbered batch or reproduce its frozen arXiv PDF bytes."""
 
 import argparse
+import csv
 import hashlib
 import json
 import re
@@ -26,6 +27,10 @@ def validate():
     intake = read("intake.json")
     roster = read("batch-roster.json")
     rows = intake["papers"]
+    identities = [(r["assigned_field"], r["field_ordinal"], r["completion_batch"], r["arxiv_id"], r["qatlas_id"])
+                  for r in rows]
+    if hashlib.sha256(json.dumps(identities).encode()).hexdigest() != "514bcfcd40a5f497b6be5389014d1aa44b5a7801c045537bc929d6e4a1aed2fa":
+        raise ValueError("Historical identities or numbering changed")
     if len(rows) != intake["works"]:
         raise ValueError("Intake count differs from the frozen manifest")
     by_field = defaultdict(list)
@@ -50,6 +55,30 @@ def validate():
             raise ValueError(f"Mixed or invalid batch {batch['number']}")
         if batch["number"] != members[0]["completion_batch"] or batch["ordinals"] != [r["field_ordinal"] for r in members]:
             raise ValueError(f"Roster positions differ for batch {batch['number']}")
+
+    # The original 91 batches remain consecutive. Batch 92 remains their audit.
+    path = ROOT / "workflow/a25-candidates.csv"
+    if (intake["final_batch"] != 92 or intake["works"] != 722 or "A25" in intake["fields"] or
+            hashlib.sha256(path.read_bytes()).hexdigest() != "76e9cfdda040d0c4e2a5afd75d33a05952259fe5b6124c1efec6434db50fb79e"):
+        raise ValueError("A25 handoff or historical audit changed")
+    with path.open(encoding="utf-8", newline="") as src:
+        extra = list(csv.DictReader(src))
+    for ordinal, row in enumerate(extra, 1):
+        batch = 93 + (ordinal - 1) // 8
+        if (row["assigned_field"] != "A25" or int(row["field_ordinal"]) != ordinal or
+                int(row["completion_batch"]) != batch or int(row["original_batch"]) != batch - 27):
+            raise ValueError("A25 handoff order changed")
+        row.update(field_ordinal=ordinal, completion_batch=batch, disposition="unreviewed")
+        by_batch[batch].append(row)
+    rows = rows + extra
+    if (len(extra) != 103 or set(by_batch) != set(range(1, 106)) - {92} or
+            any(len({r[k] for r in rows}) != 825 for k in ("arxiv_id", "qatlas_id"))):
+        raise ValueError("Duplicate work or incorrect batch in A25 handoff")
+    added = [{"number": b, "field": "A25", "ordinals": [r["field_ordinal"] for r in by_batch[b]]}
+             for b in range(93, 106)]
+    intake = {**intake, "papers": rows, "works": len(rows), "fields": {**intake["fields"], "A25": 103},
+              "batches": batches + added, "historical_audit_batch": 92, "final_batch": 106}
+
     locked_by_batch = defaultdict(list)
     registered = {r["arxiv_id"]: r for r in rows}
     locks = roster["papers"]
@@ -129,6 +158,8 @@ def main():
         if args.check:
             print(f"INTAKE_OK works={intake['works']} batches={len(batches)} frozen={sum(map(len, locked.values()))}")
             return
+        if args.batch in (92, 106):
+            parser.error("audit only, no paper selection")
         rows = locked.get(args.batch)
         if args.batch not in batches:
             parser.error(f"unknown paper batch {args.batch}")

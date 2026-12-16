@@ -1,0 +1,104 @@
+assigned_field,field_ordinal,original_batch,completion_batch,arxiv_id,qatlas_id,doi,title,primary_topic
+A25,1,66,93,2404.16728,qa_01m0qvg14ps76tkqbh3exe6kq5,,High-fidelity and Fault-tolerant Teleportation of a Logical Qubit using Transversal Gates and Lattice Surgery on a Trapped-ion Quantum Computer,B09
+A25,2,66,93,2309.08663,qa_01m0qvezc53svnxw4y9vqj9tgg,10.1103/physreva.109.062438,"Implementing fault-tolerant non-Clifford gates using the [[8,3,2]] color code",A25
+A25,3,66,93,2311.10686,qa_01m0qvfccfh1zaqnysj2d93k8j,10.1145/3689826,Realistic Cost to Execute Practical Quantum Circuits using Direct Clifford+T Lattice Surgery Compilation,B09
+A25,4,66,93,2601.22939,qa_01m0qvkwbzyrwmes9zhf8dt0jh,,Fast magic state preparation by gauging higher-form transversal gates in parallel,A25
+A25,5,66,93,2404.13202,qa_01m0qvg21fna5jbedzj7ey3nzs,10.3390/s25061854,Lattice Surgery for Dummies,B09
+A25,6,66,93,1709.02318,qa_01m0qv67gnq3ap2njb96yt4y7e,10.22331/q-2018-05-04-62,Lattice Surgery with a Twist: Simplifying Clifford Gates of Surface Codes,A25
+A25,7,66,93,1903.11634,qa_01m0qv7rgf131nehfpa8rdsh4h,10.1126/sciadv.aay4929,A fault-tolerant non-Clifford gate for the surface code in two dimensions,A25
+A25,8,66,93,2510.20890,qa_01m0qvk755eta2zrp7h3szyfzf,,Hybrid Lattice Surgery: Non-Clifford Gates via Non-Abelian Surface Codes,B09
+A25,9,67,94,2502.01864,qa_01m0qvhmhtnk9bcx6yzgqzk7dv,,Quantum Codes with Addressable and Transversal Non-Clifford Gates,A25
+A25,10,67,94,2109.02746,qa_01m0qvbhqd7q3tsppk0n7mb2gb,10.1103/prxquantum.3.010331,Universal quantum computing with twist-free and temporally encoded lattice surgery,B09
+A25,11,67,94,2408.13130,qa_01m0qvgr8z5s46jtexy261m6k8,,"Quantum Rainbow Codes: Achieving Linear Rate, Growing Distance and Transversal Non-Clifford Gates with Generalised Colour Codes",A25
+A25,12,67,94,2505.00427,qa_01m0qvj6696zv0g59hwybzsd4x,,A new approximate Eastin-Knill theorem,B09
+A25,13,67,94,2603.05429,qa_01m0qvm80ms2hqn9wqx2kjr10s,,Constant depth magic state cultivation with Clifford measurements by gauging,A25
+A25,14,67,94,2601.23109,qa_01m0qvkxpf94awf4d3dea8y1e4,,TopoLS: Lattice Surgery Compilation via Topological Program Transformations,B09
+A25,15,67,94,1407.5103,qa_01m0qv3f39kxqe44acjc51wd9e,,Quantum computing by color-code lattice surgery,B09
+A25,16,67,94,2501.04612,qa_01m0qvhfm1k4pvqhz3jn3wk4md,10.1038/s41567-025-03090-6,Realizing Lattice Surgery on Two Distance-Three Repetition Codes with Superconducting Qubits,B09
+A25,17,68,95,2401.15829,qa_01m0qvfmtj5pyne6g9xxch0pxq,10.22331/q-2026-04-13-2061,Efficient and high-performance routing of lattice-surgery paths on three-dimensional lattice,B09
+A25,18,68,95,0801.2360,qa_01m0qtz0rg2kmcq3hwkrxakwzd,10.1103/physreva.78.012353,Subsystem stabilizer codes cannot have a universal set of transversal gates for even one encoded qudit,B09
+A25,19,68,95,2503.18657,qa_01m0qvhsyjc516h6m2nfh7kxn3,,Efficient Magic State Cultivation on $\mathbb{RP}^2$,A25
+A25,20,68,95,1711.04921,qa_01m0qv6cgx2fap2f5nexmzhsg2,10.1088/2058-9565/aac450,Lattice Surgery on the Raussendorf Lattice,B09
+A25,21,68,95,2510.24615,qa_01m0qvk72ef73wm3prvg25xgwj,,Efficient magic state cultivation with lattice surgery,A25
+A25,22,68,95,quant-ph/0311014,qa_01m0qtvsgtbg23dfv70t9a7e06,10.1103/physreva.72.052335,Fault-Tolerant Logical Gate Networks for CSS Codes,B09
+A25,23,68,95,1408.1720,qa_01m0qv3hh125nasdeyek138et9,10.1103/physreva.91.012305,Fault-tolerant logical gates in quantum error-correcting codes,B09
+A25,24,68,95,1608.05208,qa_01m0qv57w3d0j653ya6aedbx40,10.1088/1367-2630/aa5709,Lattice Surgery Translation for Quantum Computation,B09
+A25,25,69,96,2512.13908,qa_01m0qvkpemnrjanh53z8jgyzsp,,Magic state cultivation on a superconducting quantum processor,A25
+A25,26,69,96,1801.04255,qa_01m0qv6k5912zacz1raxsd7ymy,10.1103/physreva.100.012312,Three-dimensional surface codes: Transversal gates and fault-tolerant architectures,A25
+A25,27,69,96,2410.07045,qa_01m0qvh04tp929htazd85bqxpq,,Universal transversal gates,B09
+A25,28,69,96,2512.04169,qa_01m0qvkqckkdm786byep68n69h,,Exploiting Movable Logical Qubits for Lattice Surgery Compilation,B09
+A25,29,69,96,2510.21149,qa_01m0qvk70tj4kf6cbmxdwck59e,,Runtime reduction in lattice surgery utilizing time-like soft information,B09
+A25,30,69,96,2602.09788,qa_01m0qvm1p0af81t9k1qnr9ypev,,Construction of the full logical Clifford group for high-rate quantum Reed-Muller codes using only transversal and fold-transversal gates,B09
+A25,31,69,96,2604.15099,qa_01m0qvmh3ycame5z1r1r1j2x91,,O3LS: Optimizing Lattice Surgery via Automatic Layout Searching and Loose Scheduling,B09
+A25,32,69,96,2504.20847,qa_01m0qvj0my1mmcdgt3bm5y80p6,,Transversal Gates in Nonadditive Quantum Codes,B09
+A25,33,70,97,1710.07256,qa_01m0qv6asvvtpcvjtmtvsdwkva,10.1103/physrevx.8.021047,The disjointness of stabilizer codes and limitations on fault-tolerant logical gates,B09
+A25,34,70,97,2507.09684,qa_01m0qvjpc6r5ptydexq2m76gam,10.1103/m7zy-16fl,Using a Kerr interaction for GKP magic state preparation,A25
+A25,35,70,97,2410.14662,qa_01m0qvh1hqf90wffjbg9bzdhbp,,Quantum LDPC Codes with Transversal Non-Clifford Gates via Products of Algebraic Codes,A25
+A25,36,70,97,1702.00591,qa_01m0qv5p31gjh8jc9z5bfgts9w,10.1038/s41534-017-0035-1,Optimization of Lattice Surgery is NP-Hard,B09
+A25,37,70,97,2511.02900,qa_01m0qvkdnzgae6mc8jznt3pnse,10.1103/j2q4-bnc6,Clifford Hierarchy Stabilizer Codes: Transversal Non-Clifford Gates and Magic,A25
+A25,38,70,97,2601.19677,qa_01m0qvkv6nta7270w24mwh5y9k,,"Transversal gates of the ((3,3,2)) qutrit code and local symmetries of the absolutely maximally entangled state of four qutrits",B09
+A25,39,70,97,2410.14631,qa_01m0qvh1g9bsk1cahxx5zvgn25,,Transversal non-Clifford gates for quantum LDPC codes on sheaves,A25
+A25,40,70,97,1806.02359,qa_01m0qv707q4mcc304748ypxard,10.1103/physrevlett.122.080504,Fault-Tolerant Logical Gates in the IBM Quantum Experience,B09
+A25,41,71,98,2409.17595,qa_01m0qvgw9gn113wjx8ga84jnmc,,Magic state cultivation: growing T states as cheap as CNOT gates,A25
+A25,42,71,98,2310.06917,qa_01m0qvf4rfmb85wkggmxgd8r1j,10.1103/prxquantum.5.020360,Cross-cap defects and fault-tolerant logical gates in the surface code and the honeycomb Floquet code,B09
+A25,43,71,98,2509.01224,qa_01m0qvk1d96mxz8edbj3ch70p5,,Cutting stabiliser decompositions of magic state cultivation with ZX-calculus,A25
+A25,44,71,98,1902.07725,qa_01m0qv7p30g8c15mezhk1mbvbz,10.22331/q-2020-03-23-245,Continuous groups of transversal gates for quantum error correcting codes from finite clock reference frames,B09
+A25,45,71,98,2504.10591,qa_01m0qvj0n93x0b1ya16frrw5pv,10.1109/qce65121.2025.00061,Lattice Surgery Compilation Beyond the Surface Code,B09
+A25,46,71,98,1409.8320,qa_01m0qv3k1wq8rqf4zajzq9zbqh,,Classification of transversal gates in qubit stabilizer codes,B09
+A25,47,71,98,2509.08658,qa_01m0qvk3kc308b463x5b9gwjcs,10.22331/q-2026-06-12-2134,Simulating magic state cultivation with few Clifford terms,A25
+A25,48,71,98,1810.10037,qa_01m0qv7br5jzkg9ech0kpkrjqd,10.1088/1367-2630/ab0199,Code Deformation and Lattice Surgery Are Gauge Fixing,B09
+A25,49,72,99,2507.05392,qa_01m0qvjjmysnwc6464cv4cnrj7,,Asymptotically Good Quantum Codes with Addressable and Transversal Non-Clifford Gates,A25
+A25,50,72,99,1111.4022,qa_01m0qv1chwvp4y6xp307g3n506,10.1088/1367-2630/14/12/123011,Surface code quantum computing by lattice surgery,B09
+A25,51,72,99,2604.01874,qa_01m0qvmh2dhcfkjk2e5hq2rw3a,,Transversal non-Clifford gates on almost-good quantum LDPC and quantum locally testable codes,A25
+A25,52,72,99,1808.06709,qa_01m0qv76pqr87gdg3f7xt33k4c,,Low overhead quantum computation using lattice surgery,B09
+A25,53,72,99,2201.05678,qa_01m0qvc25hjgxd0kmyx4msa2rq,10.1103/physrevresearch.4.023090,A circuit-level protocol and analysis for twist-based lattice surgery,B09
+A25,54,72,99,2507.15056,qa_01m0qvjp0rd8e5e3dq1h7f37kk,,Transversal non-Clifford gates on qLDPC codes breaking the $\sqrt{N}$ distance barrier and quantum-inspired geometry with $\mathbb{Z}_2$ systolic freedom,A25
+A25,55,72,99,2403.01353,qa_01m0qvfwjyxekbx4nv1wzkfyfp,10.1088/2058-9565/adc6b6,Spatially parallel decoding for multi-qubit lattice surgery,B09
+A25,56,72,99,2408.09254,qa_01m0qvgpnqhyhcqk56jhrebzgx,,Asymptotically Good Quantum Codes with Transversal Non-Clifford Gates,A25
+A25,57,73,100,2406.18764,qa_01m0qvgacp5kw63r9b7cjkeg09,,Resource overheads and attainable rates for trapped-ion lattice surgery,B09
+A25,58,73,100,2310.16982,qa_01m0qvf6s10bmydz57n3md29ww,10.1103/wcxs-w69t,Non-Clifford and parallelizable fault-tolerant logical gates on constant and almost-constant rate homological quantum LDPC codes via higher symmetries,B09
+A25,59,73,100,1810.09575,qa_01m0qv7bpqv2pvr5sw0gfv929q,,Transversal gates and error propagation in 3D topological codes,B09
+A25,60,73,100,2312.01246,qa_01m0qvffwy88v4ca59zwm32v9g,,Co-Designed Superconducting Architecture for Lattice Surgery of Surface Codes with Quantum Interface Routing Card,B09
+A25,61,73,100,2609.19116,qa_01m324ev1hrssbheerbayyn5sg,,Comparing magic state cultivation methods using matrix product states,A25
+A25,62,73,100,2109.02677,qa_01m0qvbjhfbsd32y6xz7r4bj3v,10.1103/physreva.105.052410,High-Fidelity Magic-State Preparation with a Biased-Noise Architecture,A25
+A25,63,73,100,1801.07035,qa_01m0qv6jpxg27sda10dwmm1vx4,10.1103/physreva.99.022330,Transversality and lattice surgery: exploring realistic routes towards coupled logical qubits with trapped-ion quantum processors,B09
+A25,64,73,100,2510.19809,qa_01m0qvk8k4ntmap6nha703z46q,,Good quantum codes with addressable and parallelizable transversal non-Clifford gates,A25
+A25,65,74,101,1606.06072,qa_01m0qv51t8tbfwa6bftrkf6fnv,10.1103/physreva.95.012321,"State injection, lattice surgery and dense packing of the deformation-based surface code",B09
+A25,66,74,101,2410.07327,qa_01m0qvh2eqqw8ndzbt0sw25m84,10.1103/physrevresearch.7.023080,Code switching revisited: Low-overhead magic state preparation using color codes,A25
+A25,67,74,101,2502.01743,qa_01m0qvhmfczfa18bm259wnqb7y,,Efficient Magic State Cultivation on the Surface Code,A25
+A25,68,74,101,1805.11127,qa_01m0qv6vn161a3rtds0dbj522g,10.1088/2058-9565/aadd1a,Mapping of Lattice Surgery-based Quantum Circuits on Surface Code Architectures,B09
+A25,69,74,101,2004.11893,qa_01m0qv9aw98m04nt4p7bwx16rp,10.1103/physrevlett.126.150503,Using Quantum Metrological Bounds in Quantum Error Correction: A Simple Proof of the Approximate Eastin-Knill Theorem,B09
+A25,70,74,101,1304.3709,qa_01m0qv2ef91wyrd0q58vz09j61,10.1103/physrevlett.111.090505,Universal fault-tolerant quantum computation with only transversal gates and error correction,B09
+A25,71,74,101,2510.01319,qa_01m0qvk6nfkxhrm3ht72r0nskf,,A robust phase of continuous transversal gates in quantum stabilizer codes,A25
+A25,72,74,101,2609.18922,qa_01m32zatjtv8ky0v4bsjkdgecs,,Exact logical error rates for magic state cultivation,A25
+A25,73,75,102,2307.14425,qa_01m0qvena2rs5p63fm9nk2p34x,10.1103/physreva.109.042416,Code conversion with the quantum Golay code for a universal transversal gate set,A25
+A25,74,75,102,1711.05752,qa_01m0qv6den9hgfbh7dw30bswtm,10.1103/physrevresearch.2.013285,Quantum Origami: Transversal Gates for Quantum Computation and Measurement of Topological Order,B09
+A25,75,75,102,2405.11719,qa_01m0qvg8bqvm7yf50z2bkdyb1s,10.1103/hkgn-hhqx,Non-Abelian Self-Correcting Quantum Memory and Transversal Non-Clifford Gate beyond the $n^{1/3}$ Distance Barrier,A25
+A25,76,75,102,1808.02892,qa_01m0qv76sa22577jy3dp2tjvd3,10.22331/q-2019-03-05-128,A Game of Surface Codes: Large-Scale Quantum Computing with Lattice Surgery,B09
+A25,77,75,102,2506.08182,qa_01m0qvjfjj9tz5ypbn6a99ptfk,10.22331/q-2026-08-10-2187,Quantum Resource Comparison for Two Leading Surface Code Lattice Surgery Approaches,B09
+A25,78,75,102,2404.07828,qa_01m0qvg1b6j79w4pe1ggsphg17,10.4204/eptcs.406.4,Scalable Spider Nests (...Or How to Graphically Grok Transversal Non-Clifford Gates),A25
+A25,79,75,102,2404.18369,qa_01m0qvg2vbc0y4ss87v0c7zbyj,10.1109/isca59077.2024.00032,A SAT Scalpel for Lattice Surgery: Representation and Synthesis of Subroutines for Surface-Code Fault-Tolerant Quantum Computing,B09
+A25,80,75,102,2506.04620,qa_01m0qvjfppnr2c40n6b73tejy7,,A Resource Allocating Compiler for Lattice Surgery,B09
+A25,81,76,103,2006.03071,qa_01m0qv9me6a07tcdvdre1rp2vd,10.1038/s41586-020-03079-6,Entangling logical qubits with lattice surgery,B09
+A25,82,76,103,2103.13404,qa_01m0qvarh1gnat6ytwvgchmq5w,10.1103/prxquantum.2.030337,Fault-tolerant logical gates in holographic stabilizer codes are severely restricted,B09
+A25,83,76,103,2603.03542,qa_01m0qvmaxgwnkyyvjzjayt9tqf,,Quantum Lego Power-up: Designing Transversal Gates with Tensor Networks,B09
+A25,84,76,103,2409.00529,qa_01m0qvgw6b0ay2hc0wtqp132te,10.1007/978-981-97-8943-6_11,Type-Based Verification of Connectivity Constraints in Lattice Surgery,B09
+A25,85,76,103,2403.03272,qa_01m0qvfwv7zn0v0ey7mzxye60x,,Correlated decoding of logical algorithms with transversal gates,B09
+A25,86,76,103,2407.03973,qa_01m0qvggc089kn77809krt626f,10.1109/tit.2024.3521638,Logical Operators and Fold-Transversal Gates of Bivariate Bicycle Codes,B09
+A25,87,76,103,2603.06513,qa_01m0qvmag56m7h4xc8r81grx5p,,"Remote Entanglement in Lattice Surgery: To Distill, or Not to Distill",B09
+A25,88,76,103,2504.15747,qa_01m0qvj18kwkdmmf4kedkmyhjs,10.1103/ppng-vbqj,Lattice surgery-based logical state teleportation via noisy links,B09
+A25,89,77,104,2010.02238,qa_01m0qva376nbrkhbpf6hw3kcv7,10.1103/physrevresearch.3.013118,A four-dimensional toric code with non-Clifford transversal gates,B09
+A25,90,77,104,2012.05842,qa_01m0qvabvf2k629hybngj5a00e,,Limitations on transversal gates for hypergraph product codes,B09
+A25,91,77,104,2305.15972,qa_01m0qvedm3vc0fex95036c6ek3,,Logical Magic State Preparation with Fidelity Beyond the Distillation Threshold on a Superconducting Quantum Processor,A25
+A25,92,77,104,2504.11805,qa_01m0qvj0ezx56k2sby2efq7cmx,,Network-Integrated Decoding System for Real-Time Quantum Error Correction with Lattice Surgery,B09
+A25,93,77,104,2510.13541,qa_01m0qvk9e63n3envatvam84203,,Lattice surgery with Bell measurements: Modular fault-tolerant quantum computation at low entanglement cost,B09
+A25,94,77,104,2511.22290,qa_01m0qvkfvdhsabhkksk20xt3zy,,Untangling Surface Codes: Bridging Braids and Lattice Surgery,B09
+A25,95,77,104,2512.20435,qa_01m0qvkq1g05p7gv1bg38ry73j,,Scaling roadmap for modular trapped-ion QEC and lattice-surgery teleportation,B09
+A25,96,77,104,2411.17519,qa_01m0qvh5bpe292n8a9xh0jrqtz,,High-Performance and Scalable Fault-Tolerant Quantum Computation with Lattice Surgery on a 2.5D Architecture,B09
+A25,97,78,105,2405.17688,qa_01m0qvg5m4n9e2d5162gsmskw0,10.4230/lipics.tqc.2024.1,Multi-qubit Lattice Surgery Scheduling,B09
+A25,98,78,105,2503.19758,qa_01m0qvhwqwxcfgeb37fn7ncqd8,,Magic teleportation with generalized lattice surgery,B09
+A25,99,78,105,2204.13228,qa_01m0qvcg1c0rdtzr86dds9pw0z,,Qudit lattice surgery,B09
+A25,100,78,105,2512.06484,qa_01m0qvkmcpapc64wg9sthg1qed,,PureMagic: A Dynamic Scheduler for Lattice Surgery,B09
+A25,101,78,105,2305.07023,qa_01m0qvecgevpan3yej875xbjr0,10.1103/physrevlett.131.240601,A Family of Quantum Codes with Exotic Transversal Gates,B09
+A25,102,78,105,2503.15751,qa_01m0qvhshs6vtcdk0dfcfz7r8v,10.1103/vrty-qs5h,Universal fault tolerant quantum computation in 2D without getting tied in knots,A25
+A25,103,78,105,2509.05212,qa_01m0qvk336pdsekkr3ewcbb5a7,,Fold-transversal surface code cultivation,A25
