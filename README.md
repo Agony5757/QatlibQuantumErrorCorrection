@@ -4,6 +4,8 @@
 
 This library starts with the algebra of CSS codes and covers quantum error correction and fault tolerance. The [paper index](metadata/papers.json) contains 2 records. Check each record for proved scope and remaining obligations.
 
+Batch 92 audits the [original 722 candidates](workflow/intake.json). Batches 93–105 review the [103 A25 candidates](workflow/a25-candidates.csv) from [Circuits batches 66–78](https://github.com/quantum-atlas-ai/QatlibQuantumCircuits/blob/68d854f3fae21d7787e173199df95b3e99670854/workflow/intake.json). Use `python3 -B scripts/fetch_papers.py --list --batch 93` to inspect the first group. Only a frozen batch can be downloaded. Batch 106 audits all 825 candidates.
+
 Build this domain library independently. Qatlib provides common definitions, algorithm interfaces and Zoo papers. Domain-specific results and their evidence live here. Consult Metadata for references without installing other domain repositories. [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates) are available separately.
 
 ## Using a result
