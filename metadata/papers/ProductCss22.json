@@ -1,0 +1,327 @@
+{
+  "id": "ProductCss22",
+  "cite_key": "ProductCss22",
+  "title": "Classical product code constructions for quantum Calderbank-Shor-Steane codes",
+  "authors": [
+    "Dimiter Ostrev",
+    "Davide Orsucci",
+    "Francisco Lázaro",
+    "Balazs Matuz"
+  ],
+  "year": "2024",
+  "venue": "Quantum 8, 1420",
+  "arxiv_id": "2209.13474",
+  "doi": "10.22331/q-2024-07-22-1420",
+  "summary": "The paper builds binary CSS codes by combining classical product and tensor-product checks. It studies check redundancy, the distance of a symmetric single-parity-check family, and decoding with faulty syndrome measurements.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/2209.13474v2",
+    "version": "v2",
+    "sha256": "c8707f2c08743ddddbf2f0545019eed37ec984bb5d6a042ecb0d48d5638ac9de"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "§2.4, pp. 5–6, Eq. (5) and the following paragraph",
+      "statement": "Binary CSS check matrices satisfying Hx Hzᵀ = 0 encode n − rank Hx − rank Hz logical qubits. In the binary Pauli representation, X checks test the Z part of an error and Z checks test its X part.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "§3.1, Definition 1, pp. 6–7, Eqs. (10)–(12)",
+      "statement": "For any two compatible binary CSS pairs, take the vertical stack of H₁ˣ ⊗ I and I ⊗ H₂ˣ as X checks, and H₁ᶻ ⊗ H₂ᶻ as Z checks. Their product with the Z transpose vanishes.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "§§2.2–2.3 and §3.1, p. 7, asymmetric parameter table",
+      "statement": "For the asymmetric construction the X nullity equals k₁ˣ k₂ˣ and the Z check rank equals r₁ᶻ r₂ᶻ. The number of encoded qubits is therefore k₁ˣ k₂ˣ − r₁ᶻ r₂ᶻ, where kᵢˣ is the nullity of the corresponding binary X matrix.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "§3.1, p. 7, asymmetric parameter table",
+      "statement": "On n₁n₂ physical qubits there are m₁ˣn₂ + n₁m₂ˣ X rows and m₁ᶻm₂ᶻ Z rows. X redundancy is (m₁ˣ − r₁ˣ)n₂ + n₁(m₂ˣ − r₂ˣ) + r₁ˣr₂ˣ. Row and column weights depend on the corresponding component weights.",
+      "aspects": [
+        "resource"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "§3.1, p. 7 and Appendix A.1–A.3",
+      "statement": "For components with defined nonzero classical distances, the asymmetric pure Z distance is the product of the component pure Z distances, whereas the pure X distance is the smaller pure X distance. Logical distance need not equal the product of the component logical distances.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "§§3.2–3.3, Definitions 2–3 and Eqs. (14)–(23)",
+      "statement": "Four compatible component CSS codes define the symmetric two-fold construction. For the D-fold construction using D² components, each pair of intersecting X and Z tensor blocks commutes. Product kernels give the dimensions and pure-distance bounds.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "§3.4, Definition 4 and Appendix A.4",
+      "statement": "For the symmetric SPC(D,s) family with D ≥ 2 and positive integer s, the length is (s 2^D)^D, the dimension is 2(s 2^D − 1)^D − (s 2^D)^D, and the X and Z logical and pure distances equal 2^D. In particular distance grows with D.",
+      "aspects": [
+        "math",
+        "asymptotic",
+        "resource"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "§4, Eqs. (25)–(26), §5.1 and Appendix A.5",
+      "statement": "SPC(3,1) has parameters [[512,174,8]], binary check row weight 8, column weight 3 and 23 dependent rows per matrix. For SPC(3,s), a complete meta-check code has distance 3 and can locate one syndrome-bit error.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c009",
+      "locator": "§5.1, pp. 14–15, Eq. (37)",
+      "statement": "For any binary m by n check matrix H of rank r, there is an (m − r) by m matrix M whose kernel is the column space of H. Thus M H = 0, and for any data error e and readout error f the measured syndrome He + f has meta-syndrome M f.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "c010",
+      "locator": "§5.2, p. 15, Eq. (38)",
+      "statement": "If M annihilates H then the extended matrix with top row of blocks H, I and bottom row 0, M maps the concatenated errors (e,f) to (He + f, M(He + f)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c011",
+      "locator": "§§4.2–4.3, §5.3, Figs. 2–3 and Appendix B",
+      "statement": "The reported numerical comparison uses maximum-likelihood decoding under erasures and quaternary belief propagation under depolarization. Under the paper’s readout model, the SPC(3) simulations at p = 10⁻³ show a low-noise floor near 3 × 10⁻⁵. This is a numerical observation.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c012",
+      "locator": "§6, parallel measurement discussion and Fig. 1",
+      "statement": "Array row checks may be measured in parallel and column checks in a second step. The column permutation in the CSS construction obstructs direct geometric alignment for Z checks on a two-dimensional array.",
+      "aspects": [
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.encoded_rank_balance",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.product_syndrome",
+      "claims": [
+        "c001"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.checks_commute",
+      "claims": [
+        "c002"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.x_nullity",
+      "claims": [
+        "c003"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.encoded_product",
+      "claims": [
+        "c003"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.complete_meta_checks",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.noisy_meta_syndrome",
+      "claims": [
+        "c009"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.extended_readout",
+      "claims": [
+        "c010"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.inner_inverse",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.rank_kronecker",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.kernel_projection",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.check_kernel_eq_range",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.crossings_annihilate",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.crossings_readout",
+      "claims": [],
+      "supplemental": "s002"
+    },
+    {
+      "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.undetected_iff_realizable",
+      "claims": [],
+      "supplemental": "s003"
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "A finite rectangular matrix over a field admits an inner inverse and a projection onto its kernel. The rank of a Kronecker product is multiplicative.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§3.1, p. 7",
+        "note": "Auxiliary linear algebra for a proof of the asymmetric dimension formula over the binary field."
+      }
+    },
+    {
+      "id": "s002",
+      "statement": "For the asymmetric construction, crossing constraints indexed by pairs of X rows annihilate the product X matrix and cancel the noiseless contribution to the observed syndrome.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§§3.1 and 5.1",
+        "note": "This explicit family of relations may omit relations between dependent component rows."
+      }
+    },
+    {
+      "id": "s003",
+      "statement": "For complete meta-checks an error goes undetected precisely when the error vector itself is realizable as a noiseless syndrome.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "§5.1",
+        "note": "Consequence of the exact kernel description, valid even for a zero-dimensional quotient."
+      }
+    }
+  ],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Prove the product-code constructions, parameter and distance claims, and syndrome constraints for the original binary models.",
+      "boundary": "The asymmetric construction, its logical dimension, and generic readout identities are proved. The symmetric D-fold family, distance and decoding comparisons remain open. No simulation data are generated.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.checks_commute",
+          "coverage": "full",
+          "note": "Both stacked X blocks in (11) annihilate the transpose of (12) using the two input compatibility equations (10)."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.complete_meta_checks",
+          "coverage": "equivalent",
+          "note": "§5.1 uses elimination. Quotient coordinates supply exactly m − rank H rows with the same kernel, including the full-rank edge case."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.encoded_product",
+          "coverage": "full",
+          "note": "The §3.1 table follows for arbitrary finite binary CSS pairs, with redundant rows admitted. The theorem states the exact encoded count in the Qatlib CssData convention."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.encoded_rank_balance",
+          "coverage": "restricted",
+          "note": "§2.4 rank balance is specialized to the product code. It uses the encodedQubits definition and the CSS rank bound."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.extended_readout",
+          "coverage": "full",
+          "note": "The block matrix of (38) produces the readout and its meta-syndrome with no decoder assumptions."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.noisy_meta_syndrome",
+          "coverage": "generalization",
+          "note": "Any binary relation M H = 0 removes the data error for every e and every f. This includes the complete choice in (37)."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.product_syndrome",
+          "coverage": "restricted",
+          "note": "§2.4 uses the Pauli components in the opposite display order. The Qatlib pair is (X,Z) and the formula evaluates both product syndrome blocks."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.x_nullity",
+          "coverage": "full",
+          "note": "§3.1 X nullity follows by tensoring the two kernel projections."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Track SPC distance growth in the product degree D.",
+      "boundary": "No proof of the SPC(D,s) distance or its growth in D."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Check the row and column measurement schedule with a CSS-specific permutation on a two-dimensional array.",
+      "boundary": "The matrix statements do not model a measurement circuit, scheduling conflicts or physical routing."
+    },
+    "resource": {
+      "rank": "C",
+      "target": "Account for physical and logical qubits, parity checks, redundant rows and weights.",
+      "boundary": "Only the asymmetric logical count and the generic count of independent meta-check coordinates are covered. No full check-weight table or SPC resource estimates.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.complete_meta_checks",
+          "coverage": "equivalent",
+          "note": "§5.1 uses elimination. Quotient coordinates supply exactly m − rank H rows with the same kernel, including the full-rank edge case."
+        },
+        {
+          "fqn": "QatlibQuantumErrorCorrection.Papers.ProductCss22.encoded_product",
+          "coverage": "full",
+          "note": "The §3.1 table follows for arbitrary finite binary CSS pairs, with redundant rows admitted. The theorem states the exact encoded count in the Qatlib CssData convention."
+        }
+      ]
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9cdfc55862636fc1aee02ac276ef31ca4dba0bba"
+  }
+}

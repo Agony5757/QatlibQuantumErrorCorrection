@@ -1,1 +1,50 @@
-{}
+{
+  "ConcatCss21": {
+    "arxiv_id": "2107.05174",
+    "authors": [
+      "Jihao Fan",
+      "Jun Li",
+      "Ya Wang",
+      "Yonghui Li",
+      "Min-Hsiu Hsieh",
+      "Jiangfeng Du"
+    ],
+    "cited_by": [],
+    "claims": 12,
+    "doi": "10.1109/tit.2022.3201239",
+    "file": "metadata/papers/ConcatCss21.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.ConcatCss21.Counting",
+      "QatlibQuantumErrorCorrection.Papers.ConcatCss21.Distance",
+      "QatlibQuantumErrorCorrection.Papers.ConcatCss21.Partial"
+    ],
+    "supplemental_results": 2,
+    "theorems": 17,
+    "title": "Partially Concatenated Calderbank-Shor-Steane Codes Achieving the Quantum Gilbert-Varshamov Bound Asymptotically",
+    "year": "2022"
+  },
+  "ProductCss22": {
+    "arxiv_id": "2209.13474",
+    "authors": [
+      "Dimiter Ostrev",
+      "Davide Orsucci",
+      "Francisco Lázaro",
+      "Balazs Matuz"
+    ],
+    "cited_by": [],
+    "claims": 12,
+    "doi": "10.22331/q-2024-07-22-1420",
+    "file": "metadata/papers/ProductCss22.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.ProductCss22.Asymmetric",
+      "QatlibQuantumErrorCorrection.Papers.ProductCss22.Dimension",
+      "QatlibQuantumErrorCorrection.Papers.ProductCss22.MetaCheck",
+      "QatlibQuantumErrorCorrection.Papers.ProductCss22.ProductRank",
+      "QatlibQuantumErrorCorrection.Papers.ProductCss22.Readout"
+    ],
+    "supplemental_results": 3,
+    "theorems": 15,
+    "title": "Classical product code constructions for quantum Calderbank-Shor-Steane codes",
+    "year": "2024"
+  }
+}

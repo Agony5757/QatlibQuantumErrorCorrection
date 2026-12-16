@@ -1,1 +1,1 @@
-{"papers":[],"schema_version":4}
+{"papers":[{"grades":{"asymptotic":"D","circuit":"D","math":"C","resource":"C"},"id":"ConcatCss21"},{"grades":{"asymptotic":"D","circuit":"D","math":"C","resource":"C"},"id":"ProductCss22"}],"schema_version":4}

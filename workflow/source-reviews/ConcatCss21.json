@@ -1,0 +1,193 @@
+{
+  "paper_id": "ConcatCss21",
+  "source_sha256": "3461e4ff593c1b80335a3efe30c289655fd11949bf36f889980aa8ee2b101dc7",
+  "library_commit": "6a1c7cbf245d5c9738bb90865b264f16435fbb14",
+  "dimensions": {
+    "math": {
+      "target": "Derive PC-CSS compatibility, dimension, logical-sector restrictions and the finite existence argument in the original field model.",
+      "boundary": "The finite algebra and conditional exclusion argument are proved. Identification with logical Pauli weight uses binary CSS. The alternant incidence estimate, general q-ary stabilizer existence, enlargement and asymptotic existence remain open.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.binary_min_eq_logical": {
+              "coverage": "restricted",
+              "note": "Lemmas 4 and 6. The smaller ordered weight agrees with the binary Pauli infimum for the PC-CSS matrices via Qatlib. Empty sectors have infinite weight."
+            }
+          }
+        },
+        "c003": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.checks_commute": {
+              "coverage": "full",
+              "note": "Equations (10) and (11) reduce to G₁H₁ᵀ = 0."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.dual_containment": {
+              "coverage": "full",
+              "note": "Both transposed check ranges are mapped to zero by the opposite check over an arbitrary field."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.partial_rank": {
+              "coverage": "full",
+              "note": "Precomposition with the surjective inner generator preserves the outer rank."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.x_dimension": {
+              "coverage": "full",
+              "note": "The X nullity uses rank-nullity and the inner dimension law."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.logical_dimension": {
+              "coverage": "full",
+              "note": "§III after (11). The rank count equals the outer nullity over every field and permits redundant outer checks."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.binary_encoded": {
+              "coverage": "restricted",
+              "note": "For q = 2 the Qatlib CssData encoded-qubit field is the same count."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.inner_degeneracy": {
+              "coverage": "full",
+              "note": "Eq. (15) gives the exact degenerate subspace via rank and orthogonality."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.first_sector_bound": {
+              "coverage": "full",
+              "note": "Eq. (13) removes vectors from the inner code without decreasing the minimum."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.second_sector": {
+              "coverage": "full",
+              "note": "Eqs. (13)–(15) characterize precisely the surviving words by the nonzero accepted inner syndrome."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.low_weight_bound": {
+              "coverage": "partial_support",
+              "note": "The support decomposition bounds the number of nonzero words with weight below λ."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.exists_avoiding": {
+              "coverage": "restricted",
+              "note": "The finite inequality (19) yields a good outer matrix when the incidence bound is given over a finite index set. No alternant code enumeration is inferred."
+            },
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.asymmetric_bounds": {
+              "coverage": "restricted",
+              "note": "A single selected outer matrix gives both ordered lower bounds under the same finite assumptions."
+            }
+          }
+        },
+        "c009": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Establish quantum Gilbert–Varshamov rate claims, including the asymmetric and enlarged families.",
+      "boundary": "No entropy estimate, limit, asymptotic code family or decoding guarantee is proved.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c010": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c012": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "target": "Certify the §IV encoder construction and its size and depth.",
+      "boundary": "The statements concern classical matrices and their binary CSS interpretation. There is no encoder implementation.",
+      "claims": {
+        "c012": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "resource": {
+      "target": "Track encoded qubits and the decoding, processor, encoder size and depth budgets.",
+      "boundary": "The exact logical dimension is proved. Parallel decoding and circuit costs are open.",
+      "claims": {
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumErrorCorrection.Papers.ConcatCss21.logical_dimension": {
+              "coverage": "full",
+              "note": "§III after (11). The rank count equals the outer nullity over every field and permits redundant outer checks."
+            }
+          }
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c012": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}
