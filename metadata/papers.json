@@ -1,4 +1,145 @@
 {
+  "AnalogSimCode24": {
+    "arxiv_id": "2412.07764",
+    "authors": [
+      "Yingkang Cao",
+      "Suying Liu",
+      "Haowei Deng",
+      "Zihan Xia",
+      "Xiaodi Wu",
+      "Yu-Xin Wang"
+    ],
+    "cited_by": [],
+    "claims": 38,
+    "file": "metadata/papers/AnalogSimCode24.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.AnalogSimCode24.MainResults.EncodedBlocks",
+      "QatlibQuantumErrorCorrection.Papers.AnalogSimCode24.MainResults.GadgetModel",
+      "QatlibQuantumErrorCorrection.Papers.AnalogSimCode24.MainResults.Interference",
+      "QatlibQuantumErrorCorrection.Papers.AnalogSimCode24.MainResults.LocalErrorDetection",
+      "QatlibQuantumErrorCorrection.Papers.AnalogSimCode24.MainResults.NoGo",
+      "QatlibQuantumErrorCorrection.Papers.AnalogSimCode24.MainResults.PhaseInfidelity",
+      "QatlibQuantumErrorCorrection.Papers.AnalogSimCode24.MainResults.SimulationModel"
+    ],
+    "supplemental_results": 17,
+    "theorems": 80,
+    "title": "Robust analog quantum simulators by quantum error-detecting codes",
+    "year": "2024"
+  },
+  "ApproxQec09": {
+    "arxiv_id": "0907.5391",
+    "authors": [
+      "Cédric Bény",
+      "Ognyan Oreshkov"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "doi": "10.1103/physrevlett.104.120501",
+    "file": "metadata/papers/ApproxQec09.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "General conditions for approximate quantum error correction and near-optimal recovery channels",
+    "year": "2009"
+  },
+  "Armillary26": {
+    "arxiv_id": "2611.20410",
+    "authors": [
+      "Jiaxuan Zhang",
+      "Zhao-Yun Chen",
+      "Jia-Ning Li",
+      "Tian-Hao Wei",
+      "Qing-Yang Hou",
+      "Wei-Cheng Kong",
+      "Yu-Chun Wu",
+      "Guo-Ping Guo"
+    ],
+    "cited_by": [],
+    "claims": 22,
+    "file": "metadata/papers/Armillary26.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.Instances.Construction",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.Instances.Rate",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.Instances.RepresentativeChecks",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.Instances.Routed",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.Instances.Stations101",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.Instances.Stations137",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.Instances.Stations181",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.Pairing.Elimination",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.Pairing.Internal",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.Pairing.Ordered",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.RoutingModel.Cyclic",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.RoutingModel.Internal",
+      "QatlibQuantumErrorCorrection.Papers.Armillary26.RoutingModel.Routing"
+    ],
+    "supplemental_results": 69,
+    "theorems": 103,
+    "title": "Rate-1/2 Quantum LDPC Codes for Multi-tier Superconducting Hardware",
+    "year": "2026"
+  },
+  "BalancedProd20": {
+    "arxiv_id": "2012.09271",
+    "authors": [
+      "Nikolas P. Breuckmann",
+      "Jens N. Eberhardt"
+    ],
+    "cited_by": [
+      "CircuitQldpc24",
+      "DegenerateQ19",
+      "GoodLdpDec22",
+      "GoodQldpc21",
+      "HgpDistMeas23",
+      "LosslessQ22",
+      "QTanner22",
+      "QldpcMemory23",
+      "QuasiLdpDec24",
+      "RadialQldpc24",
+      "TannerDecode22"
+    ],
+    "claims": 27,
+    "doi": "10.1109/tit.2021.3097347",
+    "file": "metadata/papers/BalancedProd20.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Balanced Product Quantum Codes",
+    "year": "2020"
+  },
+  "BiasedSurf19": {
+    "arxiv_id": "1907.02554",
+    "authors": [
+      "David K. Tuckett",
+      "Stephen D. Bartlett",
+      "Steven T. Flammia",
+      "Benjamin J. Brown"
+    ],
+    "cited_by": [
+      "XzzxCode20"
+    ],
+    "claims": 5,
+    "doi": "10.1103/physrevlett.124.130501",
+    "file": "metadata/papers/BiasedSurf19.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Fault-tolerant thresholds for the surface code in excess of 5% under biased noise",
+    "year": "2019"
+  },
+  "CircuitQldpc24": {
+    "arxiv_id": "2403.10268",
+    "authors": [
+      "Ying Li"
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "doi": "10.1103/physrevresearch.7.013115",
+    "file": "metadata/papers/CircuitQldpc24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 9,
+    "title": "Low-density parity-check representation of fault-tolerant quantum circuits",
+    "year": "2024"
+  },
   "ConcatCss21": {
     "arxiv_id": "2107.05174",
     "authors": [
@@ -23,6 +164,569 @@
     "title": "Partially Concatenated Calderbank-Shor-Steane Codes Achieving the Quantum Gilbert-Varshamov Bound Asymptotically",
     "year": "2022"
   },
+  "Cosystolic20": {
+    "arxiv_id": "2008.09495",
+    "authors": [
+      "Tali Kaufman",
+      "Ran J. Tessler"
+    ],
+    "cited_by": [
+      "GoodLdpDec22",
+      "LosslessQ22",
+      "QTanner22"
+    ],
+    "claims": 5,
+    "doi": "10.1145/3406325.3451029",
+    "file": "metadata/papers/Cosystolic20.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "New Cosystolic Expanders from Tensors Imply Explicit Quantum LDPC Codes with Ω(√n log^k n) Distance",
+    "year": "2020"
+  },
+  "CssCodeCS96": {
+    "arxiv_id": "quant-ph/9512032",
+    "authors": [
+      "A. R. Calderbank",
+      "Peter W. Shor"
+    ],
+    "cited_by": [
+      "CircuitQldpc24",
+      "Cosystolic20",
+      "DegenerateQ19",
+      "ExpanderFT18",
+      "FlagFault17",
+      "GoodQldpc21",
+      "HgpDistMeas23",
+      "HomProdQ13",
+      "HypergraphQ09",
+      "KnillLaflam96",
+      "LiftedProd20",
+      "LosslessQ22",
+      "MagicLowOv12",
+      "QTanner22",
+      "QldpcMemory23",
+      "SparseCirc14",
+      "StabMeasLim21",
+      "SubsysToric21",
+      "TannerDecode22",
+      "TopolMemory01",
+      "XzzxCode20"
+    ],
+    "claims": 16,
+    "doi": "10.1103/physreva.54.1098",
+    "file": "metadata/papers/CssCodeCS96.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Construction.CharacterQuotient",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Construction.CharacterSpan",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Construction.Hamming",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Construction.HammingSteane",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Construction.NestedRate",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Construction.Repetition",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Construction.SourceCoords",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Construction.SourceSpan",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Construction.Steane",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Correction.CharacterBasis",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Correction.Lemma2",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Correction.Projection",
+      "QatlibQuantumErrorCorrection.Papers.CssCodeCS96.Existence.GVCount"
+    ],
+    "supplemental_results": 36,
+    "theorems": 121,
+    "title": "Good quantum error-correcting codes exist",
+    "year": "1996"
+  },
+  "DegenerateQ19": {
+    "arxiv_id": "1904.02703",
+    "authors": [
+      "Pavel Panteleev",
+      "Gleb Kalachev"
+    ],
+    "cited_by": [
+      "BalancedProd20",
+      "HyperbolicSS20",
+      "LiftedProd20",
+      "QldpcMemory23",
+      "RadialQldpc24",
+      "StabMeasLim21",
+      "TannerDecode22"
+    ],
+    "claims": 17,
+    "doi": "10.22331/q-2021-11-22-585",
+    "file": "metadata/papers/DegenerateQ19.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.BeliefPostprocess",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.BicycleDimension",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.BicycleSyndrome",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.EchelonCost",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.EchelonDecode",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.EchelonOrdered",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.EchelonScan",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.EchelonStep",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.EchelonTrials",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.FastSyndrome",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.GreedyPivots",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.OrderedSearch",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.PauliDecoder",
+      "QatlibQuantumErrorCorrection.Papers.DegenerateQ19.MainResults.SyndromeBasis"
+    ],
+    "supplemental_results": 49,
+    "theorems": 83,
+    "title": "Degenerate Quantum LDPC Codes With Good Finite Length Performance",
+    "year": "2019"
+  },
+  "ExpanderFT18": {
+    "arxiv_id": "1808.03821",
+    "authors": [
+      "Omar Fawzi",
+      "Antoine Grospellier",
+      "Anthony Leverrier"
+    ],
+    "cited_by": [
+      "SingleShotAdv18",
+      "SpacetimeLB26",
+      "StabMeasLim21"
+    ],
+    "claims": 9,
+    "doi": "10.1109/focs.2018.00076",
+    "file": "metadata/papers/ExpanderFT18.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.ExpanderFT18.NoisySSF.SyndromeInvariant"
+    ],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Constant overhead quantum fault-tolerance with quantum expander codes",
+    "year": "2018"
+  },
+  "FiberBundle20": {
+    "arxiv_id": "2009.03921",
+    "authors": [
+      "Matthew B. Hastings",
+      "Jeongwan Haah",
+      "Ryan O'Donnell"
+    ],
+    "cited_by": [
+      "BalancedProd20",
+      "Cosystolic20",
+      "DegenerateQ19",
+      "GoodLdpDec22",
+      "HgpDistMeas23",
+      "LosslessQ22",
+      "QTanner22",
+      "XzzxCode20"
+    ],
+    "claims": 6,
+    "doi": "10.1145/3406325.3451005",
+    "file": "metadata/papers/FiberBundle20.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Fiber Bundle Codes: Breaking the N^(1/2) polylog(N) Barrier for Quantum LDPC Codes",
+    "year": "2020"
+  },
+  "FlagFault17": {
+    "arxiv_id": "1708.02246",
+    "authors": [
+      "Christopher Chamberland",
+      "Michael E. Beverland"
+    ],
+    "cited_by": [],
+    "claims": 23,
+    "doi": "10.22331/q-2018-02-08-53",
+    "file": "metadata/papers/FlagFault17.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Flag fault-tolerant error correction with arbitrary distance codes",
+    "year": "2017"
+  },
+  "GoodLdpDec22": {
+    "arxiv_id": "2206.07750",
+    "authors": [
+      "Irit Dinur",
+      "Min-Hsiu Hsieh",
+      "Ting-Chun Lin",
+      "Thomas Vidick"
+    ],
+    "cited_by": [
+      "RadialQldpc24",
+      "TannerDecode22"
+    ],
+    "claims": 7,
+    "doi": "10.1145/3564246.3585101",
+    "file": "metadata/papers/GoodLdpDec22.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Good Quantum LDPC Codes with Linear Time Decoders",
+    "year": "2022"
+  },
+  "GoodQldpc21": {
+    "arxiv_id": "2111.03654",
+    "authors": [
+      "Pavel Panteleev",
+      "Gleb Kalachev"
+    ],
+    "cited_by": [
+      "GoodLdpDec22",
+      "HgpDistMeas23",
+      "LosslessQ22",
+      "QTanner22",
+      "QldpcMemory23",
+      "QuasiLdpDec24",
+      "RadialQldpc24",
+      "TannerDecode22"
+    ],
+    "claims": 27,
+    "doi": "10.1145/3519935.3520017",
+    "file": "metadata/papers/GoodQldpc21.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Asymptotically Good Quantum and Locally Testable Classical LDPC Codes",
+    "year": "2021"
+  },
+  "HgpDistMeas23": {
+    "arxiv_id": "2308.15520",
+    "authors": [
+      "Argyris Giannisis Manes",
+      "Jahan Claes"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.22331/q-2025-01-30-1618",
+    "file": "metadata/papers/HgpDistMeas23.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Distance-preserving stabilizer measurements in hypergraph product codes",
+    "year": "2023"
+  },
+  "HomProdQ13": {
+    "arxiv_id": "1311.0885",
+    "authors": [
+      "Sergey Bravyi",
+      "Matthew B. Hastings"
+    ],
+    "cited_by": [
+      "CircuitQldpc24",
+      "Cosystolic20",
+      "DegenerateQ19",
+      "FiberBundle20",
+      "GoodQldpc21",
+      "LiftedProd20",
+      "LosslessQ22",
+      "SingleShotAdv18",
+      "SparseCirc14"
+    ],
+    "claims": 30,
+    "doi": "10.1145/2591796.2591870",
+    "file": "metadata/papers/HomProdQ13.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Homological Product Codes",
+    "year": "2013"
+  },
+  "HyperbolicSS20": {
+    "arxiv_id": "2001.03568",
+    "authors": [
+      "Nikolas P. Breuckmann",
+      "Vivien Londe"
+    ],
+    "cited_by": [
+      "BalancedProd20",
+      "SubsysToric21",
+      "XzzxCode20"
+    ],
+    "claims": 5,
+    "doi": "10.1109/tit.2021.3122352",
+    "file": "metadata/papers/HyperbolicSS20.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Single-Shot Decoding of Linear Rate LDPC Quantum Codes with High Performance",
+    "year": "2020"
+  },
+  "HypergraphQ09": {
+    "arxiv_id": "0903.0566",
+    "authors": [
+      "Jean-Pierre Tillich",
+      "Gilles Zemor"
+    ],
+    "cited_by": [
+      "BalancedProd20",
+      "FlagFault17",
+      "GoodQldpc21",
+      "HgpDistMeas23",
+      "LiftedProd20",
+      "LosslessQ22",
+      "QTanner22",
+      "QldpcMemory23",
+      "QuasiLdpDec24",
+      "SingleShotAdv18",
+      "SparseCirc14",
+      "StabMeasLim21",
+      "TannerDecode22",
+      "XzzxCode20"
+    ],
+    "claims": 18,
+    "doi": "10.1109/tit.2013.2292061",
+    "file": "metadata/papers/HypergraphQ09.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Quantum LDPC codes with positive rate and minimum distance proportional to n^{1/2}",
+    "year": "2009"
+  },
+  "KnillLaflam96": {
+    "arxiv_id": "quant-ph/9604034",
+    "authors": [
+      "Emanuel Knill",
+      "Raymond Laflamme"
+    ],
+    "cited_by": [
+      "ApproxQec09",
+      "UnifiedQec05"
+    ],
+    "claims": 25,
+    "doi": "10.1103/physreva.55.900",
+    "file": "metadata/papers/KnillLaflam96.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 6,
+    "title": "A Theory of Quantum Error-Correcting Codes",
+    "year": "1996"
+  },
+  "LiftedProd20": {
+    "arxiv_id": "2012.04068",
+    "authors": [
+      "Pavel Panteleev",
+      "Gleb Kalachev"
+    ],
+    "cited_by": [
+      "BalancedProd20",
+      "CircuitQldpc24",
+      "DegenerateQ19",
+      "GoodLdpDec22",
+      "GoodQldpc21",
+      "HgpDistMeas23",
+      "LosslessQ22",
+      "QTanner22",
+      "QldpcMemory23",
+      "QuasiLdpDec24",
+      "RadialQldpc24",
+      "StabMeasLim21",
+      "TannerDecode22"
+    ],
+    "claims": 23,
+    "doi": "10.1109/tit.2021.3119384",
+    "file": "metadata/papers/LiftedProd20.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Quantum LDPC Codes with Almost Linear Minimum Distance",
+    "year": "2020"
+  },
+  "LosslessQ22": {
+    "arxiv_id": "2203.03581",
+    "authors": [
+      "Ting-Chun Lin",
+      "Min-Hsiu Hsieh"
+    ],
+    "cited_by": [
+      "GoodLdpDec22",
+      "HgpDistMeas23",
+      "QuasiLdpDec24",
+      "TannerDecode22"
+    ],
+    "claims": 20,
+    "file": "metadata/papers/LosslessQ22.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Good quantum LDPC codes with linear time decoder from lossless expanders",
+    "year": "2022"
+  },
+  "MagicDistill24": {
+    "arxiv_id": "2408.07764",
+    "authors": [
+      "Adam Wills",
+      "Min-Hsiu Hsieh",
+      "Hayata Yamasaki"
+    ],
+    "cited_by": [],
+    "claims": 19,
+    "file": "metadata/papers/MagicDistill24.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.AnalysisLayer.ChooseEntropyBoundCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.AnalysisLayer.ChooseEntropyBoundStat",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.AnalysisLayer.ConstantOverheadDistillationCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.AnalysisLayer.ConstantOverheadDistillationStat",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.AnalysisLayer.LocalStochasticDefs",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.AnalysisLayer.LocalStochasticUnionBoundCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.AnalysisLayer.LocalStochasticUnionBoundStat",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Claim321.SourceClaim321",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Claim322.SourceClaim322",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Claim323.SourceClaim323",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Claim511.SourceClaim511",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Claim512.SourceClaim512",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Claim513.SourceClaim513",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Claim521.SourceClaim521",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.CodeParameters",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.EncodesK.SourceEncodesK",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Lemma311.SourceLemma311",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Lemma321.SourceLemma321",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Lemma322.SourceLemma322",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Lemma521.SourceLemma521",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Puncture.SourcePuncture",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Theorem11.SourceTheorem11",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.Theorem61.SourceTheorem61",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.MainResults.TraceProps",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.Claim322DualDecompositionAuxiliary",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.Claim322DualDecompositionCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.Claim322DualDecompositionStat",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.QuditF1024",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.QuditQubitTranslation",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalCss",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalCssEncodesKCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalCssEncodesKStat",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalCssZDistanceCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalCssZDistanceStat",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalFromSevenfoldCodeCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalFromSevenfoldCodeStat",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalLogicalPaulisCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalLogicalPaulisStat",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalRowsDirectCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalRowsDirectStat",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalTransversalGateCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.TriorthogonalTransversalGateStat",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.U1SeventhExactThirdLevelCons",
+      "QatlibQuantumErrorCorrection.Papers.MagicDistill24.Triorthogonal.U1SeventhExactThirdLevelStat"
+    ],
+    "supplemental_results": 4,
+    "theorems": 54,
+    "title": "Constant-Overhead Magic State Distillation",
+    "year": "2024"
+  },
+  "MagicLowOv12": {
+    "arxiv_id": "1209.2426",
+    "authors": [
+      "Sergey Bravyi",
+      "Jeongwan Haah"
+    ],
+    "cited_by": [],
+    "claims": 18,
+    "doi": "10.1103/physreva.86.052329",
+    "file": "metadata/papers/MagicLowOv12.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Magic state distillation with low overhead",
+    "year": "2012"
+  },
+  "MaxLikSurf14": {
+    "arxiv_id": "1405.4883",
+    "authors": [
+      "Sergey Bravyi",
+      "Martin Suchara",
+      "Alexander Vargo"
+    ],
+    "cited_by": [
+      "BiasedSurf19",
+      "DegenerateQ19",
+      "LiftedProd20",
+      "SparseBloss23",
+      "UnionFind17",
+      "XzzxCode20"
+    ],
+    "claims": 20,
+    "doi": "10.1103/physreva.90.032326",
+    "file": "metadata/papers/MaxLikSurf14.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Efficient Algorithms for Maximum Likelihood Decoding in the Surface Code",
+    "year": "2014"
+  },
+  "NLTSAnshu23": {
+    "arxiv_id": "2206.13228",
+    "authors": [
+      "Anurag Anshu",
+      "Nikolas P. Breuckmann",
+      "Chinmay Nirkhe"
+    ],
+    "cited_by": [
+      "QuasiLdpDec24",
+      "TannerDecode22"
+    ],
+    "claims": 5,
+    "file": "metadata/papers/NLTSAnshu23.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.NLTSAnshu23.MainResults.Lemma2.SourceLemma2",
+      "QatlibQuantumErrorCorrection.Papers.NLTSAnshu23.MainResults.Lemma8.SourceLemma8",
+      "QatlibQuantumErrorCorrection.Papers.NLTSAnshu23.MainResults.Model.SourceModel",
+      "QatlibQuantumErrorCorrection.Papers.NLTSAnshu23.MainResults.UniformBound"
+    ],
+    "supplemental_results": 2,
+    "theorems": 6,
+    "title": "NLTS Hamiltonians from good quantum codes",
+    "year": "2023"
+  },
+  "OneShotLDPC23": {
+    "arxiv_id": "2306.12470",
+    "authors": [
+      "Shouzhen Gu",
+      "Eugene Tang",
+      "Libor Caha",
+      "Shin Ho Choe",
+      "Zhiyang He",
+      "Aleksander Kubica"
+    ],
+    "cited_by": [
+      "QuasiLdpDec24"
+    ],
+    "claims": 15,
+    "file": "metadata/papers/OneShotLDPC23.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.OneShotLDPC23.MainResults.Model.BinaryWeight",
+      "QatlibQuantumErrorCorrection.Papers.OneShotLDPC23.MainResults.Model.TannerStructure",
+      "QatlibQuantumErrorCorrection.Papers.OneShotLDPC23.MainResults.Parallel.ResidualMismatch",
+      "QatlibQuantumErrorCorrection.Papers.OneShotLDPC23.MainResults.ResidualBound",
+      "QatlibQuantumErrorCorrection.Papers.OneShotLDPC23.MainResults.RunBoundary",
+      "QatlibQuantumErrorCorrection.Papers.OneShotLDPC23.MainResults.Sequential.Decomposability",
+      "QatlibQuantumErrorCorrection.Papers.OneShotLDPC23.MainResults.Sequential.MismatchDecomposition",
+      "QatlibQuantumErrorCorrection.Papers.OneShotLDPC23.MainResults.Stochastic.NoiseTail",
+      "QatlibQuantumErrorCorrection.Papers.OneShotLDPC23.MainResults.Stochastic.RepeatedRounds",
+      "QatlibQuantumErrorCorrection.Papers.OneShotLDPC23.MainResults.SyndromeSupport"
+    ],
+    "supplemental_results": 28,
+    "theorems": 38,
+    "title": "Single-shot decoding of good quantum LDPC codes",
+    "year": "2023"
+  },
+  "PerfectQEC96": {
+    "arxiv_id": "quant-ph/9602019",
+    "authors": [
+      "Raymond Laflamme",
+      "Cesar Miquel",
+      "Juan Pablo Paz",
+      "Wojciech Hubert Zurek"
+    ],
+    "cited_by": [
+      "HomProdQ13"
+    ],
+    "claims": 11,
+    "file": "metadata/papers/PerfectQEC96.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.PerfectQEC96.Construction.SourceSyndromes",
+      "QatlibQuantumErrorCorrection.Papers.PerfectQEC96.FiveQubit"
+    ],
+    "supplemental_results": 7,
+    "theorems": 25,
+    "title": "Perfect Quantum Error Correction Code",
+    "year": "1996"
+  },
   "ProductCss22": {
     "arxiv_id": "2209.13474",
     "authors": [
@@ -46,5 +750,455 @@
     "theorems": 15,
     "title": "Classical product code constructions for quantum Calderbank-Shor-Steane codes",
     "year": "2024"
+  },
+  "QCodeDecoding22": {
+    "arxiv_id": "2206.07571",
+    "authors": [
+      "Anthony Leverrier",
+      "Gilles Zémor"
+    ],
+    "cited_by": [
+      "TannerDecode22"
+    ],
+    "claims": 19,
+    "file": "metadata/papers/QCodeDecoding22.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.QCodeDecoding22.MainResults.DecoderModel",
+      "QatlibQuantumErrorCorrection.Papers.QCodeDecoding22.MainResults.MismatchBudget"
+    ],
+    "supplemental_results": 10,
+    "theorems": 16,
+    "title": "Efficient decoding up to a constant fraction of the code length for asymptotically good quantum codes",
+    "year": "2022"
+  },
+  "QLTCCodes26": {
+    "arxiv_id": "2609.20780",
+    "authors": [
+      "William Gay",
+      "Fernando Granha Jeronimo"
+    ],
+    "cited_by": [],
+    "claims": 104,
+    "file": "metadata/papers/QLTCCodes26.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.QLTCCodes26.SyndromeRepair.LocalDescent",
+      "QatlibQuantumErrorCorrection.Papers.QLTCCodes26.SyndromeRepair.SupportDistance"
+    ],
+    "supplemental_results": 3,
+    "theorems": 26,
+    "title": "Asymptotically Good Quantum Locally Testable Codes",
+    "year": "2026"
+  },
+  "QTanner22": {
+    "arxiv_id": "2202.13641",
+    "authors": [
+      "Anthony Leverrier",
+      "Gilles Zémor"
+    ],
+    "cited_by": [
+      "GoodLdpDec22",
+      "HgpDistMeas23",
+      "QldpcMemory23",
+      "QuasiLdpDec24",
+      "RadialQldpc24",
+      "TannerDecode22"
+    ],
+    "claims": 24,
+    "doi": "10.1109/focs54457.2022.00117",
+    "file": "metadata/papers/QTanner22.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum Tanner codes",
+    "year": "2022"
+  },
+  "QldpcMemory23": {
+    "arxiv_id": "2308.07915",
+    "authors": [
+      "Sergey Bravyi",
+      "Andrew W. Cross",
+      "Jay M. Gambetta",
+      "Dmitri Maslov",
+      "Patrick Rall",
+      "Theodore J. Yoder"
+    ],
+    "cited_by": [
+      "CircuitQldpc24",
+      "HgpDistMeas23",
+      "RadialQldpc24"
+    ],
+    "claims": 23,
+    "doi": "10.1038/s41586-024-07107-7",
+    "file": "metadata/papers/QldpcMemory23.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "High-threshold and low-overhead fault-tolerant quantum memory",
+    "year": "2023"
+  },
+  "QuantumExp15": {
+    "arxiv_id": "1504.00822",
+    "authors": [
+      "Anthony Leverrier",
+      "Jean-Pierre Tillich",
+      "Gilles Zémor"
+    ],
+    "cited_by": [
+      "ExpanderFT18",
+      "FiberBundle20",
+      "GoodLdpDec22",
+      "HgpDistMeas23",
+      "QuasiLdpDec24",
+      "StabMeasLim21"
+    ],
+    "claims": 7,
+    "doi": "10.1109/focs.2015.55",
+    "file": "metadata/papers/QuantumExp15.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 2,
+    "title": "Quantum Expander Codes",
+    "year": "2015"
+  },
+  "QuasiLdpDec24": {
+    "arxiv_id": "2411.04464",
+    "authors": [
+      "Louis Golowich",
+      "Venkatesan Guruswami"
+    ],
+    "cited_by": [],
+    "claims": 29,
+    "doi": "10.1109/focs61266.2024.00029",
+    "file": "metadata/papers/QuasiLdpDec24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "Decoding Quasi-Cyclic Quantum LDPC Codes",
+    "year": "2024"
+  },
+  "RadialQldpc24": {
+    "arxiv_id": "2406.14445",
+    "authors": [
+      "Thomas R. Scruby",
+      "Timo Hillmann",
+      "Joschka Roffe"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "file": "metadata/papers/RadialQldpc24.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "High-threshold, low-overhead and single-shot decodable fault-tolerant quantum memory",
+    "year": "2024"
+  },
+  "SingleShot14": {
+    "arxiv_id": "1404.5504",
+    "authors": [
+      "H. Bombin"
+    ],
+    "cited_by": [
+      "ExpanderFT18",
+      "HyperbolicSS20",
+      "QuasiLdpDec24",
+      "SingleShotAdv18"
+    ],
+    "claims": 25,
+    "doi": "10.1103/physrevx.5.031043",
+    "file": "metadata/papers/SingleShot14.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Single-shot fault-tolerant quantum error correction",
+    "year": "2014"
+  },
+  "SingleShotAdv18": {
+    "arxiv_id": "1805.09271",
+    "authors": [
+      "Earl T. Campbell"
+    ],
+    "cited_by": [
+      "ExpanderFT18",
+      "GoodQldpc21",
+      "LiftedProd20",
+      "QuasiLdpDec24"
+    ],
+    "claims": 19,
+    "doi": "10.1088/2058-9565/aafc8f",
+    "file": "metadata/papers/SingleShotAdv18.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "A theory of single-shot error correction for adversarial noise",
+    "year": "2018"
+  },
+  "SpacetimeLB26": {
+    "arxiv_id": "2608.26272",
+    "authors": [
+      "Kishor Bharti",
+      "Tobias Haug",
+      "Andrew Tanggara"
+    ],
+    "cited_by": [],
+    "claims": 42,
+    "file": "metadata/papers/SpacetimeLB26.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.AdaptiveErasure",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.AdaptiveErasure.CompleteErasureChannel",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.BellWitness",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.BinomialTail",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ConditionalCost",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ResourceDefs",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.CircuitLevel",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.CssCodes",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.CssCodesSupplement",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.Defs",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.Entanglement",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.EntanglementSupplement",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.Erasure",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.ErasureSupplement",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.GeneralNoise",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.GeneralNoiseSupplement",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.SchmidtEuclidean",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.Subsystem",
+      "QatlibQuantumErrorCorrection.Papers.SpacetimeLB26.ScalarSupport.SubsystemSupplement"
+    ],
+    "supplemental_results": 12,
+    "theorems": 89,
+    "title": "Fault-tolerant quantum computation cannot be achieved with constant spacetime overhead",
+    "year": "2026"
+  },
+  "SparseBloss23": {
+    "arxiv_id": "2303.15933",
+    "authors": [
+      "Oscar Higgott",
+      "Craig Gidney"
+    ],
+    "cited_by": [
+      "QldpcMemory23"
+    ],
+    "claims": 25,
+    "doi": "10.22331/q-2025-01-20-1600",
+    "file": "metadata/papers/SparseBloss23.json",
+    "modules": [],
+    "supplemental_results": 1,
+    "theorems": 2,
+    "title": "Sparse Blossom: correcting a million errors per core second with minimum-weight matching",
+    "year": "2023"
+  },
+  "SparseCirc14": {
+    "arxiv_id": "1411.3334",
+    "authors": [
+      "Dave Bacon",
+      "Steven T. Flammia",
+      "Aram W. Harrow",
+      "Jonathan Shi"
+    ],
+    "cited_by": [
+      "CircuitQldpc24",
+      "FiberBundle20"
+    ],
+    "claims": 6,
+    "doi": "10.1109/tit.2017.2663199",
+    "file": "metadata/papers/SparseCirc14.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Sparse Quantum Codes from Quantum Circuits",
+    "year": "2014"
+  },
+  "StabMeasLim21": {
+    "arxiv_id": "2109.14599",
+    "authors": [
+      "Nicolas Delfosse",
+      "Michael E. Beverland",
+      "Maxime A. Tremblay"
+    ],
+    "cited_by": [
+      "HgpDistMeas23"
+    ],
+    "claims": 17,
+    "file": "metadata/papers/StabMeasLim21.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Bounds on stabilizer measurement circuits and obstructions to local implementations of quantum LDPC codes",
+    "year": "2021"
+  },
+  "SubsysToric21": {
+    "arxiv_id": "2106.02621",
+    "authors": [
+      "Aleksander Kubica",
+      "Michael Vasmer"
+    ],
+    "cited_by": [
+      "QuasiLdpDec24",
+      "RadialQldpc24"
+    ],
+    "claims": 6,
+    "doi": "10.1038/s41467-022-33923-4",
+    "file": "metadata/papers/SubsysToric21.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Single-shot quantum error correction with the three-dimensional subsystem toric code",
+    "year": "2021"
+  },
+  "SurfaceCode98": {
+    "arxiv_id": "quant-ph/9811052",
+    "authors": [
+      "S. B. Bravyi",
+      "A. Yu. Kitaev"
+    ],
+    "cited_by": [
+      "CircuitQldpc24",
+      "FlagFault17",
+      "HgpDistMeas23",
+      "HyperbolicSS20",
+      "QldpcMemory23",
+      "QuasiLdpDec24",
+      "SubsysToric21",
+      "TopolMemory01",
+      "UnionFind17",
+      "XzzxCode20"
+    ],
+    "claims": 8,
+    "file": "metadata/papers/SurfaceCode98.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum codes on a lattice with boundary",
+    "year": "1998"
+  },
+  "TannerDecode22": {
+    "arxiv_id": "2208.05537",
+    "authors": [
+      "Anthony Leverrier",
+      "Gilles Zémor"
+    ],
+    "cited_by": [
+      "QuasiLdpDec24"
+    ],
+    "claims": 28,
+    "doi": "10.1109/tit.2023.3267945",
+    "file": "metadata/papers/TannerDecode22.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 1,
+    "title": "Decoding quantum Tanner codes",
+    "year": "2022"
+  },
+  "TopolMemory01": {
+    "arxiv_id": "quant-ph/0110143",
+    "authors": [
+      "Eric Dennis",
+      "Alexei Kitaev",
+      "Andrew Landahl",
+      "John Preskill"
+    ],
+    "cited_by": [
+      "BiasedSurf19",
+      "DegenerateQ19",
+      "FlagFault17",
+      "GoodLdpDec22",
+      "GoodQldpc21",
+      "HgpDistMeas23",
+      "HyperbolicSS20",
+      "LiftedProd20",
+      "MagicLowOv12",
+      "MaxLikSurf14",
+      "QldpcMemory23",
+      "QuasiLdpDec24",
+      "RadialQldpc24",
+      "SingleShot14",
+      "SingleShotAdv18",
+      "SparseBloss23",
+      "UnionFind17",
+      "XzzxCode20"
+    ],
+    "claims": 36,
+    "doi": "10.1063/1.1499754",
+    "file": "metadata/papers/TopolMemory01.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 4,
+    "title": "Topological quantum memory",
+    "year": "2001"
+  },
+  "UnifiedQec05": {
+    "arxiv_id": "quant-ph/0504189",
+    "authors": [
+      "David W. Kribs",
+      "Raymond Laflamme",
+      "David Poulin",
+      "Maia Lesosky"
+    ],
+    "cited_by": [
+      "ApproxQec09",
+      "HomProdQ13",
+      "SparseCirc14"
+    ],
+    "claims": 17,
+    "doi": "10.26421/qic6.4-5-6",
+    "file": "metadata/papers/UnifiedQec05.json",
+    "modules": [],
+    "supplemental_results": 1,
+    "theorems": 5,
+    "title": "Operator quantum error correction",
+    "year": "2005"
+  },
+  "UnionFind17": {
+    "arxiv_id": "1709.06218",
+    "authors": [
+      "Nicolas Delfosse",
+      "Naomi H. Nickerson"
+    ],
+    "cited_by": [
+      "BiasedSurf19",
+      "GoodLdpDec22",
+      "SparseBloss23"
+    ],
+    "claims": 14,
+    "doi": "10.22331/q-2021-12-02-595",
+    "file": "metadata/papers/UnionFind17.json",
+    "modules": [
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.ClusterGrowth",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.ClusterSyndrome",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.ErasureParity",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.ForestPeeling",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.FusionWork",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.GrowthAccounting",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.HalfEdgeGrowth",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.LogicalCorrection",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.MixedDistance",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.PathCompression",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.Peeling",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.ValidationCorrection",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.WeightedPointers",
+      "QatlibQuantumErrorCorrection.Papers.UnionFind17.MainResults.WeightedRelabel"
+    ],
+    "supplemental_results": 37,
+    "theorems": 69,
+    "title": "Almost-linear time decoding algorithm for topological codes",
+    "year": "2017"
+  },
+  "XzzxCode20": {
+    "arxiv_id": "2009.07851",
+    "authors": [
+      "J. Pablo Bonilla Ataides",
+      "David K. Tuckett",
+      "Stephen D. Bartlett",
+      "Steven T. Flammia",
+      "Benjamin J. Brown"
+    ],
+    "cited_by": [],
+    "claims": 14,
+    "doi": "10.1038/s41467-021-22274-1",
+    "file": "metadata/papers/XzzxCode20.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 3,
+    "title": "The XZZX Surface Code",
+    "year": "2020"
   }
 }

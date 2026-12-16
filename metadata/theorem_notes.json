@@ -1,0 +1,286 @@
+{
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.EncodingConditions.assume2": {
+    "note": "For all matrices satisfying the stated EncodingConditions, the product (P0-Penc)·Henc1·Penc equals zero.",
+    "statement_sha256": "eccb0f1df533b7b449c61b3c09cd5aa0598bb94545211c63bd2fc1a5dc4f3f7c"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.EncodingConditions.assume3a": {
+    "note": "For all matrices satisfying the stated EncodingConditions, the product P0·Henc2·P0 equals zero.",
+    "statement_sha256": "76c0eb04d3d6a264b44f109b500431bd5d6ffbce5fac2c71e88c050f02adcc75"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.EncodingConditions.assume3b": {
+    "note": "For all matrices satisfying the stated EncodingConditions, the product (P0-Penc)·Henc2·Q0·HpenInv·Q0·Henc2·Penc equals zero.",
+    "statement_sha256": "1cb599d290092240d0adf9dc1001bde22fcdb95c10e0142c78df9354b1582c14"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.EncodingConditions.assume4": {
+    "note": "For complex square matrices satisfying the EncodingConditions predicate, the difference between Penc·Henc1·Penc and Penc·Henc2·Q0·HpenInv·Q0·Henc2·Penc equals Htar.",
+    "statement_sha256": "65e58ff37b78b44396d1d80381aea96646c77fbb2ed202e7afe6cb8718e2e926"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.OrthogonalProjector.herm": {
+    "note": "A complex square matrix satisfying the OrthogonalProjector predicate equals its conjugate transpose.",
+    "statement_sha256": "b4bf64a0a70f515c81046c385c48334324946030665c8e45a95ea81c36939358"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.OrthogonalProjector.idem": {
+    "note": "A complex square matrix satisfying the OrthogonalProjector predicate is idempotent.",
+    "statement_sha256": "78ac02f71a5bbdf88e05ac141b4f7e49e2f8593c888fe5c91a7af89e0bce1c0a"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.Pseudoinverse.left": {
+    "note": "If the complex square matrices H0, Q0, and R0 satisfy the Pseudoinverse predicate, then R0·H0 = Q0.",
+    "statement_sha256": "4e22a1a9fc14bf3be963ad55957fe6f0c98ebe55cc442304cd02a39d64d8ee88"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.Pseudoinverse.right": {
+    "note": "If the complex square matrices H0, Q0, and R0 satisfy the Pseudoinverse predicate, then H0·R0 = Q0.",
+    "statement_sha256": "b139559daa4e0c946f5cb5214591d81e071ebf001264cf0036efa4998ae70616"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.Pseudoinverse.sandwich": {
+    "note": "If the complex square matrices H0, Q0, and R0 satisfy the Pseudoinverse predicate, then R0 = Q0·R0·Q0.",
+    "statement_sha256": "d5d41affd5fd8cbee8c87547eefea15894173c9318d89b23eba6063d8260e6c1"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.ZeroEigenspaceGap.complement": {
+    "note": "For complex square matrices satisfying the ZeroEigenspaceGap predicate, Q0 equals the identity matrix minus P0.",
+    "statement_sha256": "b63a102a206f0f9bfa29b424ffd009176c500095150b5707619e1b901907b704"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.ZeroEigenspaceGap.gap": {
+    "note": "Under the ZeroEigenspaceGap predicate, every nonzero eigenvector of H with nonzero eigenvalue μ has ‖μ‖ at least Δ.",
+    "statement_sha256": "99f0cc0e6f62a03ce356876037a012a538ab76f62a29c4390ab5aa13e3d549be"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.ZeroEigenspaceGap.herm": {
+    "note": "For complex square matrices satisfying the ZeroEigenspaceGap predicate, H is Hermitian.",
+    "statement_sha256": "3f4e518607b0126ea125eb0a7fc4f35d9ffc2bc2fb2be9719e6065319c3872dd"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.ZeroEigenspaceGap.pos": {
+    "note": "For every ZeroEigenspaceGap instance, the real gap Δ is strictly positive.",
+    "statement_sha256": "86d18065e3f71cd1bdac5850f1214b9717a2a7dd8bb24a5bc9ff7f9025378ec6"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.ZeroEigenspaceGap.proj": {
+    "note": "For complex square matrices satisfying the ZeroEigenspaceGap predicate, P0 is idempotent.",
+    "statement_sha256": "59122a7368a872c502810983797ac1d1fb2c7e9522b28d290000a9df2312a8cf"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.ZeroEigenspaceGap.proj_herm": {
+    "note": "For complex square matrices satisfying the ZeroEigenspaceGap predicate, P0 equals its conjugate transpose.",
+    "statement_sha256": "966ba6dc1e3f060e15eeb14f8b7c0f093f83c917c2f0aa8b6b4e1a8c6a92047c"
+  },
+  "Qatlib.Papers.AnalogSimCode24.MainResults.SimulationModel.ZeroEigenspaceGap.vanishes": {
+    "note": "For complex square matrices satisfying the ZeroEigenspaceGap predicate, H·P0 is the zero matrix.",
+    "statement_sha256": "f6d03ef9ca940f7b2899da3b2fac0eaf414ca680298c229bd282ed495905a6af"
+  },
+  "Qatlib.Papers.Armillary26.Instances.ArmParam.hp": {
+    "note": "For every ArmParam instance, the parameter p is strictly positive.",
+    "statement_sha256": "d8a60cdd29b041eb5e9c6910779403b165a3ec0cddf6a6e3ebe5b0bca5e3c7fb"
+  },
+  "Qatlib.Papers.Armillary26.Instances.ArmParam.hq": {
+    "note": "For every ArmParam instance, the parameter q is strictly positive.",
+    "statement_sha256": "ef0592e1722ae302dc61b206d9647e7d464ca8eddf2eea0b04e8569713e2147b"
+  },
+  "Qatlib.Papers.Armillary26.Instances.ShiftPair.channel": {
+    "note": "Under the ShiftPair predicate, for all x, z, and b, armChannel a (gX x) (rho x z b) times the inverse of armChannel a (gX x) b equals armChannel a (gZ z) (rho x z b) times the inverse of armChannel a (gZ z) b.",
+    "statement_sha256": "d266bea78ead3f7b6c958280ccd8c8ba3437ff3bb3763272c32420517294079d"
+  },
+  "Qatlib.Papers.Armillary26.Instances.ShiftPair.involutive": {
+    "note": "Under the ShiftPair predicate, for every pair of indices x and z, the function rho x z is involutive.",
+    "statement_sha256": "38a1db20eb8045b718affc9322c5dbc8cfb4140fef82b9825b31198feaaf2ac1"
+  },
+  "Qatlib.Papers.Armillary26.Instances.ShiftPair.noFixed": {
+    "note": "Under the ShiftPair predicate, for all x, z, and b, the value rho x z b differs from b.",
+    "statement_sha256": "7e62699959356b5fa353c447a17c89c744b98d544c8a50654c51ec7464e41a7a"
+  },
+  "Qatlib.Papers.Armillary26.Instances.ShiftPair.order": {
+    "note": "Under the ShiftPair predicate, for all x, z, and b, chi (gX x) (gZ z) (rho x z b) equals chi (gX x) (gZ z) b.",
+    "statement_sha256": "b22263c0338f538d02eae7fdf24d96561060f9597ed9fbe5a356d7e37527b68b"
+  },
+  "Qatlib.Papers.Armillary26.Instances.ShiftPair.shift": {
+    "note": "Under the ShiftPair predicate, for all x, z, b, and j, the armShift values for gX x at b and rho x z b, minus the armShift values for gZ z at b and rho x z b at the stated channel-product index, have sum zero.",
+    "statement_sha256": "427afbed2d4bbe2588aa38a3de38baf201a33fe00022480752f31a391c93ceae"
+  },
+  "Qatlib.Papers.Armillary26.Instances.instNeZeroNatStationCount": {
+    "note": "For every Representative instance, stationCount a satisfies the NeZero predicate.",
+    "statement_sha256": "2fdccac8a04dcd1c7f59dd89471137697ab6c637535971f0bb648d5de9b1ea04"
+  },
+  "Qatlib.Papers.Armillary26.RoutingModel.Pos.ext": {
+    "note": "Two Pos values are equal whenever their rail, column, station, and channel components are respectively equal.",
+    "statement_sha256": "47a6210f259306c85dd9d4705ac70120acc068f85483aa9d1f4db3d0493a6f3b"
+  },
+  "Qatlib.Papers.Armillary26.RoutingModel.Pos.ext_iff": {
+    "note": "Two Pos values are equal if and only if their rail, column, station, and channel components are all respectively equal.",
+    "statement_sha256": "e4aef11dda9e5328f1825c4a6537a10ead50e6b678ca99eb8e1754afda93ef22"
+  },
+  "Qatlib.Papers.Armillary26.RoutingModel.RouteParam.hm": {
+    "note": "For every RouteParam instance, its component m is strictly positive.",
+    "statement_sha256": "ef2ca1bfcb131d2995845b98e145b166b8df3298456ed10aa04b27a0e0caf1be"
+  },
+  "Qatlib.Papers.Armillary26.RoutingModel.RouteParam.hp": {
+    "note": "For every RouteParam instance, its component p is strictly positive.",
+    "statement_sha256": "808c1e556b4107fc813a3aa6fa4162853f7f97888e266ce5e5b92682ff73d00d"
+  },
+  "Qatlib.Papers.Armillary26.RoutingModel.RouteParam.hq": {
+    "note": "For every RouteParam instance, its component q is strictly positive.",
+    "statement_sha256": "e36003c107170a9d0c08c56dc5b44b1d079bdd6e6416b3bcbb240835092af8ff"
+  },
+  "Qatlib.Papers.DegenerateQ19.MainResults.EchelonInvariant.assigned": {
+    "note": "Every selected pivot column in an echelon state is assigned a row.",
+    "statement_sha256": "ebd42683492cf0af5e13901d06cce950f77ebc1c702d9a72be73956ebefb1429"
+  },
+  "Qatlib.Papers.DegenerateQ19.MainResults.EchelonInvariant.marked": {
+    "note": "A column assigned to a row is a selected pivot, the row is occupied, and the transformed column is the corresponding unit vector.",
+    "statement_sha256": "d5c8e8e5e74095995aa774f8f0a3765cef5153c79911e20d296db820d98759ab"
+  },
+  "Qatlib.Papers.DegenerateQ19.MainResults.EchelonInvariant.sameSystem": {
+    "note": "An echelon state satisfying the invariant has the same solution set as the original augmented binary system.",
+    "statement_sha256": "685dae513da4551924e3b01f0a75b57d7623431e84628d6ae72ac3c8d82ae333"
+  },
+  "Qatlib.Papers.DegenerateQ19.MainResults.EchelonInvariant.sameTest": {
+    "note": "For each chosen pivot set and candidate column, the transformed echelon matrix and original matrix give the same span-membership test.",
+    "statement_sha256": "15f467f0168d23d9b898d6a6f75f23ce8676448b7d71b815b82f91adc3fcc89f"
+  },
+  "Qatlib.Papers.DegenerateQ19.MainResults.EchelonInvariant.span": {
+    "note": "In an invariant echelon state, the transformed pivot columns span precisely the vectors supported on occupied rows.",
+    "statement_sha256": "a4f08e31689e079db4e3356fddf6d2e161529254472bd9a1e0eaa6365c247297"
+  },
+  "Qatlib.Papers.DegenerateQ19.MainResults.EchelonInvariant.uniqueRow": {
+    "note": "Two columns assigned to the same pivot row in an invariant echelon state are equal.",
+    "statement_sha256": "58418686c7300e0535d090bcab2f4032a0db061183cac38352b187e667334abc"
+  },
+  "Qatlib.Papers.DegenerateQ19.MainResults.SyndromeBasis.independent": {
+    "note": "For a certified syndrome basis, any binary vector supported on the pivot columns with zero syndrome is the zero vector.",
+    "statement_sha256": "cc52bcf21a8e6546d0ae67799bb1bfadb1ab760af80354bb0e29718c9e2ee7ea"
+  },
+  "Qatlib.Papers.DegenerateQ19.MainResults.SyndromeBasis.spans": {
+    "note": "For a certified syndrome basis, every realizable syndrome has a binary preimage supported on the pivot columns.",
+    "statement_sha256": "52b42739ad22c377f780cf321fe693259ede817e87d809bbf09f9e70c74042f7"
+  },
+  "Qatlib.Papers.MagicDistill24.Triorthogonal.TriorthogonalData.hk": {
+    "note": "For every TriorthogonalData object with parameters m, n, and k, one has k at most m.",
+    "statement_sha256": "49b72ed6cebefcb16587ae47cf3f70b60a02760567406f8ba254f14a11cf908b"
+  },
+  "Qatlib.Papers.MagicDistill24.Triorthogonal.TriorthogonalData.hσ": {
+    "note": "For every TriorthogonalData object and every index i in Fin n, the value σ i is nonzero.",
+    "statement_sha256": "e5f764b13f0df0f03f3c4c1e317f5c6f80376613c0c550126d36e37a0023eaa0"
+  },
+  "Qatlib.Papers.MagicDistill24.Triorthogonal.TriorthogonalData.hτ": {
+    "note": "For every TriorthogonalData object and every index a in Fin k, the value τ a is nonzero.",
+    "statement_sha256": "28261b648e05a435c953fffcafe83ebb3552b37e27f4bdda17a6d5f22b98ab85"
+  },
+  "Qatlib.Papers.MagicDistill24.Triorthogonal.TriorthogonalData.triPair": {
+    "note": "Every TriorthogonalData object satisfies the predicate TriPairOrth for its G, k, σ, and τ.",
+    "statement_sha256": "2f0b982de9792fa34691b7394df56d4c82f8a0556eb86bc604791bc188d84645"
+  },
+  "Qatlib.Papers.MagicDistill24.Triorthogonal.TriorthogonalData.triTriple": {
+    "note": "Every TriorthogonalData object satisfies the predicate TriTripleOrth for its G and k.",
+    "statement_sha256": "807773200438554def7bd561139f23adfcf5102201dd8e7ce63739ff253d571d"
+  },
+  "Qatlib.Papers.QCodeDecoding22.MainResults.LiftedProductCode.hΔ": {
+    "note": "Every lifted product code has its parameter Δ at least 2.",
+    "statement_sha256": "4eb637c8db36aed0b031c2af234a3731412db53e4d0d5194b0dda37487d219fd"
+  },
+  "Qatlib.Papers.QCodeDecoding22.MainResults.LiftedProductCode.hδ": {
+    "note": "Every lifted product code has a strictly positive parameter δ.",
+    "statement_sha256": "d908ee388bf6da83b80b4227cc0780f659dc718b7a9cb05134b9db29ad160dd9"
+  },
+  "Qatlib.Papers.QCodeDecoding22.MainResults.QuantumTannerCode.hΔ": {
+    "note": "Every quantum Tanner code has its parameter Δ at least 2.",
+    "statement_sha256": "58494199970d0e3e8fcf5ad84d3c331b70abf41c8c1fad1e52252b38b870f7c1"
+  },
+  "Qatlib.Papers.QCodeDecoding22.MainResults.QuantumTannerCode.hδ": {
+    "note": "Every quantum Tanner code has a strictly positive parameter δ.",
+    "statement_sha256": "4f455f4932b75f1a439392a82ba6144008062811013693c97796ba8ae521cde5"
+  },
+  "Qatlib.Papers.QCodeDecoding22.MainResults.Regime.hΔ": {
+    "note": "Every regime has its parameter Δ at least 2.",
+    "statement_sha256": "2ee2133f79f00d24adc6e9121f43c3e3fb833fb79a5dcb8198077ee653a575bd"
+  },
+  "Qatlib.Papers.QCodeDecoding22.MainResults.Regime.hδ0": {
+    "note": "Every regime has a strictly positive parameter δ.",
+    "statement_sha256": "4d55ab79a525ddeb6b5247bd15b58fa88a1511bd3b854cd4187be2ce09eca8ad"
+  },
+  "Qatlib.Papers.QCodeDecoding22.MainResults.Regime.hδ1": {
+    "note": "Every regime has its parameter δ at most 1.",
+    "statement_sha256": "c2e56f41c14e516f22a24ef4108b956dd4a2dc3b02ab4abfac967d713b2e0d13"
+  },
+  "Qatlib.Papers.QCodeDecoding22.MainResults.Regime.hε0": {
+    "note": "Every regime has a strictly positive parameter ε.",
+    "statement_sha256": "5a66bf71fc732dda8540e2dca0ed900abff79eb0ff0eb13fea7de6bbd6d9b8b4"
+  },
+  "Qatlib.Papers.QCodeDecoding22.MainResults.Regime.hε1": {
+    "note": "Every regime has its parameter ε strictly less than one half.",
+    "statement_sha256": "18c4945794b36ef5b79cb4efd28651992f3155ed49d3245a721cb066ccdb5d38"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Entanglement.BoundedSchmidtState.overlap_eq": {
+    "note": "For every bounded Schmidt state, its overlap equals the sum over all indices of w(i) times prodOverlap(i).",
+    "statement_sha256": "9bc2a56fd86476b46e027d467b2dd9feba13d7cb82b534706fb77d08eb2a749b"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Entanglement.BoundedSchmidtState.prod_overlap_le": {
+    "note": "For every bounded Schmidt state and index i, prodOverlap(i) is at most d divided by D.",
+    "statement_sha256": "f7a159803bb84e248e2ab56676b656c35a6f72063ae771bdbe1e1924b19fc60a"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Entanglement.BoundedSchmidtState.w_nonneg": {
+    "note": "For every bounded Schmidt state and index i, the weight w(i) is nonnegative.",
+    "statement_sha256": "91c47f7a3998890130e89b63f358a643501c1f825bbe364a89b1673f38b95623"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Entanglement.BoundedSchmidtState.w_sum": {
+    "note": "For every bounded Schmidt state, the weights w(i) sum to one.",
+    "statement_sha256": "1c31dd615079d8d308947e54e7dcf225511a1546b305b54a65c6d2f6880be9b1"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Entanglement.CompleteErasureData.finalOverlap_eq": {
+    "note": "For every complete-erasure datum, finalOverlap equals the overlap of its separable component.",
+    "statement_sha256": "e970092d1a59e586464eb55734dc32f15082bd9a886f001be42f7fcd4db7cca9"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Entanglement.SeparableTwoQubit.overlap_eq": {
+    "note": "For every separable two-qubit state, its overlap equals the sum over all indices of w(i) times prodOverlap(i).",
+    "statement_sha256": "b89fa4d6a6c4b5da181fd652d195d7f11ffc75963bde67ba916f382c144a538b"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Entanglement.SeparableTwoQubit.prod_overlap_le": {
+    "note": "For every separable two-qubit state and index i, prodOverlap(i) is at most one half.",
+    "statement_sha256": "23029b1d0cae1f01abddfaccdf11ca10c5fad5b0f2e6baa80fed3b0ca9f1cfc0"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Entanglement.SeparableTwoQubit.traceDist_lb": {
+    "note": "For every separable two-qubit state, twice one minus its overlap is at most its trace distance.",
+    "statement_sha256": "44130bee84fbfd4cdd7d24c374307b900b9da860db1de0ac8bca4fda5a2506fe"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Entanglement.SeparableTwoQubit.w_nonneg": {
+    "note": "For every separable two-qubit state and index i, the weight w(i) is nonnegative.",
+    "statement_sha256": "0ae29404f9ac6ce0fe6af7da0043137dbfa89ea9528df5cd2e9bb6a4bf39de39"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Entanglement.SeparableTwoQubit.w_sum": {
+    "note": "For every separable two-qubit state, the weights w(i) sum to one.",
+    "statement_sha256": "0434566cc06c62b62c66ce002d4a3d722a0897a01a79b13e16c6c652c2c38eda"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Erasure.FiniteRecordFidelityData.erased_fidelity_le_half": {
+    "note": "For every finite-record fidelity datum and index i, if survives(i) is not true, then fidelity(i) is at most one half.",
+    "statement_sha256": "1f4299974b76b85db33d3d23d212fd1b96a7f21bfb795fee28c6d2116477b5d7"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Erasure.FiniteRecordFidelityData.fidelity_le_one": {
+    "note": "For every finite-record fidelity datum and index i, fidelity(i) is at most one.",
+    "statement_sha256": "078c41c03b65d836c6c279346781beb0aa5189082ce6ce171010a6c73a5da957"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Erasure.FiniteRecordFidelityData.weight_nonneg": {
+    "note": "For every finite-record fidelity datum and index i, weight(i) is nonnegative.",
+    "statement_sha256": "0865643a57ebd51c4788ded149c078d0c1058cb5b20feaf721044924b70452fa"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Erasure.FiniteRecordFidelityData.weight_sum_one": {
+    "note": "For every finite-record fidelity datum, the weights sum to one.",
+    "statement_sha256": "c28ebfdb7c4abf5070ace0e24ded89f33d2e8a74dc76c740e0f95f595680eeee"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Erasure.MemoryDimensionData.overlap_lower": {
+    "note": "For every memory-dimension datum, the overlap is strictly greater than one half.",
+    "statement_sha256": "3b48e2a52327dd3ed83a832704b5034d9a5da27c24beef975dc47e7d3b82c81a"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Erasure.MemoryDimensionData.overlap_upper": {
+    "note": "For every memory-dimension datum and every index s, the overlap is at most 2 raised to q(s) minus K.",
+    "statement_sha256": "626aac2f5c0a92863a4145bfd821d2fe2ff5f9b7fa26379cb0bec01723b81a58"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.Erasure.MemoryDimensionData.q_int": {
+    "note": "For every memory-dimension datum and every index s, q(s) is the natural-number cast of some natural number.",
+    "statement_sha256": "fc6e4d81800d343628a32faa170103b9b92b3a5eb502df9beeb5ab94b7c7b28b"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.GeneralNoise.InfoDimensionData.overlap_lower": {
+    "note": "For every information-dimension datum, the overlap is strictly greater than one half.",
+    "statement_sha256": "8347216933f3de89a7a755b7426fb751e85eeb2712206256e609fa9e37616640"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.GeneralNoise.InfoDimensionData.overlap_upper": {
+    "note": "For every information-dimension datum and every index s, the overlap is at most 2 raised to q(s) minus K.",
+    "statement_sha256": "ca63348043e3489b62c2c2934c7ae7f8f5bb28d57136c29e08b40cdd93d7600f"
+  },
+  "Qatlib.Papers.SpacetimeLB26.ScalarSupport.GeneralNoise.InfoDimensionData.q_int": {
+    "note": "For every information-dimension datum and every index s, q(s) is the natural-number cast of some natural number.",
+    "statement_sha256": "4cc4444f7b91acd85edca2a83e754096144980a3a18ed286cc263befe9e52724"
+  }
+}

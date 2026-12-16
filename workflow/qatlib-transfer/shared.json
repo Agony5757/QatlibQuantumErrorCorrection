@@ -1,0 +1,610 @@
+{
+  "Qatlib.Concepts.ChoiKraus.ChoiKrausChar.cp_tp_iff_complete_kraus": {
+    "module": "Qatlib.Concepts.Information.Channels.KrausRepresentation.ChoiKrausCorrected",
+    "file": "Qatlib/Concepts/Information/Channels/KrausRepresentation/ChoiKrausCorrected.lean",
+    "statement": "theorem cp_tp_iff_complete_kraus : ∀ {D E : ℕ} (T : Qatlib.Foundations.PureStateMath.Operator D →ₗ[ℂ] Qatlib.Foundations.PureStateMath.Operator E),\n  Qatlib.Concepts.AdaptiveCP.BranchTrace.CompletelyPositive T ∧\n      Qatlib.Concepts.AdaptiveCP.BranchTrace.TracePreserving T ↔\n    ∃ n K,\n      Qatlib.Concepts.ChannelTheory.Stinespring.KrausForm T K ∧\n        Qatlib.Concepts.ChannelTheory.Stinespring.KrausComplete K ∧ n ≤ D * E",
+    "statement_sha256": "edc36bc0e55e176bfd577c2a9cc79faa5bef4a16a75899daf523306b7a63322f",
+    "note": "A map is completely positive and trace preserving exactly when it admits a\ncomplete Kraus family of size at most `D * E`; see\n[Choi, completely positive linear maps][Choi1975] and [Kraus1971].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CliffordTheory.TableauSim.physicalExecute_correct": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.CliffordTheory.TableauSim",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/CliffordTheory/TableauSim.lean",
+    "statement": "theorem physicalExecute_correct : ∀ {n m : ℕ} (program : Qatlib.Concepts.CliffordTheory.TableauSim.Program n m)\n  {s : Qatlib.Concepts.CliffordTheory.TableauSim.Machine n m}\n  {ψ : Qatlib.Foundations.PureStateMath.QState (Qatlib.Foundations.PureStateMath.Reg n)}\n  {result : Qatlib.Concepts.CliffordTheory.TableauSim.PhysicalResult n m},\n  Qatlib.Concepts.CliffordTheory.TableauSim.physicalExecute program s ψ = some result →\n    Qatlib.Concepts.CliffordTheory.TableauSim.Program.Valid s.tableau program →\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.ConsistentTableau s.tableau →\n        Qatlib.Foundations.PureStateMath.Normalized ψ →\n          ψ ∈ Qatlib.Concepts.PauliClifford.PauliAlgebra.codeSpace s.tableau →\n            (Qatlib.Foundations.PureStateMath.Normalized result.state ∧\n                result.state ∈ Qatlib.Concepts.PauliClifford.PauliAlgebra.codeSpace result.machine.tableau) ∧\n              result.jointMass = (1 / 2) ^ program.consumedFairBits s.tape",
+    "statement_sha256": "74b26b20c2a98131084673d39dc9eaa822a4ad534d2b8e01fd1da26f7373fc5a",
+    "note": "Valid physical execution from a normalized state in a consistent tableau code space\npreserves normalization and code-space membership. Its joint mass is one half raised to the\nnumber of consumed fair bits.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodeCert.PermBlocks.pairCancel": {
+    "module": "Qatlib.Concepts.Coding.Codes.CodeCert.PermBlocks.Algebra",
+    "file": "Qatlib/Concepts/Coding/Codes/CodeCert/PermBlocks/Algebra.lean",
+    "statement": "theorem pairCancel : ∀ {K : Type u_1} {ι : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : Field K]\n  (σx σx' σz σz' : Equiv.Perm ι),\n  Qatlib.Concepts.CodeCert.PermBlocks.permMat σx * (Qatlib.Concepts.CodeCert.PermBlocks.permMat σz).transpose =\n      Qatlib.Concepts.CodeCert.PermBlocks.permMat σx' * (Qatlib.Concepts.CodeCert.PermBlocks.permMat σz').transpose ↔\n    σz⁻¹ * σx = σz'⁻¹ * σx'",
+    "statement_sha256": "9020989aa5d6422f3418b332af121c591e28a31ecab6c2c10250709617d15ae7",
+    "note": "The paper's pairing equivalence: block products agree exactly when the\nrelative permutations agree.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodeCert.PermBlocks.permBlocks_cwt": {
+    "module": "Qatlib.Concepts.Coding.Codes.CodeCert.PermBlocks.Algebra",
+    "file": "Qatlib/Concepts/Coding/Codes/CodeCert/PermBlocks/Algebra.lean",
+    "statement": "theorem permBlocks_cwt : ∀ {K : Type u_1} {ι : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : Field K] [inst_3 : DecidableEq K]\n  {α : Type u_3} {β : Type u_4} [inst_4 : Fintype α] [DecidableEq α] (σ : α → β → Equiv.Perm ι) (b : β) (q : ι),\n  Qatlib.Concepts.CodeCert.PermBlocks.matColWt (Qatlib.Concepts.CodeCert.PermBlocks.permBlocks σ) (b, q) =\n    Fintype.card α",
+    "statement_sha256": "c3077200fa929f66628f9be0dde19b61a4f2d1b4cc49a8a2e259b587dafcd4d0",
+    "note": "Assembled permutation blocks have column weight equal to the row-block count.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodeCert.PermBlocks.permBlocks_rwt": {
+    "module": "Qatlib.Concepts.Coding.Codes.CodeCert.PermBlocks.Algebra",
+    "file": "Qatlib/Concepts/Coding/Codes/CodeCert/PermBlocks/Algebra.lean",
+    "statement": "theorem permBlocks_rwt : ∀ {K : Type u_1} {ι : Type u_2} [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : Field K] [inst_3 : DecidableEq K]\n  {α : Type u_3} {β : Type u_4} [inst_4 : Fintype β] [DecidableEq β] (σ : α → β → Equiv.Perm ι) (a : α) (p : ι),\n  Qatlib.Concepts.CodeCert.PermBlocks.matRowWt (Qatlib.Concepts.CodeCert.PermBlocks.permBlocks σ) (a, p) =\n    Fintype.card β",
+    "statement_sha256": "a30fc76c2f2338266e753bd1bec077d81feef4058e866d6530f64798e0d19f92",
+    "note": "Assembled permutation blocks have row weight equal to the column-block\ncount.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssRecovery.compiledExtraction_branch": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssRecovery.CheckWords",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssRecovery/CheckWords.lean",
+    "statement": "theorem compiledExtraction_branch : ∀ {n p q : ℕ} (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData (Fin n) (Fin p) (Fin q))\n  (η : Qatlib.Concepts.CodingDecoding.CssRecovery.Bits p × Qatlib.Concepts.CodingDecoding.CssRecovery.Bits q),\n  (Qatlib.Concepts.CodingDecoding.CssRecovery.compiledExtraction c).branch η =\n    Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n      ((Matrix.reindexAlgEquiv ℂ ℂ (Qatlib.Concepts.CodingDecoding.CssRecovery.dataIndex n))\n        (Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c η))",
+    "statement_sha256": "7bf4969bbc54d29b439f0f01ef57fda84831deb8cc15bf7bb2ee63038560cad1",
+    "note": "Every branch of the compiled instrument is conjugation by the joint CSS projector.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssRecovery.compiledRecovery_corrects_reference": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssRecovery.ExhaustiveDecoder",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssRecovery/ExhaustiveDecoder.lean",
+    "statement": "theorem compiledRecovery_corrects_reference : ∀ {n p q l k ref : ℕ} (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData (Fin n) (Fin p) (Fin q)) (t : ℕ),\n  ↑(2 * t + 1) ≤ Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssDistance c →\n    ∀ (V : Matrix (Qatlib.Concepts.CodingDecoding.CssRecovery.Bits n) (Fin l) ℂ),\n      (∀ (j : Fin l), (fun i => V i j) ∈ Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssCodespace c) →\n        (Qatlib.Concepts.ErrorCorrection.Recovery.cssEmbedding V).conjTranspose *\n              Qatlib.Concepts.ErrorCorrection.Recovery.cssEmbedding V =\n            1 →\n          ∀\n            (K :\n              Fin k →\n                Qatlib.Foundations.PureStateMath.Operator\n                  (Fintype.card (Qatlib.Concepts.CodingDecoding.CssRecovery.Bits n))),\n            Qatlib.Concepts.ChannelTheory.Stinespring.KrausComplete K →\n              (∀ (i : Fin k),\n                  K i ∈\n                    Submodule.span ℂ\n                      {A |\n                        ∃ e,\n                          Qatlib.Concepts.CodingDecoding.CssTesters.pauliWeight e.1 e.2 ≤ t ∧\n                            A = Qatlib.Concepts.ErrorCorrection.Recovery.cssIndexed e}) →\n                ∀ (A : Matrix (Fin l × Fin ref) (Fin l × Fin ref) ℂ),\n                  Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n                      (Qatlib.Concepts.CodingDecoding.CssRecovery.compiledRecovery c)\n                      (Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n                        (Qatlib.Concepts.ChannelTheory.Stinespring.krausMap K)\n                        (Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n                          (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                            (Qatlib.Concepts.ErrorCorrection.Recovery.cssEmbedding V))\n                          A)) =\n                    Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n                      (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n                        (Qatlib.Concepts.ErrorCorrection.Recovery.cssEmbedding V))\n                      A",
+    "statement_sha256": "8f2cea0af41fca8397f53a51e08dcc940854f8e2306fb22875d3ddd2f479c487",
+    "note": "Compiled recovery restores every encoded operator jointly with any finite reference\nagainst trace-preserving noise in the span of Pauli errors of weight at most `t`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssRecovery.compiledRecovery_eq_krausMap": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssRecovery.ExhaustiveDecoder",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssRecovery/ExhaustiveDecoder.lean",
+    "statement": "theorem compiledRecovery_eq_krausMap : ∀ {n p q : ℕ} (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData (Fin n) (Fin p) (Fin q)),\n  Qatlib.Concepts.CodingDecoding.CssRecovery.compiledRecovery c =\n    Qatlib.Concepts.ChannelTheory.Stinespring.krausMap\n      (Qatlib.Concepts.ErrorCorrection.Recovery.cssKraus c\n        (Qatlib.Concepts.CodingDecoding.CssRecovery.exhaustiveProgram c))",
+    "statement_sha256": "8674685204f8f293a2b7e64398797a009e97336204943233896e68c7c554e61d",
+    "note": "Compiled recovery realizes the complete CSS Kraus family for the executable decoder.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssRecovery.css_extract": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssRecovery.CssCircuit",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssRecovery/CssCircuit.lean",
+    "statement": "theorem css_extract : ∀ {n p q : ℕ} (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData (Fin n) (Fin p) (Fin q))\n  (xs : List (Qatlib.Concepts.CodingDecoding.CssRecovery.ParityGate n p))\n  (zs : List (Qatlib.Concepts.CodingDecoding.CssRecovery.ParityGate n q)),\n  Qatlib.Concepts.CodingDecoding.CssRecovery.circuitCheck xs = c.hX →\n    Qatlib.Concepts.CodingDecoding.CssRecovery.circuitCheck zs = c.hZ →\n      ∀ (η : Qatlib.Concepts.CodingDecoding.CssRecovery.Bits p × Qatlib.Concepts.CodingDecoding.CssRecovery.Bits q),\n        (Qatlib.Concepts.CodingDecoding.CssRecovery.cssExtract xs zs).branch η =\n          Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch\n            ((Matrix.reindexAlgEquiv ℂ ℂ (Qatlib.Concepts.CodingDecoding.CssRecovery.dataIndex n))\n              (Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c η))",
+    "statement_sha256": "d5be18f54661db4a127cb6a8e0a2cfcb6cd6392998874a562d7a63aac2ba9ebd",
+    "note": "Each joint outcome of the executed CSS instrument gives the public syndrome branch.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssRecovery.length_checkWord": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssRecovery.CheckWords",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssRecovery/CheckWords.lean",
+    "statement": "theorem length_checkWord : ∀ {n m : ℕ} (A : Matrix (Fin m) (Fin n) (ZMod 2)),\n  (Qatlib.Concepts.CodingDecoding.CssRecovery.checkWord A).length =\n    ∑ j, Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight (A j)",
+    "statement_sha256": "9aae3a0719d188f4a9d647d6ae34fb4eed9433b6ad8e846cbb45878fad52e83d",
+    "note": "The number of CNOTs emitted is the sum of the row Hamming weights.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssRecovery.syndromeMeasurements_eq": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssRecovery.CheckWords",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssRecovery/CheckWords.lean",
+    "statement": "theorem syndromeMeasurements_eq : ∀ {n p q : ℕ} (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData (Fin n) (Fin p) (Fin q)),\n  Qatlib.Concepts.CodingDecoding.CssTesters.syndromeMeasurements c = p + q",
+    "statement_sha256": "cc4568495b62d3aaad628af7c812477de804f3348aeedf0dc14683362bde5c41",
+    "note": "Compiled readout has one single-qubit measurement per X or Z ancillary wire.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.BinaryConversionSoundness.binaryConversionSoundness": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.BinaryConversionSoundness",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/BinaryConversionSoundness.lean",
+    "statement": "theorem binaryConversionSoundness : ∀ (s : ℕ) (F : Type) [inst : Field F] [inst_1 : Algebra (ZMod 2) F] [Module.Free (ZMod 2) F] [inst_3 : Fintype F]\n  [Module.Finite (ZMod 2) F],\n  0 < s →\n    Module.finrank (ZMod 2) F = s →\n      Fintype.card F = 2 ^ s →\n        ∀ (κ1 κ2 κ3 α : Type) [inst_5 : Fintype κ1] [inst_6 : Fintype κ2] [inst_7 : Fintype κ3] [inst_8 : Fintype α]\n          [inst_9 : DecidableEq κ1] [inst_10 : DecidableEq κ2] [inst_11 : DecidableEq κ3] [inst_12 : DecidableEq α]\n          (A : Matrix κ3 κ2 F) (B : Matrix κ2 κ1 F),\n          A * B = 0 →\n            ∀ (part : κ2 → α) (partA : κ3 → α) (partB : κ1 → α) (μc μh εc εh : ℝ) (wF M2 : ℕ),\n              0 < μc →\n                0 < μh →\n                  0 < εc →\n                    0 < εh →\n                      (∀ (a : α), {i | part i = a}.card ≤ M2) →\n                        0 < Fintype.card κ2 →\n                          0 < Fintype.card κ1 + Fintype.card κ3 →\n                            (∀ (x : κ2 → F),\n                                A.mulVec x = 0 →\n                                  x ∉ B.mulVecLin.range →\n                                    μc ≤ ↑(Qatlib.Concepts.CodingDecoding.CssTesters.blockWeight part x)) →\n                              (∀ (y : κ2 → F),\n                                  B.transpose.mulVec y = 0 →\n                                    y ∉ A.transpose.mulVecLin.range →\n                                      μh ≤ ↑(Qatlib.Concepts.CodingDecoding.CssTesters.blockWeight part y)) →\n                                (∀ (x : κ2 → F),\n                                    εc *\n                                        ↑(Qatlib.Concepts.CodingDecoding.CssTesters.blockDist part x\n                                              ↑A.mulVecLin.ker).toNat ≤\n                                      ↑(Qatlib.Concepts.CodingDecoding.CssTesters.blockWeight partA (A.mulVec x))) →\n                                  (∀ (y : κ2 → F),\n                                      εh *\n                                          ↑(Qatlib.Concepts.CodingDecoding.CssTesters.blockDist part y\n                                                ↑B.transpose.mulVecLin.ker).toNat ≤\n                                        ↑(Qatlib.Concepts.CodingDecoding.CssTesters.blockWeight partB\n                                            (B.transpose.mulVec y))) →\n                                    ((∀ (i : κ2), {c | A c i ≠ 0}.card ≤ wF) ∧\n                                        (∀ (c : κ3), {i | A c i ≠ 0}.card ≤ wF) ∧\n                                          (∀ (j : κ1), {i | B i j ≠ 0}.card ≤ wF) ∧\n                                            ∀ (i : κ2), {j | B i j ≠ 0}.card ≤ wF) →\n                                      ∀ (e : F ≃ₗ[ZMod 2] Fin s → ZMod 2),\n                                        have HX := Qatlib.Concepts.CodingDecoding.CssTesters.binaryMatrix s e A;\n                                        have HZ :=\n                                          (Qatlib.Concepts.CodingDecoding.CssTesters.binaryMatrix s e B).transpose;\n                                        ∃ (hcompat : HX * HZ.transpose = 0),\n                                          have c := { hX := HX, hZ := HZ, hcompat := hcompat };\n                                          c.numQubits = s * Fintype.card κ2 ∧\n                                            c.encodedQubits = s * (Fintype.card κ2 - A.rank - B.rank) ∧\n                                              ↑⌈min μc μh⌉₊ ≤\n                                                  Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssDistance c ∧\n                                                Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssHasSoundnessAtLeast\n                                                    c\n                                                    (↑(Fintype.card κ2) * min εc εh /\n                                                      (↑s * ↑M2 * (↑(Fintype.card κ1) + ↑(Fintype.card κ3)))) ∧\n                                                  c.checkWeight ≤ s * wF ∧ c.qubitIncidence ≤ 2 * s * wF",
+    "statement_sha256": "b91ee403017518697732eaf7a0e1496c3dd83f787366b7328a758c095e20cbe2",
+    "note": "Binary conversion of a chain complex satisfying the stated distance, soundness, and sparsity\nbounds yields a CSS code with the stated dimension and parameter guarantees.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CodingDecoding.cssCheck_commute": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CodingDecoding",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CodingDecoding.lean",
+    "statement": "theorem cssCheck_commute : ∀ {ι κX κZ : Type} [inst : Fintype ι] [Fintype κX] [Fintype κZ] [inst_3 : DecidableEq ι]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ) (k k' : κX ⊕ κZ),\n  Commute (Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssCheck c k)\n    (Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssCheck c k')",
+    "statement_sha256": "645b506a083675773a44c0e2fbd3b54e78a33a5d502ce306c573c70c12a16f0d",
+    "note": "Any two CSS check operators commute.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CodingDecoding.css_check_cross'": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CodingDecoding",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CodingDecoding.lean",
+    "statement": "theorem css_check_cross' : ∀ {ι κX κZ : Type} [inst : Fintype ι] [Fintype κX] [Fintype κZ] [inst_3 : DecidableEq ι]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ) (i : κX) (j : κZ),\n  Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX (c.hX i) *\n      Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ (c.hZ j) =\n    Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ (c.hZ j) *\n      Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX (c.hX i)",
+    "statement_sha256": "d6073d440b33a0e524d765cfc1038001b68e29ee69747b9603ff9b3e8a8b17e9",
+    "note": "Every X check commutes with every Z check of compatible CSS data.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CodingDecoding.recoveryChannel_densityOf": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CodingDecoding",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CodingDecoding.lean",
+    "statement": "theorem recoveryChannel_densityOf : ∀ {ι κX κZ : Type} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ] [inst_3 : DecidableEq ι]\n  [inst_4 : DecidableEq κX] [inst_5 : DecidableEq κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ)\n  (prog : Qatlib.Concepts.CodingDecoding.CssTesters.RecoveryProgram c) (ψ : (ι → ZMod 2) → ℂ),\n  Qatlib.Concepts.CodingDecoding.CssTesters.recoveryChannel c prog\n      (Qatlib.Concepts.CodingDecoding.CssTesters.densityOf ψ) =\n    ∑ η,\n      Qatlib.Concepts.CodingDecoding.CssTesters.densityOf\n        ((Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX (prog.corr η).1 *\n              Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ (prog.corr η).2).mulVec\n          ((Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c η).mulVec ψ))",
+    "statement_sha256": "88cc4d99a4d66bd95937ac04d11ca54dba0e27717c883b2927c31bfaf578bb2e",
+    "note": "The recovery channel on a vector's outer-product matrix is the sum of the outer-product\nmatrices of its syndrome-projected and corrected vectors.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CodingDecoding.syndromeOutcomeMass_pauli": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CodingDecoding",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CodingDecoding.lean",
+    "statement": "theorem syndromeOutcomeMass_pauli : ∀ {ι κX κZ : Type} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ] [inst_3 : DecidableEq ι]\n  [DecidableEq κX] [DecidableEq κZ] (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ)\n  (e : Qatlib.Concepts.CodingDecoding.CssTesters.PauliLabel ι),\n  ∀ ψ ∈ Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssCodespace c,\n    Qatlib.Concepts.CodingDecoding.CssTesters.syndromeOutcomeMass c\n        (Qatlib.Concepts.CodingDecoding.CssTesters.pauliSyndrome c e)\n        ((Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX e.1 *\n              Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ e.2).mulVec\n          ψ) =\n      Qatlib.Concepts.CodingDecoding.CssTesters.vecNormSq ψ",
+    "statement_sha256": "87d915f33b62c130fcce1f3546617302530bb4a25aefb0cb87953a6b5e570517",
+    "note": "For a Pauli-corrupted codespace vector, the true syndrome outcome has mass equal to the\noriginal squared norm.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CodingDecoding.syndromeProjector_fixes_pauli": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CodingDecoding",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CodingDecoding.lean",
+    "statement": "theorem syndromeProjector_fixes_pauli : ∀ {ι κX κZ : Type} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ] [inst_3 : DecidableEq ι]\n  [DecidableEq κX] [DecidableEq κZ] (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ)\n  (e : Qatlib.Concepts.CodingDecoding.CssTesters.PauliLabel ι),\n  ∀ ψ ∈ Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssCodespace c,\n    (Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c\n            (Qatlib.Concepts.CodingDecoding.CssTesters.pauliSyndrome c e)).mulVec\n        ((Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX e.1 *\n              Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ e.2).mulVec\n          ψ) =\n      (Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX e.1 *\n            Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ e.2).mulVec\n        ψ",
+    "statement_sha256": "81a49bb9a73962daeace18d04179744c8049b58c81353321829da386631df07c",
+    "note": "The projector for the true Pauli syndrome fixes the corrupted codespace vector.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CodingDecoding.syndromeProjector_other_pauli": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CodingDecoding",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CodingDecoding.lean",
+    "statement": "theorem syndromeProjector_other_pauli : ∀ {ι κX κZ : Type} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ] [inst_3 : DecidableEq ι]\n  [DecidableEq κX] [DecidableEq κZ] (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ)\n  (e : Qatlib.Concepts.CodingDecoding.CssTesters.PauliLabel ι),\n  ∀ ψ ∈ Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssCodespace c,\n    ∀ (η : (κX → ZMod 2) × (κZ → ZMod 2)),\n      η ≠ Qatlib.Concepts.CodingDecoding.CssTesters.pauliSyndrome c e →\n        (Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c η).mulVec\n            ((Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX e.1 *\n                  Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ e.2).mulVec\n              ψ) =\n          0",
+    "statement_sha256": "9566809476907ef9f447b91c62a1baeb31660f30e35e5c9a318868eae80b53ca",
+    "note": "A syndrome projector different from the true Pauli syndrome annihilates the corrupted\ncodespace vector.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssCodespace_finrank": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssCode",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssCode.lean",
+    "statement": "theorem cssCodespace_finrank : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [Fintype κX] [Fintype κZ] [inst_3 : DecidableEq ι]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ),\n  Module.finrank ℂ ↥(Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssCodespace c) = 2 ^ c.encodedQubits",
+    "statement_sha256": "b64e2f1680d6adfd083016705b839ffe82f1788fc3bcbd7f33a2e47acbfea3d2",
+    "note": "The complex dimension of the CSS codespace is `2 ^ c.encodedQubits`, giving the standard CSS\ndimension formula of [CalderbankShor1996].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssDistance_eq_logical": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssCode",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssCode.lean",
+    "statement": "theorem cssDistance_eq_logical : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ),\n  Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssDistance c =\n    sInf\n      {w |\n        ∃ x z,\n          c.hX.mulVec z = 0 ∧\n            c.hZ.mulVec x = 0 ∧\n              ¬(x ∈ c.hX.transpose.mulVecLin.range ∧ z ∈ c.hZ.transpose.mulVecLin.range) ∧\n                ↑(Qatlib.Concepts.CodingDecoding.CssTesters.pauliWeight x z) = w}",
+    "statement_sha256": "a84a396c36d8967e250014e03b85c9707ca21f8c816b8444a0346a95825a4633",
+    "note": "The CSS distance equals the infimum of weights of zero-syndrome Pauli labels outside the\nstabilizer row spaces. This is the stabilizer description of distance discussed in\n[Gottesman1997].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssRank_add_le": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssCode",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssCode.lean",
+    "statement": "theorem cssRank_add_le : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [Fintype κX] [Fintype κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ), c.hX.rank + c.hZ.rank ≤ Fintype.card ι",
+    "statement_sha256": "1ee5424ecdd3a2456231dadfdce1937ee047b9a70096d865521a656ca7e6cda9",
+    "note": "The sum of the X-check and Z-check ranks is at most the number of physical qubits, as in the\nCSS dimension count of [CalderbankShor1996].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssDistanceOperator_eq_syndrome": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssTester",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssTester.lean",
+    "statement": "theorem cssDistanceOperator_eq_syndrome : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ]\n  [inst_3 : DecidableEq ι] [inst_4 : DecidableEq κX] [inst_5 : DecidableEq κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ),\n  Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssDistanceOperator c =\n    ∑ η,\n      ↑(Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeWeight c η.1 η.2).toNat •\n        Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c η",
+    "statement_sha256": "33adbdec6592ff3e3c21c7e34985f0e4363ef52df9352b7c3e7534c50f210323",
+    "note": "The distance operator is diagonal in the syndrome decomposition, with coefficient equal to\nthe natural value of each syndrome weight.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssHasSoundnessAtLeast_iff": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssTester",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssTester.lean",
+    "statement": "theorem cssHasSoundnessAtLeast_iff : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ]\n  [inst_3 : DecidableEq ι] [inst_4 : DecidableEq κX] [inst_5 : DecidableEq κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ) (σ : ℝ),\n  Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssHasSoundnessAtLeast c σ ↔\n    ∀ (η : (κX → ZMod 2) × (κZ → ZMod 2)),\n      σ / ↑(Fintype.card ι) * ↑(Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeWeight c η.1 η.2).toNat ≤\n        ↑(Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight η.1 +\n              Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight η.2) /\n          ↑(Fintype.card (κX ⊕ κZ))",
+    "statement_sha256": "0424575478679eba361851b86ac9c12ae77cc9a1e654518c910249dc48929c46",
+    "note": "The operator soundness condition holds exactly when the normalized distance contribution is\nbounded by the fraction of violated checks for every syndrome.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssNeighborhoodProjector_idem": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssTester",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssTester.lean",
+    "statement": "theorem cssNeighborhoodProjector_idem : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ]\n  [inst_3 : DecidableEq ι] [inst_4 : DecidableEq κX] [inst_5 : DecidableEq κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ) (ℓ : ℕ),\n  Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssNeighborhoodProjector c ℓ *\n      Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssNeighborhoodProjector c ℓ =\n    Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssNeighborhoodProjector c ℓ",
+    "statement_sha256": "b2c2d8a8bc434aed05e653f9ca808b66d8e557eb518a7c2dd369f1c7fefed69c",
+    "note": "Each CSS neighborhood projector is idempotent.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssNeighborhoodProjector_range": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssTester",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssTester.lean",
+    "statement": "theorem cssNeighborhoodProjector_range : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ]\n  [inst_3 : DecidableEq ι] [inst_4 : DecidableEq κX] [inst_5 : DecidableEq κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ) (ℓ : ℕ),\n  (Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssNeighborhoodProjector c ℓ).mulVecLin.range =\n    Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssNeighborhood c ℓ",
+    "statement_sha256": "06199c379f0dd5e98e334bc2beb9eab4f42b9ca372e1d70fb715595f907e5e18",
+    "note": "The range of the neighborhood projector is exactly the span of code vectors with Pauli\nerrors of weight at most `ℓ`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector_mul": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssTester",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssTester.lean",
+    "statement": "theorem cssSyndromeProjector_mul : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ]\n  [inst_3 : DecidableEq ι] (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ)\n  (η η' : (κX → ZMod 2) × (κZ → ZMod 2)),\n  Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c η *\n      Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c η' =\n    if η = η' then Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c η else 0",
+    "statement_sha256": "5be24810a2a43488102e150c638e9a17ba0df6bcaa0815ea341a84cbdf3dea04",
+    "note": "The CSS syndrome projectors are idempotent and pairwise orthogonal; see [Gottesman1997] for\nthe stabilizer formalism.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector_sum": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssTester",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssTester.lean",
+    "statement": "theorem cssSyndromeProjector_sum : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ]\n  [inst_3 : DecidableEq ι] [inst_4 : DecidableEq κX] [inst_5 : DecidableEq κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ),\n  ∑ η, Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c η = 1",
+    "statement_sha256": "521453a054976f97222e4800cf77fa15f057b4224f54dca746b2a7fd03d0651a",
+    "note": "The joint CSS syndrome projectors sum to the identity, giving a complete decomposition as in\nthe stabilizer formalism of [Gottesman1997].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssTester_eq_syndrome": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssTester",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssTester.lean",
+    "statement": "theorem cssTester_eq_syndrome : ∀ {ι : Type u_1} {κX : Type u_2} {κZ : Type u_3} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ]\n  [inst_3 : DecidableEq ι] [inst_4 : DecidableEq κX] [inst_5 : DecidableEq κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ),\n  Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssTester c =\n    ∑ η,\n      (↑(Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight η.1 +\n              Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight η.2) /\n          ↑(Fintype.card (κX ⊕ κZ))) •\n        Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c η",
+    "statement_sha256": "441fa1a0601d5a39508c97693cf37e75b59765f12573def2b5f325d504ea7902",
+    "note": "The tester is the sum of the syndrome projectors weighted by their fractions of violated\nchecks.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.EveryConsistentSyndromeRealized.everyConsistentSyndromeRealized": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.EveryConsistentSyndromeRealized",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/EveryConsistentSyndromeRealized.lean",
+    "statement": "theorem everyConsistentSyndromeRealized : ∀ {ι κX κZ : Type} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ] [inst_3 : DecidableEq ι]\n  [DecidableEq κX] [DecidableEq κZ] (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ)\n  (ηX : κX → ZMod 2) (ηZ : κZ → ZMod 2),\n  Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c (ηX, ηZ) ≠ 0 →\n    (∃ x z, c.hX.mulVec z = ηX ∧ c.hZ.mulVec x = ηZ) ∧\n      Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeWeight c ηX ηZ ≠ ⊤ ∧\n        ∀ (x z : ι → ZMod 2),\n          c.hX.mulVec z = ηX →\n            c.hZ.mulVec x = ηZ →\n              (Qatlib.Concepts.CodingDecoding.CssTesters.CssTester.cssSyndromeProjector c (ηX, ηZ)).mulVecLin.range =\n                Submodule.map\n                  (Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x *\n                      Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z).mulVecLin\n                  (Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssCodespace c)",
+    "statement_sha256": "72156a37753e99da812091cb55323e8d68d682198059d672e86d8fc19841a97c",
+    "note": "Every nonzero syndrome sector has a Pauli representative and finite syndrome weight, and is\nthe Pauli image of the codespace.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.LogicalNonscalarRestriction.logicalNonscalarRestriction": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.LogicalNonscalarRestriction",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/LogicalNonscalarRestriction.lean",
+    "statement": "theorem logicalNonscalarRestriction : ∀ {ι κX κZ : Type} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ] [inst_3 : DecidableEq ι]\n  [DecidableEq κX] [DecidableEq κZ] (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ)\n  (x z : ι → ZMod 2),\n  c.hX.mulVec z = 0 →\n    c.hZ.mulVec x = 0 →\n      (¬(x ∈ c.hX.transpose.mulVecLin.range ∧ z ∈ c.hZ.transpose.mulVecLin.range) ↔\n          ¬∃ φ,\n              ∀ (v : ↥(Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssCodespace c)),\n                (Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x *\n                        Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z).mulVec\n                    ↑v =\n                  φ • ↑v) ∧\n        Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssDistance c =\n          sInf\n            {w |\n              ∃ x z,\n                c.hX.mulVec z = 0 ∧\n                  c.hZ.mulVec x = 0 ∧\n                    (¬∃ φ,\n                          ∀ (v : ↥(Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssCodespace c)),\n                            (Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x *\n                                    Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z).mulVec\n                                ↑v =\n                              φ • ↑v) ∧\n                      ↑(Qatlib.Concepts.CodingDecoding.CssTesters.pauliWeight x z) = w}",
+    "statement_sha256": "078c03015cbae6c129a78304b048c98440dd13fe9b55753343795e9388de6764",
+    "note": "For labels satisfying the CSS commutation equations, failure of joint row-space membership\nis equivalent to nonscalar action on the codespace. The CSS distance is the infimum of\nweights of such commuting Pauli products with nonscalar action, as in the stabilizer\nframework of [Gottesman1997].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliXZ_comm": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssPauli",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssPauli.lean",
+    "statement": "theorem cssPauliXZ_comm : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (x z : ι → ZMod 2),\n  Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x * Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z =\n    Qatlib.Concepts.CodingDecoding.CssTesters.phaseOfBit (Qatlib.Concepts.CodingDecoding.CssTesters.bitDot z x) •\n      (Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z * Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x)",
+    "statement_sha256": "64d65591c0676483d8a5bd62b0404e1229702305a106122731550faa5d677218",
+    "note": "Interchanging the X and Z factors introduces the sign determined by their binary dot\nproduct, as in the Pauli commutation rules of [Gottesman1997].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliXZ_mul": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssPauli",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssPauli.lean",
+    "statement": "theorem cssPauliXZ_mul : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (x x' z z' : ι → ZMod 2),\n  Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x * Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z *\n      (Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x' *\n        Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z') =\n    Qatlib.Concepts.CodingDecoding.CssTesters.phaseOfBit (Qatlib.Concepts.CodingDecoding.CssTesters.bitDot z x') •\n      (Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX (x + x') *\n        Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ (z + z'))",
+    "statement_sha256": "fe3259d663a3493c77d0ea49fe5ba504a8122983d8bf7301637580debe2e9f4f",
+    "note": "Multiplication of two binary Pauli products adds their labels and contributes the phase from\nthe first Z label paired with the second X label. This is the Pauli multiplication rule used\nin [Gottesman1997].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliXZ_trace": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssPauli",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssPauli.lean",
+    "statement": "theorem cssPauliXZ_trace : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (x z : ι → ZMod 2),\n  (Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x *\n        Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z).trace =\n    if x = 0 ∧ z = 0 then ↑(Fintype.card (ι → ZMod 2)) else 0",
+    "statement_sha256": "12b78ecc0f99fce0e61a2c8c36bbbd8f1ae5eaa43cf0cf2390132af06270f740",
+    "note": "A binary Pauli product has trace equal to the ambient dimension when both labels vanish and\nzero otherwise. This trace identity underlies stabilizer dimension counts in\n[Gottesman1997].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX_mul": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssPauli",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssPauli.lean",
+    "statement": "theorem cssPauliX_mul : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (x x' : ι → ZMod 2),\n  Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x * Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x' =\n    Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX (x + x')",
+    "statement_sha256": "172f9de7591bc8c51efdef831d81ee2e5b74d696227a93ccb58f20a2a32d25a9",
+    "note": "Multiplying two binary X operators adds their labels, as in the Pauli multiplication rules\nof [Gottesman1997].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ_mul": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssPauli",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/CssPauli.lean",
+    "statement": "theorem cssPauliZ_mul : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (z z' : ι → ZMod 2),\n  Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z * Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z' =\n    Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ (z + z')",
+    "statement_sha256": "4190211d54648c8f9c27fd949dc68ec26666c9bdbe9dc31bd8bc770011845c4a",
+    "note": "Multiplying two binary Z operators adds their labels, as in the Pauli multiplication rules\nof [Gottesman1997].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.dimension_formula_integral": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.QuantumLTCSourceConstruction",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/QuantumLTCSourceConstruction.lean",
+    "statement": "theorem dimension_formula_integral : ∀ (t j : ℕ) (n : Fin t → ℕ) (m : Fin t → Fin 2 → ℕ),\n  j ≤ t →\n    (∀ (i : Fin t), 0 < n i) →\n      (∏ i, ↑(n i)) *\n          Qatlib.Concepts.CodingDecoding.CssTesters.elementarySymR t (Qatlib.Concepts.CodingDecoding.CssTesters.sIB n m)\n            j =\n        ↑(Qatlib.Concepts.CodingDecoding.CssTesters.cubicalCellCount t j n m)",
+    "statement_sha256": "c634ba3fcb6746ff53069fb1a941fb7dbab95ae5f1e838cb90a5d20953870c62",
+    "note": "Multiplying the elementary symmetric dimension expression by the product of the side sizes\ngives the cubical cell count.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.fixed_exponent_budgets": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.QuantumLTCSourceConstruction",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/QuantumLTCSourceConstruction.lean",
+    "statement": "theorem fixed_exponent_budgets : 2 ^ 14 + 12 + 68 + 6 * (Qatlib.Concepts.CodingDecoding.CssTesters.fixedStartingExponent + 4) < 2 ^ 18 ∧\n  2 ^ 14 + 54 + 68 + 24 * (Qatlib.Concepts.CodingDecoding.CssTesters.fixedStartingExponent + 4) < 2 ^ 20 ∧\n    4 + 68 + 3 * (Qatlib.Concepts.CodingDecoding.CssTesters.fixedStartingExponent + 4) < 2 ^ 17",
+    "statement_sha256": "1fae9ac49d8f20b22c8df2f8f2eb217eb73b07a7b6dd311fbbfcbbe0de79c7ed",
+    "note": "The fixed starting exponent satisfies all three stated exponent budgets.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.fixed_rate_ratio": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.QuantumLTCSourceConstruction",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/QuantumLTCSourceConstruction.lean",
+    "statement": "theorem fixed_rate_ratio : 1 / 32 ≤\n  Qatlib.Concepts.CodingDecoding.CssTesters.fixedGammaLower (1 / 8) /\n    Qatlib.Concepts.CodingDecoding.CssTesters.fixedMiddleUpper (1 / 8)",
+    "statement_sha256": "b3366774a51af9bad7b8434c27248ac6e375af072d18e96a9a08d0b29bca83f5",
+    "note": "The fixed rate ratio is at least one thirty-second.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.CssTesters.fixed_soundness_dimension_ratio": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.QuantumLTCSourceConstruction",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/CssTesters/QuantumLTCSourceConstruction.lean",
+    "statement": "theorem fixed_soundness_dimension_ratio : 1 / 4 ≤ (2 * (1 - 1 / 8)) ^ 2 / Qatlib.Concepts.CodingDecoding.CssTesters.fixedAdjacentUpper (1 / 8)",
+    "statement_sha256": "6e32b7cdf68e63d084fb55b8d13c46255cd0d6d439a9117bd8c05d21ba1e551c",
+    "note": "The fixed soundness dimension ratio is at least one quarter.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.FamilyAssembly.abstractParameterGuarantee": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.FamilyAssembly.AbstractParameterGuarantee",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/FamilyAssembly/AbstractParameterGuarantee.lean",
+    "statement": "theorem abstractParameterGuarantee : ∀ (t k s : ℕ) (n : Fin t → ℕ) (m : Fin t → Fin 2 → ℕ) (K ρ lam ℒ 𝒬 : ℝ) (F : Type) [inst : Field F]\n  [inst_1 : Algebra (ZMod 2) F] [Module.Free (ZMod 2) F] [Fintype F] [Module.Finite (ZMod 2) F],\n  4 ≤ t →\n    2 ≤ k →\n      k + 2 ≤ t →\n        0 < s →\n          (∀ (i : Fin t), 2 ≤ n i) →\n            (∀ (i : Fin t) (b : Fin 2), 0 < m i b ∧ m i b < n i) →\n              1 ≤ K →\n                0 < ρ ∧ ρ ≤ 1 →\n                  0 ≤ lam ∧ lam < 1 →\n                    0 < ℒ →\n                      0 < 𝒬 →\n                        0 < Qatlib.Concepts.CodingDecoding.CssTesters.gammaK t k n m →\n                          lam * ℒ < 1 →\n                            0 < (1 - lam * ℒ) / 𝒬 →\n                              ∀ (V : ℕ) (κPrev κ κNext α : Type) [inst_5 : Fintype κPrev] [inst_6 : Fintype κ]\n                                [inst_7 : Fintype κNext] [inst_8 : Fintype α] [inst_9 : DecidableEq κPrev]\n                                [inst_10 : DecidableEq κ] [inst_11 : DecidableEq κNext] [inst_12 : DecidableEq α]\n                                (δPrev : Matrix κ κPrev F) (δ : Matrix κNext κ F) (part : κ → α) (partNext : κNext → α)\n                                (partPrev : κPrev → α) (μc μh εc εh : ℝ) (wF : ℕ),\n                                0 < V →\n                                  δ * δPrev = 0 →\n                                    ↑(Fintype.card κ) =\n                                        (↑V * ∏ i, ↑(n i)) *\n                                          Qatlib.Concepts.CodingDecoding.CssTesters.elementarySymR t\n                                            (fun i => Qatlib.Concepts.CodingDecoding.CssTesters.sIB n m i) (t - k) →\n                                      (↑V * ∏ i, ↑(n i)) * Qatlib.Concepts.CodingDecoding.CssTesters.gammaK t k n m ≤\n                                          ↑(Fintype.card κ) - ↑δ.rank - ↑δPrev.rank →\n                                        0 < Fintype.card κ →\n                                          0 < Fintype.card κPrev + Fintype.card κNext →\n                                            (∀ (a : α),\n                                                {i | part i = a}.card ≤ (Finset.univ.sup fun i => n i) ^ (t - k)) →\n                                              wF =\n                                                  max (2 * (k + 1)) (t - k + 1) *\n                                                    (Finset.univ.sup fun i => n i) ^ (t - k + 1) →\n                                                (∀ (i : κ), ⋯) → ⋯ → ⋯",
+    "statement_sha256": "c55006fa113bacf0df07e0946d3c1bdeff8b17851f822fff55e0b13e188971c4",
+    "note": "Under the stated chain-complex, dimension, distance, soundness, and sparsity assumptions,\nbinary conversion yields a CSS code satisfying the explicit parameter bounds.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.FamilyAssembly.asymptoticallyGoodQLTCFamily": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.FamilyAssembly.AsymptoticallyGoodQLTCFamily",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/FamilyAssembly/AsymptoticallyGoodQLTCFamily.lean",
+    "statement": "theorem asymptoticallyGoodQLTCFamily : ∀ (t k : ℕ),\n  4 ≤ t →\n    2 ≤ k →\n      k + 2 ≤ t →\n        ∀ (s : ℕ) (n : Fin t → ℕ) (m : Fin t → Fin 2 → ℕ) (K ρ lam ℒ 𝒬 : ℝ) (F : Type) [inst : Field F]\n          [inst_1 : Algebra (ZMod 2) F] [Module.Free (ZMod 2) F] [Fintype F] [Module.Finite (ZMod 2) F],\n          0 < s →\n            (∀ (i : Fin t), 2 ≤ n i) →\n              (∀ (i : Fin t) (b : Fin 2), 0 < m i b ∧ m i b < n i) →\n                1 ≤ K →\n                  0 < ρ ∧ ρ ≤ 1 →\n                    0 ≤ lam ∧ lam < 1 →\n                      0 < ℒ →\n                        0 < 𝒬 →\n                          0 < Qatlib.Concepts.CodingDecoding.CssTesters.gammaK t k n m →\n                            lam * ℒ < 1 →\n                              0 < (1 - lam * ℒ) / 𝒬 →\n                                ∀ (_e : F ≃ₗ[ZMod 2] Fin s → ZMod 2) (V : ℕ → ℕ),\n                                  StrictMono V →\n                                    Filter.Tendsto V Filter.atTop Filter.atTop →\n                                      ∀ (A : ℕ),\n                                        0 < A →\n                                          ↑A =\n                                              (∏ i, ↑(n i)) *\n                                                Qatlib.Concepts.CodingDecoding.CssTesters.elementarySymR t\n                                                  (fun i => Qatlib.Concepts.CodingDecoding.CssTesters.sIB n m i)\n                                                  (t - k) →\n                                            ∀ (Δ₀ σ₀ : ℝ),\n                                              0 < Δ₀ →\n                                                0 < σ₀ →\n                                                  (∀ (ν : ℕ),\n                                                      ∃ κPrev κ κNext α Fprev Fmid Fnext Fα Dprev Dmid Dnext Dα δPrev δ,\n                                                        ⋯) →\n                                                    ∃ R Δ σ w, 0 < R ∧ 0 < Δ ∧ 0 < σ ∧ ∃ N ι κX κZ Fι FκX FκZ Dι, ⋯",
+    "statement_sha256": "7661f8cce1233cea7a5180e6268e17955d45deb43286fb896ea3d173dcbf5683",
+    "note": "A growing family of chain complexes satisfying the stated uniform parameter bounds yields\nCSS codes with positive rate, relative distance, and soundness and uniformly bounded\nlocality.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CodingDecoding.FamilyAssembly.hypothesisFamiliesExist": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CodingDecoding.FamilyAssembly.HypothesisFamiliesExist",
+    "file": "Qatlib/Concepts/Coding/Decoding/CodingDecoding/FamilyAssembly/HypothesisFamiliesExist.lean",
+    "statement": "theorem hypothesisFamiliesExist : ∀ (t k : ℕ),\n  4 ≤ t →\n    2 ≤ k →\n      k + 2 ≤ t →\n        ∃ s n m K ρ lam ℒ 𝒬 F _hf _ha,\n          ∃ (_ : Module.Free (ZMod 2) F),\n            ∃ _hfi,\n              ∃ (_ : Module.Finite (ZMod 2) F),\n                ∃ V,\n                  0 < s ∧\n                    (∀ (i : Fin t), 2 ≤ n i) ∧\n                      (∀ (i : Fin t) (b : Fin 2), 0 < m i b ∧ m i b < n i) ∧\n                        1 ≤ K ∧\n                          0 < ρ ∧\n                            ρ ≤ 1 ∧\n                              0 ≤ lam ∧\n                                lam < 1 ∧\n                                  0 < ℒ ∧\n                                    0 < 𝒬 ∧\n                                      0 < Qatlib.Concepts.CodingDecoding.CssTesters.gammaK t k n m ∧\n                                        lam * ℒ < 1 ∧\n                                          0 < (1 - lam * ℒ) / 𝒬 ∧\n                                            Filter.Tendsto V Filter.atTop Filter.atTop ∧\n                                              ∀ (ν : ℕ),\n                                                ∃ κPrev κ κNext α Fprev Fmid Fnext Fα Dprev Dmid Dnext Dα δPrev δ,\n                                                  ∃ (_ : δ * δPrev = 0), ∃ _part μc, ⋯",
+    "statement_sha256": "3137f21db359ceb895f1e6772e44941a4ffbdb832d63b82e347562a0a28fed84",
+    "note": "For admissible `t` and `k`, there exist parameters, a finite field of characteristic two,\nand an unbounded size family of chain complexes satisfying the displayed positivity and\ndimension conditions.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode_checks": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CssGreedyDecode.SyndromeGreedy.QuantumLDPCDecoding",
+    "file": "Qatlib/Concepts/Coding/Decoding/CssGreedyDecode/SyndromeGreedy/QuantumLDPCDecoding.lean",
+    "statement": "theorem greedyDecode_checks : ∀ {ι : Type u_1} {κ : Type u_2} [inst : Fintype ι] [inst_1 : Fintype κ] (H : Matrix κ ι (ZMod 2))\n  (moves : List (ι → ZMod 2)) (fuel : ℕ) (s : κ → ZMod 2),\n  (Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode H moves fuel s).candidateChecks ≤ fuel * moves.length",
+    "statement_sha256": "20c118b0cb597f19c0040c7ec64b65c52221f6f4955d47952871790bdc419ef6",
+    "note": "Greedy decoding performs at most `fuel * moves.length` candidate tests.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode_css_correct": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CssGreedyDecode.SyndromeGreedy.SyndromeCompleteGreedy",
+    "file": "Qatlib/Concepts/Coding/Decoding/CssGreedyDecode/SyndromeGreedy/SyndromeCompleteGreedy.lean",
+    "statement": "theorem greedyDecode_css_correct : ∀ {ι κX κZ : Type} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ] [DecidableEq ι]\n  [inst_4 : DecidableEq κX] (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ)\n  (moves : List (ι → ZMod 2)),\n  (∀ (j : κX), ∃ f ∈ moves, c.hX.mulVec f = Pi.single j 1) →\n    ∀ (e : ι → ZMod 2),\n      have s := c.hX.mulVec e;\n      have r :=\n        Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode c.hX moves\n          (Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight s) s;\n      Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight r.correction ≤\n          Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight e →\n        ↑(2 * Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight e) <\n            Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssDistance c →\n          e + r.correction ∈ c.hZ.transpose.mulVecLin.range ∧\n            r.syndrome = 0 ∧ r.candidateChecks ≤ Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight s * moves.length",
+    "statement_sha256": "8ab25a47c5ce5ca37d3847a2d7421e8d895bdd1338e767303ef932a8bc84c123",
+    "note": "Under unit syndrome coverage, a returned correction no heavier than the error leaves a Z\nstabilizer residual below half the CSS distance, with zero syndrome and the stated candidate\ntest bound.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode_flip_budget": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CssGreedyDecode.SyndromeGreedy.SyndromeCompleteGreedy",
+    "file": "Qatlib/Concepts/Coding/Decoding/CssGreedyDecode/SyndromeGreedy/SyndromeCompleteGreedy.lean",
+    "statement": "theorem greedyDecode_flip_budget : ∀ {ι κ : Type} [inst : Fintype ι] [inst_1 : Fintype κ] (H : Matrix κ ι (ZMod 2)) (moves : List (ι → ZMod 2)) (fuel : ℕ)\n  (s : κ → ZMod 2),\n  have r := Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode H moves fuel s;\n  Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight r.syndrome + r.flips ≤\n      Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight s ∧\n    r.flips ≤ fuel",
+    "statement_sha256": "fffac7da3830d0c6e42a92556a0002a3153f6964562db0116e2b6edbebbd02a8",
+    "note": "The residual syndrome weight plus the number of successful flips is at most the initial\nsyndrome weight, and the flip count is at most the fuel.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode_syndrome": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CssGreedyDecode.SyndromeGreedy.QuantumLDPCDecoding",
+    "file": "Qatlib/Concepts/Coding/Decoding/CssGreedyDecode/SyndromeGreedy/QuantumLDPCDecoding.lean",
+    "statement": "theorem greedyDecode_syndrome : ∀ {ι : Type u_1} {κ : Type u_2} [inst : Fintype ι] [inst_1 : Fintype κ] (H : Matrix κ ι (ZMod 2))\n  (moves : List (ι → ZMod 2)) (fuel : ℕ) (s : κ → ZMod 2),\n  (Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode H moves fuel s).syndrome =\n    s + H.mulVec (Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode H moves fuel s).correction",
+    "statement_sha256": "1922e54e19e56754c128c96f0ca0acabb2c680dc45db7efdc8def5e63fc410c0",
+    "note": "The final syndrome equals the initial syndrome plus the syndrome of the accumulated\ncorrection.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode_terminal": {
+    "module": "Qatlib.Concepts.Coding.Decoding.CssGreedyDecode.SyndromeGreedy.QuantumLDPCDecoding",
+    "file": "Qatlib/Concepts/Coding/Decoding/CssGreedyDecode/SyndromeGreedy/QuantumLDPCDecoding.lean",
+    "statement": "theorem greedyDecode_terminal : ∀ {ι : Type u_1} {κ : Type u_2} [inst : Fintype ι] [inst_1 : Fintype κ] (H : Matrix κ ι (ZMod 2))\n  (moves : List (ι → ZMod 2)) (fuel : ℕ) (s : κ → ZMod 2),\n  Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight s ≤ fuel →\n    (Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.chooseReducingFlip H\n          (Qatlib.Concepts.CssGreedyDecode.SyndromeGreedy.greedyDecode H moves fuel s).syndrome moves).1 =\n      none",
+    "statement_sha256": "af3e4e3136ffdd6f65917b0bd172d1908fb1c78c7dff89b51e7d684e5c411737",
+    "note": "With fuel at least the initial syndrome weight, no candidate strictly reduces the final\nsyndrome weight.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ErrorCorrection.CssBuild.dim_add_rank": {
+    "module": "Qatlib.Concepts.Coding.Codes.ErrorCorrection.CssBuild.Classical",
+    "file": "Qatlib/Concepts/Coding/Codes/ErrorCorrection/CssBuild/Classical.lean",
+    "statement": "theorem dim_add_rank : ∀ {ι : Type u_1} {κ : Type u_2} [inst : Fintype ι] (c : Qatlib.Concepts.ErrorCorrection.CssBuild.ClCode ι κ),\n  Qatlib.Concepts.ErrorCorrection.CssBuild.codeDim c + c.h.rank = Fintype.card ι",
+    "statement_sha256": "da1a79857fdddcbc479caabc50f51324f380f59d1353cf15c2f42b7c945d812c",
+    "note": "Rank-nullity: kernel dimension plus check rank is the coordinate count.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ErrorCorrection.Recovery.cert_density": {
+    "module": "Qatlib.Concepts.Coding.Codes.ErrorCorrection.Recovery.Certified",
+    "file": "Qatlib/Concepts/Coding/Codes/ErrorCorrection/Recovery/Certified.lean",
+    "statement": "theorem cert_density : ∀ {ι κX κZ : Type} [inst : Fintype ι] [inst_1 : Fintype κX] [inst_2 : Fintype κZ] [inst_3 : DecidableEq ι]\n  [inst_4 : DecidableEq κX] [inst_5 : DecidableEq κZ]\n  (c : Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.CssData ι κX κZ)\n  (prog : Qatlib.Concepts.CodingDecoding.CssTesters.RecoveryProgram c) (t : ℕ),\n  Qatlib.Concepts.ErrorCorrection.Recovery.DecoderCert prog t →\n    ↑(2 * t + 1) ≤ Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssDistance c →\n      ∀ (e : Qatlib.Concepts.CodingDecoding.CssTesters.PauliLabel ι),\n        Qatlib.Concepts.CodingDecoding.CssTesters.pauliWeight e.1 e.2 ≤ t →\n          ∀ ψ ∈ Qatlib.Concepts.CodingDecoding.CssTesters.CssCode.cssCodespace c,\n            Qatlib.Concepts.CodingDecoding.CssTesters.recoveryChannel c prog\n                (Qatlib.Concepts.CodingDecoding.CssTesters.densityOf\n                  ((Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX e.1 *\n                        Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ e.2).mulVec\n                    ψ)) =\n              Qatlib.Concepts.CodingDecoding.CssTesters.densityOf ψ",
+    "statement_sha256": "7cdfaad32ffd403b4c71bbe03208e294888a621a7d60842c0b31d1420bf9545e",
+    "note": "A certified bounded correction restores every code-state density after a bounded Pauli error.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ErrorCorrection.Recovery.css_signed_operator": {
+    "module": "Qatlib.Concepts.Coding.Codes.ErrorCorrection.Recovery.CssBridge",
+    "file": "Qatlib/Concepts/Coding/Codes/ErrorCorrection/Recovery/CssBridge.lean",
+    "statement": "theorem css_signed_operator : ∀ {n : ℕ} (x z : Qatlib.Concepts.PauliClifford.ExactRank.BooleanVec n),\n  (Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliX x *\n          Qatlib.Concepts.CodingDecoding.CssTesters.cssPauliZ z).submatrix\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.regToVec Qatlib.Concepts.PauliClifford.PauliAlgebra.regToVec =\n    Qatlib.Concepts.PauliClifford.PauliAlgebra.op (Qatlib.Concepts.ErrorCorrection.Recovery.cssSigned x z)",
+    "statement_sha256": "e7d0b79dcef3971339daf00894306c465129a5fa3f0fa1925feea118498b2749",
+    "note": "The transported CSS operator equals the actual signed Pauli operator,\nwithout discarding a phase for overlapping X and Z supports.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ErrorCorrection.Recovery.mem_correctable": {
+    "module": "Qatlib.Concepts.Coding.Codes.ErrorCorrection.Recovery.Kraus",
+    "file": "Qatlib/Concepts/Coding/Codes/ErrorCorrection/Recovery/Kraus.lean",
+    "statement": "theorem mem_correctable : ∀ {d l : ℕ} {α : Type u_1} (V : Matrix (Fin d) (Fin l) ℂ) (R : α → Qatlib.Foundations.PureStateMath.Operator d)\n  (E : Qatlib.Foundations.PureStateMath.Operator d),\n  E ∈ Qatlib.Concepts.ErrorCorrection.Recovery.correctable V R ↔ ∀ (i : α), ∃ z, R i * E * V = z • V",
+    "statement_sha256": "5b49e0af0f73b8ac00359fc5c5924e7bc8a668c82f9b29f20a542df23537fad1",
+    "note": "Membership in the correctable space is the scalar condition on every recovered branch.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ErrorCorrection.Recovery.recovers": {
+    "module": "Qatlib.Concepts.Coding.Codes.ErrorCorrection.Recovery.Kraus",
+    "file": "Qatlib/Concepts/Coding/Codes/ErrorCorrection/Recovery/Kraus.lean",
+    "statement": "theorem recovers : ∀ {d l r k : ℕ} (V : Matrix (Fin d) (Fin l) ℂ),\n  V.conjTranspose * V = 1 →\n    ∀ (R : Fin r → Qatlib.Foundations.PureStateMath.Operator d),\n      Qatlib.Concepts.ChannelTheory.Stinespring.KrausComplete R →\n        ∀ (K : Fin k → Qatlib.Foundations.PureStateMath.Operator d),\n          Qatlib.Concepts.ChannelTheory.Stinespring.KrausComplete K →\n            (∀ (j : Fin k), K j ∈ Qatlib.Concepts.ErrorCorrection.Recovery.correctable V R) →\n              ∀ (A : Qatlib.Foundations.PureStateMath.Operator l),\n                (Qatlib.Concepts.ChannelTheory.Stinespring.krausMap R)\n                    ((Qatlib.Concepts.ChannelTheory.Stinespring.krausMap K)\n                      ((Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch V) A)) =\n                  (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch V) A",
+    "statement_sha256": "45c543fe97575984cdc296941a3c1ef8f71154d923b5c9536955f3cef0395158",
+    "note": "Complete noise and recovery Kraus families recover every encoded operator when each noise\nKraus operator belongs to the correctable space.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ErrorCorrection.Recovery.recovers_ref": {
+    "module": "Qatlib.Concepts.Coding.Codes.ErrorCorrection.Recovery.Kraus",
+    "file": "Qatlib/Concepts/Coding/Codes/ErrorCorrection/Recovery/Kraus.lean",
+    "statement": "theorem recovers_ref : ∀ {d l r k ref : ℕ} (V : Matrix (Fin d) (Fin l) ℂ),\n  V.conjTranspose * V = 1 →\n    ∀ (R : Fin r → Qatlib.Foundations.PureStateMath.Operator d),\n      Qatlib.Concepts.ChannelTheory.Stinespring.KrausComplete R →\n        ∀ (K : Fin k → Qatlib.Foundations.PureStateMath.Operator d),\n          Qatlib.Concepts.ChannelTheory.Stinespring.KrausComplete K →\n            (∀ (j : Fin k), K j ∈ Qatlib.Concepts.ErrorCorrection.Recovery.correctable V R) →\n              ∀ (A : Matrix (Fin l × Fin ref) (Fin l × Fin ref) ℂ),\n                Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft (Qatlib.Concepts.ChannelTheory.Stinespring.krausMap R)\n                    (Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n                      (Qatlib.Concepts.ChannelTheory.Stinespring.krausMap K)\n                      (Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n                        (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch V) A)) =\n                  Qatlib.Concepts.AdaptiveCP.BranchTrace.tensorLeft\n                    (Qatlib.Concepts.AdaptiveCP.BranchTrace.conjBranch V) A",
+    "statement_sha256": "213315ae8071e7a1f26c80d11990fc1302e90b52fe9ee230531e9cde3a572c37",
+    "note": "Recovery acts as the identity on every operator encoded jointly with a finite reference.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ParityTester.SampledParity.amplified_test_accuracy_and_reads": {
+    "module": "Qatlib.Concepts.Query.Testing.ParityTester.SampledParity.SampledParityTester",
+    "file": "Qatlib/Concepts/Query/Testing/ParityTester/SampledParity/SampledParityTester.lean",
+    "statement": "theorem amplified_test_accuracy_and_reads : ∀ (n t w : ℕ) (rows : List (List (Fin n))) (x : Fin n → ZMod 2) (δ ε : ℚ),\n  rows ≠ [] →\n    (∀ row ∈ rows, row.length ≤ w) →\n      0 ≤ δ →\n        δ ≤ 1 →\n          δ ≤\n              ↑(Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight\n                    ((Qatlib.Concepts.ParityTester.SampledParity.parityMatrix rows).mulVec x)) /\n                ↑rows.length →\n            (1 - δ) ^ t ≤ ε →\n              Qatlib.Concepts.ParityTester.SampledParity.missMass rows x t ≤ ε ∧\n                ∀ (samples : Fin t → Fin rows.length),\n                  (Qatlib.Concepts.ParityTester.SampledParity.runSchedule rows x (List.ofFn samples)).2.length ≤ t * w",
+    "statement_sha256": "d7f065824fecdb819c99171b68c99a2ce4137b2ac62d0d0cbdc4be9e4630443d",
+    "note": "For nonempty rows of width at most `w`, a violated-row fraction at least `δ` in `[0, 1]`\ngives acceptance mass at most `ε` whenever `(1 - δ) ^ t ≤ ε`. Every schedule specified by\n`t` samples uses at most `t * w` coordinate reads.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ParityTester.SampledParity.runSchedule_values_and_reads": {
+    "module": "Qatlib.Concepts.Query.Testing.ParityTester.SampledParity.SampledParityTester",
+    "file": "Qatlib/Concepts/Query/Testing/ParityTester/SampledParity/SampledParityTester.lean",
+    "statement": "theorem runSchedule_values_and_reads : ∀ (n : ℕ) (rows : List (List (Fin n))) (x : Fin n → ZMod 2) (schedule : List (Fin rows.length)),\n  (Qatlib.Concepts.ParityTester.SampledParity.runSchedule rows x schedule).1 =\n      List.map (fun i => (Qatlib.Concepts.ParityTester.SampledParity.parityMatrix rows).mulVec x i) schedule ∧\n    (Qatlib.Concepts.ParityTester.SampledParity.runSchedule rows x schedule).2 =\n      List.flatMap (fun i => rows.get i) schedule",
+    "statement_sha256": "e7582a9c585b8d9062aa487c7e3c8e911f31f16232cb20168c52d9462d566fe9",
+    "note": "The values returned by a schedule are the selected entries of `parityMatrix rows *ᵥ x`, in\nschedule order. Its read log is the concatenation of the selected row lists, including\nrepetitions.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ParityTester.SampledParity.uniform_schedule_missMass": {
+    "module": "Qatlib.Concepts.Query.Testing.ParityTester.SampledParity.SampledParityTester",
+    "file": "Qatlib/Concepts/Query/Testing/ParityTester/SampledParity/SampledParityTester.lean",
+    "statement": "theorem uniform_schedule_missMass : ∀ (n : ℕ) (rows : List (List (Fin n))) (x : Fin n → ZMod 2) (t : ℕ),\n  rows ≠ [] →\n    Qatlib.Concepts.ParityTester.SampledParity.missMass rows x t =\n      (↑(rows.length -\n              Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight\n                ((Qatlib.Concepts.ParityTester.SampledParity.parityMatrix rows).mulVec x)) /\n          ↑rows.length) ^\n        t",
+    "statement_sha256": "8d8555ba1f3f539ad6e18319957e719c6b6dca1f219cfb3032ba1a5fbe572792",
+    "note": "For a nonempty row list, the acceptance mass of `t` independent uniform row choices is the\nfraction of zero-syndrome rows raised to the power `t`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliCliffordLawsProofs.cliffordGateOp_CNOT_conj": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.PauliCliffordLawsProofs",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/PauliCliffordLawsProofs.lean",
+    "statement": "theorem cliffordGateOp_CNOT_conj : ∀ {n : ℕ} (i j : Fin n),\n  i ≠ j →\n    ∀ (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordGateOp n\n              (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.CNOT i j) *\n            Qatlib.Concepts.PauliClifford.PauliAlgebra.op p *\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordGateOp n\n              (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.CNOT i j)).conjTranspose =\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.op\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.verifiedCliffordAction\n            (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.CNOT i j) p)",
+    "statement_sha256": "9403c8052001c738db6cd858a5d56c4428107c5dd891826bd61557b39b578b09",
+    "note": "For distinct control and target sites, conjugation of a Pauli matrix by CNOT agrees with\n`verifiedCliffordAction`, including its phase correction [DehaeneDeMoor2003].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliCliffordLawsProofs.cliffordGateOp_H_conj": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.PauliCliffordLawsProofs",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/PauliCliffordLawsProofs.lean",
+    "statement": "theorem cliffordGateOp_H_conj : ∀ {n : ℕ} (i : Fin n) (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n  Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordGateOp n\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.H i) *\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.op p *\n      (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordGateOp n\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.H i)).conjTranspose =\n    Qatlib.Concepts.PauliClifford.PauliAlgebra.op\n      (Qatlib.Concepts.PauliClifford.PauliAlgebra.verifiedCliffordAction\n        (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.H i) p)",
+    "statement_sha256": "81428928e8e38b372f9c3716dcbc604c0280a1ce646e15c978262d4ed14064da",
+    "note": "Conjugation of a Pauli matrix by the H gate on site `i` agrees with\n`verifiedCliffordAction`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliCliffordLawsProofs.cliffordGateOp_S_conj": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.PauliCliffordLawsProofs",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/PauliCliffordLawsProofs.lean",
+    "statement": "theorem cliffordGateOp_S_conj : ∀ {n : ℕ} (i : Fin n) (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n  Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordGateOp n\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.S i) *\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.op p *\n      (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordGateOp n\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.S i)).conjTranspose =\n    Qatlib.Concepts.PauliClifford.PauliAlgebra.op\n      (Qatlib.Concepts.PauliClifford.PauliAlgebra.verifiedCliffordAction\n        (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.S i) p)",
+    "statement_sha256": "2c4435517bef9a1d81099a264b15dcb3aa9ac834962a88d1fa8725284f521ae1",
+    "note": "Conjugation of a Pauli matrix by the S gate on site `i` agrees with\n`verifiedCliffordAction`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.cliffordSymplecticMap_CNOT_x": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.StabilizerDesign",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/StabilizerDesign.lean",
+    "statement": "theorem cliffordSymplecticMap_CNOT_x : ∀ {n : ℕ} (c t : Fin n) (x z : Qatlib.Concepts.PauliClifford.ExactRank.BooleanVec n) (j : Fin n),\n  (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordSymplecticMap\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.CNOT c t) (x, z)).1\n      j =\n    if j = c then x j else if j = t then x j + x c else x j",
+    "statement_sha256": "a974c936eac8020b7f1f118ed44ec803175dfa0da61383a4060107f10cfb279a",
+    "note": "The X-coordinate update for CNOT preserves the control coordinate and adds it to the target\ncoordinate.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.cliffordSymplecticMap_CNOT_z": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.StabilizerDesign",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/StabilizerDesign.lean",
+    "statement": "theorem cliffordSymplecticMap_CNOT_z : ∀ {n : ℕ} (c t : Fin n) (x z : Qatlib.Concepts.PauliClifford.ExactRank.BooleanVec n) (j : Fin n),\n  (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordSymplecticMap\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate.CNOT c t) (x, z)).2\n      j =\n    if j = c then z j + z t else if j = t then z j else z j",
+    "statement_sha256": "9a341dc6767895582353698449e1ca990c3b2015223626473cad85ec508dde12",
+    "note": "The Z-coordinate update for CNOT adds the target coordinate to the control coordinate and\npreserves the target coordinate.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.siteZ_cnotControl": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.StabilizerDesign",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/StabilizerDesign.lean",
+    "statement": "theorem siteZ_cnotControl : ∀ (a b : Qatlib.Concepts.PauliClifford.PauliAlgebra.Pauli1),\n  Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliCliffordLawsProofs.siteZ\n      (Qatlib.Concepts.PauliClifford.PauliAlgebra.pauliMul1\n        (Qatlib.Concepts.PauliClifford.PauliAlgebra.cnotControlCross a) b) =\n    Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliCliffordLawsProofs.siteZ b",
+    "statement_sha256": "9ba3e80f288d26506a875b63130400768669fe8294abed180504ea0cbaefccfc",
+    "note": "The displayed `cnotControlCross` word update preserves the Z coordinate of its second\nletter.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticForm_cliffordActionCircuit": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.StabilizerDesign",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/StabilizerDesign.lean",
+    "statement": "theorem symplecticForm_cliffordActionCircuit : ∀ {n : ℕ} (gs : Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordCircuit n),\n  (∀ g ∈ gs, Qatlib.Concepts.PauliClifford.PauliAlgebra.legalGate g) →\n    ∀ (p q : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.symplecticForm\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec\n            (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordActionCircuit gs p).word)\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec\n            (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordActionCircuit gs q).word) =\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.symplecticForm\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec p.word)\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec q.word)",
+    "statement_sha256": "578cb6b586d2e079b7cef03d1e168e3afae6ae129227baea13078c294cd817df",
+    "note": "A circuit of legal Clifford gates preserves the binary symplectic pairing of Pauli words.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec_cliffordAction": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.StabilizerDesign",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/StabilizerDesign.lean",
+    "statement": "theorem symplecticVec_cliffordAction : ∀ {n : ℕ} (g : Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate n),\n  Qatlib.Concepts.PauliClifford.PauliAlgebra.legalGate g →\n    ∀ (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordAction g p).word =\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordSymplecticMap g\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec p.word)",
+    "statement_sha256": "2d91c4992c93a7a8f5e9ae2fdaeed45429554aadab9eaf3c76d905f5e4fe84c6",
+    "note": "For a legal Clifford gate, the binary symplectic vector of its Pauli action is given by\n`cliffordSymplecticMap`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec_cliffordActionCircuit": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.StabilizerDesign",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/StabilizerDesign.lean",
+    "statement": "theorem symplecticVec_cliffordActionCircuit : ∀ {n : ℕ} (gs : Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordCircuit n),\n  (∀ g ∈ gs, Qatlib.Concepts.PauliClifford.PauliAlgebra.legalGate g) →\n    ∀ (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordActionCircuit gs p).word =\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.cliffordSymplecticCircuit gs\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.symplecticVec p.word)",
+    "statement_sha256": "4a7cd75bb88beaa75177e9bed768cee7b8bbf58d4ed273daf64e53bb517dca4b",
+    "note": "The binary symplectic vector of a legal Clifford circuit action is given by\n`cliffordSymplecticCircuit`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.Uword_conj": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.PauliCliffordLawsConsumers",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/PauliCliffordLawsConsumers.lean",
+    "statement": "theorem Uword_conj : ∀ {n : ℕ} (gs : List (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate n))\n  (p : Qatlib.Concepts.PauliClifford.PauliAlgebra.PauliElem n),\n  (∀ g ∈ gs, Qatlib.Concepts.PauliClifford.PauliAlgebra.legalGate g) →\n    Qatlib.Concepts.PauliClifford.PauliAlgebra.Uword gs * Qatlib.Concepts.PauliClifford.PauliAlgebra.op p *\n        (Qatlib.Concepts.PauliClifford.PauliAlgebra.Uword gs).conjTranspose =\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.op (Qatlib.Concepts.PauliClifford.PauliAlgebra.actionWord gs p)",
+    "statement_sha256": "09425af5f08c429c3ffdd1b1fcf91d956b561c434f0e1d8fd69779961103b70f",
+    "note": "Conjugation by the matrix of a legal Clifford gate list agrees with its accumulated Pauli\naction `actionWord` [DehaeneDeMoor2003].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.codeDensityMatrix_run_covariance": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.CliffordStabilizerRun",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/CliffordStabilizerRun.lean",
+    "statement": "theorem codeDensityMatrix_run_covariance : ∀ {n k : ℕ} (gates : List (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate n)),\n  (∀ g ∈ gates, Qatlib.Concepts.PauliClifford.PauliAlgebra.legalGate g) →\n    ∀ (t : Qatlib.Concepts.PauliClifford.PauliAlgebra.Tableau n k),\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.codeDensityMatrix\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.run gates t) =\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.conjugate (Qatlib.Concepts.PauliClifford.PauliAlgebra.Uword gates)\n          (Qatlib.Concepts.PauliClifford.PauliAlgebra.codeDensityMatrix t)",
+    "statement_sha256": "bdc093b2be37470c197a429b4c681216830f42d9b788ef764eba17e4f62b1ed7",
+    "note": "The scaled projector matrix of a tableau transforms by conjugation under a legal Clifford\nrun.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.PauliClifford.PauliAlgebra.finrank_codeSpace_run": {
+    "module": "Qatlib.Concepts.Coding.Stabilizers.PauliClifford.PauliAlgebra.CliffordStabilizerRun",
+    "file": "Qatlib/Concepts/Coding/Stabilizers/PauliClifford/PauliAlgebra/CliffordStabilizerRun.lean",
+    "statement": "theorem finrank_codeSpace_run : ∀ {n k : ℕ} (gates : List (Qatlib.Concepts.PauliClifford.PauliAlgebra.CliffordGate n)),\n  (∀ g ∈ gates, Qatlib.Concepts.PauliClifford.PauliAlgebra.legalGate g) →\n    ∀ (t : Qatlib.Concepts.PauliClifford.PauliAlgebra.Tableau n k),\n      Qatlib.Concepts.PauliClifford.PauliAlgebra.ConsistentTableau t →\n        Qatlib.Concepts.PauliClifford.PauliAlgebra.StabilizerDesign.IndependentGenerators\n            (Qatlib.Concepts.PauliClifford.PauliAlgebra.tableauGenerators t) →\n          Module.finrank ℂ\n              ↥(Qatlib.Concepts.PauliClifford.PauliAlgebra.codeSpace\n                  (Qatlib.Concepts.PauliClifford.PauliAlgebra.run gates t)) =\n            2 ^ (n - k)",
+    "statement_sha256": "9acfebf7d1a654dd3114c66079fc886858e4b4c0d6aaa898b62a7dda75d8fefd",
+    "note": "After a legal Clifford run, a consistent k-row tableau with independent generators on n\nqubits has code-space dimension 2^(n - k).",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ProdIncidence.ProductChain.product_boundary_squared_zero": {
+    "module": "Qatlib.Concepts.Coding.Codes.ProdIncidence.ProductChain.ProductIncidence",
+    "file": "Qatlib/Concepts/Coding/Codes/ProdIncidence/ProductChain/ProductIncidence.lean",
+    "statement": "theorem product_boundary_squared_zero : ∀ (v₁ e₁ v₂ e₂ : ℕ) (p : Qatlib.Concepts.ProdIncidence.ProductChain.Endpoints v₁ e₁)\n  (q : Qatlib.Concepts.ProdIncidence.ProductChain.Endpoints v₂ e₂),\n  Qatlib.Concepts.ProdIncidence.ProductChain.boundary₁ p q * Qatlib.Concepts.ProdIncidence.ProductChain.boundary₂ p q =\n    0",
+    "statement_sha256": "7313e50c9056489a89edff8edc80d287b8c494c2718cff0d7d3f632cb5844473",
+    "note": "The two explicit boundary matrices of a product of finite directed multigraphs compose to\nzero over `ZMod 2`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.ProdIncidence.ProductChain.product_css_locality": {
+    "module": "Qatlib.Concepts.Coding.Codes.ProdIncidence.ProductChain.ProductIncidence",
+    "file": "Qatlib/Concepts/Coding/Codes/ProdIncidence/ProductChain/ProductIncidence.lean",
+    "statement": "theorem product_css_locality : ∀ (v₁ e₁ v₂ e₂ d₁ d₂ : ℕ) (p : Qatlib.Concepts.ProdIncidence.ProductChain.Endpoints v₁ e₁)\n  (q : Qatlib.Concepts.ProdIncidence.ProductChain.Endpoints v₂ e₂)\n  (h :\n    Qatlib.Concepts.ProdIncidence.ProductChain.boundary₁ p q *\n        Qatlib.Concepts.ProdIncidence.ProductChain.boundary₂ p q =\n      0),\n  (∀ (a : Fin v₁), Qatlib.Concepts.ProdIncidence.ProductChain.endpointLoad p a ≤ d₁) →\n    (∀ (a : Fin v₂), Qatlib.Concepts.ProdIncidence.ProductChain.endpointLoad q a ≤ d₂) →\n      (Qatlib.Concepts.ProdIncidence.ProductChain.productCss p q h).numQubits = e₁ * v₂ + v₁ * e₂ ∧\n        (Qatlib.Concepts.ProdIncidence.ProductChain.productCss p q h).checkWeight ≤ max (d₁ + d₂) 4 ∧\n          (Qatlib.Concepts.ProdIncidence.ProductChain.productCss p q h).qubitIncidence ≤ 2 + max d₁ d₂",
+    "statement_sha256": "052ab59a5a90e51ea8d61566086802eb419372e1ca656f00958cc4839049744f",
+    "note": "For endpoint loads bounded by `d₁` and `d₂`, the product CSS data have `e₁ * v₂ + v₁ * e₂`\nqubits, check weight at most `max (d₁ + d₂) 4`, and qubit incidence at most `2 + max d₁ d₂`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.SparseSyndrome.RowScan.scanRows_matrix_and_reads": {
+    "module": "Qatlib.Concepts.Coding.Decoding.SparseSyndrome.RowScan",
+    "file": "Qatlib/Concepts/Coding/Decoding/SparseSyndrome/RowScan.lean",
+    "statement": "theorem scanRows_matrix_and_reads : ∀ (n : ℕ) (x : Fin n → ZMod 2) (rows : List (List (Fin n))),\n  (Qatlib.Concepts.ParityTester.SampledParity.scanRows x rows).1 =\n      List.ofFn ((Qatlib.Concepts.ParityTester.SampledParity.parityMatrix rows).mulVec x) ∧\n    (Qatlib.Concepts.ParityTester.SampledParity.scanRows x rows).2 = rows.flatten ∧\n      ∀ (w : ℕ),\n        (∀ row ∈ rows, row.length ≤ w) →\n          (Qatlib.Concepts.ParityTester.SampledParity.scanRows x rows).2.length ≤ rows.length * w",
+    "statement_sha256": "537e65e06dd28d28be0becaa83aa578774aa4b62056773e8c6480b4c2e74dc4f",
+    "note": "Scanning all rows computes the parity matrix-vector product and records the flattened index\nlist, with at most rows.length times `w` reads when every row has length at most `w`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.SparseSyndrome.RowScan.syndrome_change_le_column_reads": {
+    "module": "Qatlib.Concepts.Coding.Decoding.SparseSyndrome.RowScan",
+    "file": "Qatlib/Concepts/Coding/Decoding/SparseSyndrome/RowScan.lean",
+    "statement": "theorem syndrome_change_le_column_reads : ∀ (n : ℕ) (rows : List (List (Fin n))) (d : ℕ),\n  (∀ (i : Fin n), Qatlib.Concepts.ParityTester.SampledParity.columnReads rows i ≤ d) →\n    ∀ (x e : Fin n → ZMod 2),\n      Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight\n          ((Qatlib.Concepts.ParityTester.SampledParity.parityMatrix rows).mulVec (x + e) -\n            (Qatlib.Concepts.ParityTester.SampledParity.parityMatrix rows).mulVec x) ≤\n        d * Qatlib.Concepts.CodingDecoding.CssTesters.bitWeight e",
+    "statement_sha256": "f35da2763aa4691d7c03264966a1bd12d191d749af8681985776990e680f7c82",
+    "note": "If each column is read at most `d` times, adding an error vector changes at most `d` times\nits Hamming weight many syndrome bits.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.ChannelTheory.PureOutput.mem_span_of_sum_rankOne_eq_smul_rankOne": {
+    "module": "Qatlib.Foundations.Information.Channels.ChannelTheory.PureOutput",
+    "file": "Qatlib/Foundations/Information/Channels/ChannelTheory/PureOutput.lean",
+    "statement": "theorem mem_span_of_sum_rankOne_eq_smul_rankOne : ∀ {E J : Type} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E] [inst_2 : Fintype J] (u : J → E) (v : E)\n  (r : ℂ),\n  ∑ j, ((InnerProductSpace.rankOne ℂ) (u j)) (u j) = r • ((InnerProductSpace.rankOne ℂ) v) v → ∀ (j : J), u j ∈ ℂ ∙ v",
+    "statement_sha256": "a91f1c0eff7c745c81e2a8ac4da457a0c8cf090eecdcaedd84bd9ed8f837b026",
+    "note": "Every vector in a finite rank-one positive decomposition of a rank-one\noperator belongs to its supporting line. This is the support argument used for\npure outputs in [Kraus, state changes][Kraus1971].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.MatrixAlgebra.ProjectiveFix.localReset_entry": {
+    "module": "Qatlib.Foundations.Operator.Matrices.MatrixAlgebra.ProjectiveFix.Reset",
+    "file": "Qatlib/Foundations/Operator/Matrices/MatrixAlgebra/ProjectiveFix/Reset.lean",
+    "statement": "theorem localReset_entry : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : DecidableEq A] [inst_2 : Fintype B]\n  [inst_3 : DecidableEq B] (M : Matrix (A × B) (A × B) ℂ) (x y : A × B),\n  Qatlib.Foundations.MatrixAlgebra.ProjectiveFix.localReset M x y =\n    if x.1 = y.1 then (↑↑(Fintype.card A))⁻¹ * ∑ a, M (a, x.2) (a, y.2) else 0",
+    "statement_sha256": "6e6a732bfd7ede3381d4045a36701a29ae49766156969d8435e387f4c5d4b247",
+    "note": "The entries of local reset are the partial trace over the first register, divided by its\ncardinality on equal first coordinates, and zero otherwise. This is the maximally mixed\nreplacement in [SattathArad2015].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.MatrixAlgebra.ProjectiveFix.localReset_trace": {
+    "module": "Qatlib.Foundations.Operator.Matrices.MatrixAlgebra.ProjectiveFix.Reset",
+    "file": "Qatlib/Foundations/Operator/Matrices/MatrixAlgebra/ProjectiveFix/Reset.lean",
+    "statement": "theorem localReset_trace : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : DecidableEq A] [inst_2 : Fintype B]\n  [inst_3 : DecidableEq B] [Nonempty A] (M : Matrix (A × B) (A × B) ℂ),\n  (Qatlib.Foundations.MatrixAlgebra.ProjectiveFix.localReset M).trace = M.trace",
+    "statement_sha256": "35d1259a9404915d8a808be4d6eba0d38f2fecbbb2c1cc7993fbafbe7d2d9acf",
+    "note": "Local reset preserves the input trace when the reset register is nonempty, as in the\nreplacement operation of [SattathArad2015].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.MatrixAlgebra.ProjectiveFix.resetOp_complete": {
+    "module": "Qatlib.Foundations.Operator.Matrices.MatrixAlgebra.ProjectiveFix.Reset",
+    "file": "Qatlib/Foundations/Operator/Matrices/MatrixAlgebra/ProjectiveFix/Reset.lean",
+    "statement": "theorem resetOp_complete : ∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : DecidableEq A] [inst_2 : Fintype B]\n  [inst_3 : DecidableEq B],\n  ∑ ab,\n      (Qatlib.Foundations.MatrixAlgebra.ProjectiveFix.resetOp ab).conjTranspose *\n        Qatlib.Foundations.MatrixAlgebra.ProjectiveFix.resetOp ab =\n    ↑(Fintype.card A) • 1",
+    "statement_sha256": "8c2174e51b932268a0d924bb4a811265a89c77d810ea7f96900bd4f3566df00b",
+    "note": "The sum of the reset operators' Gram matrices is the identity scaled by the cardinality of\nthe reset register.",
+    "note_source": "docstring"
+  }
+}
