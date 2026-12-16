@@ -2,7 +2,7 @@
   "schema_version": 4,
   "libraries": [
     {
-      "repository": "Agony5757/QatlibQuantumErrorCorrection",
+      "repository": "quantum-atlas-ai/QatlibQuantumErrorCorrection",
       "namespace": "QatlibQuantumErrorCorrection",
       "commit": "6a1c7cbf245d5c9738bb90865b264f16435fbb14",
       "lean_toolchain": "leanprover/lean4:v4.35.0"

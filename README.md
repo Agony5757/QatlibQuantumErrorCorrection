@@ -1,6 +1,6 @@
 # Quantum error correction and fault tolerance
 
-[简体中文](README.zh.md) · [Plan #1](../../issues/1) · [Ledger #3](../../issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+[简体中文](README.zh.md) · [Plan #1](https://github.com/quantum-atlas-ai/QatlibQuantumErrorCorrection/issues/1) · [Ledger #3](https://github.com/quantum-atlas-ai/QatlibQuantumErrorCorrection/issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
 This library starts with the algebra of CSS codes and covers quantum error correction and fault tolerance. The [paper index](metadata/papers.json) contains 2 records. Check each record for proved scope and remaining obligations.
 

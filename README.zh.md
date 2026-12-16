@@ -1,6 +1,6 @@
 # 量子纠错与容错
 
-[English](README.md) · [规划 #1](../../issues/1) · [台账 #3](../../issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+[English](README.md) · [规划 #1](https://github.com/quantum-atlas-ai/QatlibQuantumErrorCorrection/issues/1) · [台账 #3](https://github.com/quantum-atlas-ai/QatlibQuantumErrorCorrection/issues/3) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
 本仓以 CSS 码的代数结构为起点，研究量子纠错与容错编码。 [论文索引](metadata/papers.json)有 2 条登记，具体证明范围与缺口见各篇记录。
 
